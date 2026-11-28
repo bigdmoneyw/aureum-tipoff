@@ -2,7 +2,7 @@
   "format": "aureum-scoreboard-v1",
   "source": "ESPN NBA scoreboard and standings (third-party; not NBA official)",
   "requestedDate": "2026-11-28",
-  "retrievedAt": "2026-11-28T16:48:31.814Z",
+  "retrievedAt": "2026-11-28T23:38:04.708Z",
   "events": [
     {
       "id": "401910046",
@@ -12,8 +12,8 @@
       "status": {
         "type": {
           "completed": false,
-          "state": "pre",
-          "shortDetail": "11/28 - 5:00 PM EST"
+          "state": "in",
+          "shortDetail": "5:36 - 3rd"
         }
       },
       "competitions": [
@@ -25,14 +25,14 @@
               "team": {
                 "abbreviation": "WAS"
               },
-              "score": ""
+              "score": "52"
             },
             {
               "homeAway": "away",
               "team": {
                 "abbreviation": "ORL"
               },
-              "score": ""
+              "score": "85"
             }
           ]
         }
@@ -46,8 +46,8 @@
       "status": {
         "type": {
           "completed": false,
-          "state": "pre",
-          "shortDetail": "11/28 - 6:00 PM EST"
+          "state": "in",
+          "shortDetail": "End of 1st"
         }
       },
       "competitions": [
@@ -59,14 +59,14 @@
               "team": {
                 "abbreviation": "CHA"
               },
-              "score": ""
+              "score": "21"
             },
             {
               "homeAway": "away",
               "team": {
                 "abbreviation": "BKN"
               },
-              "score": ""
+              "score": "38"
             }
           ]
         }
