@@ -2129,19 +2129,53 @@
       "modelStateThrough": "2026-11-27",
       "modelInputSha256": "445ebc828a7633fbc96983837fcaeded0286bbc553513654c2b5b313f7c50938",
       "modelTrainingThrough": "2026-04-12"
+    },
+    {
+      "id": "401910055",
+      "home": "DET",
+      "away": "ORL",
+      "tipoff": "2026-11-29T23:00Z",
+      "recordedAt": "2026-11-28T23:58:51.724Z",
+      "model": "aureum-conditions-v2",
+      "homeProbability": 0.7012649977088883,
+      "featureValues": [
+        1.207652475558425,
+        0.0714285714285714,
+        -0.6666666666666666,
+        0.4,
+        0.2,
+        0.13362408174973306
+      ],
+      "coefficients": [
+        0.2241884729864172,
+        0.46952962929520586,
+        0,
+        0.16141919168225394,
+        0.4331042602247363,
+        -0.07120893591551944,
+        0.08026044797172296
+      ],
+      "venue": 1,
+      "contextDate": "2026-11-29",
+      "snapshotMode": "latest-completed",
+      "sourceScoreboardAt": "2026-11-28T23:38:04.708Z",
+      "modelArchiveAt": "2026-11-28T23:38:04.708Z",
+      "modelStateThrough": "2026-11-27",
+      "modelInputSha256": "445ebc828a7633fbc96983837fcaeded0286bbc553513654c2b5b313f7c50938",
+      "modelTrainingThrough": "2026-04-12"
     }
   ],
   "evaluation": {
     "settled": 45,
-    "recorded": 59,
+    "recorded": 60,
     "brier": 0.2370791785826614,
     "logLoss": 0.666303211375731,
     "accuracy": 0.5777777777777777,
     "baselineBrier": 0.25,
     "sampleStatus": "insufficient-for-reliability-claims",
     "timingWarnings": 0,
-    "newlyLocked": 0,
-    "skippedPendingGames": 1,
+    "newlyLocked": 1,
+    "skippedPendingGames": 0,
     "sourceArchiveFresh": true
   }
 }
