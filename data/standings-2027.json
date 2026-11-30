@@ -3,11 +3,11 @@
   "source": "ESPN NBA scoreboard and standings (third-party; not NBA official)",
   "season": 2027,
   "sourceUrl": "https://www.espn.com/nba/standings",
-  "retrievedAt": "2026-11-30T00:02:19.026Z",
+  "retrievedAt": "2026-11-30T08:02:05.190Z",
   "records": [
     {
       "code": "ATL",
-      "wins": 12,
+      "wins": 13,
       "losses": 6,
       "espnId": "1"
     },
@@ -50,18 +50,18 @@
     {
       "code": "DEN",
       "wins": 11,
-      "losses": 6,
+      "losses": 7,
       "espnId": "7"
     },
     {
       "code": "DET",
       "wins": 12,
-      "losses": 6,
+      "losses": 7,
       "espnId": "8"
     },
     {
       "code": "GSW",
-      "wins": 10,
+      "wins": 11,
       "losses": 9,
       "espnId": "9"
     },
@@ -80,7 +80,7 @@
     {
       "code": "LAC",
       "wins": 4,
-      "losses": 14,
+      "losses": 15,
       "espnId": "12"
     },
     {
@@ -109,20 +109,20 @@
     },
     {
       "code": "MIN",
-      "wins": 14,
+      "wins": 15,
       "losses": 6,
       "espnId": "16"
     },
     {
       "code": "NOP",
       "wins": 6,
-      "losses": 14,
+      "losses": 15,
       "espnId": "3"
     },
     {
       "code": "NYK",
       "wins": 12,
-      "losses": 7,
+      "losses": 8,
       "espnId": "18"
     },
     {
@@ -133,7 +133,7 @@
     },
     {
       "code": "ORL",
-      "wins": 8,
+      "wins": 9,
       "losses": 10,
       "espnId": "19"
     },
@@ -146,19 +146,19 @@
     {
       "code": "PHX",
       "wins": 9,
-      "losses": 9,
+      "losses": 10,
       "espnId": "21"
     },
     {
       "code": "POR",
-      "wins": 13,
+      "wins": 14,
       "losses": 6,
       "espnId": "22"
     },
     {
       "code": "SAC",
       "wins": 2,
-      "losses": 16,
+      "losses": 17,
       "espnId": "23"
     },
     {
@@ -169,13 +169,13 @@
     },
     {
       "code": "TOR",
-      "wins": 7,
+      "wins": 8,
       "losses": 11,
       "espnId": "28"
     },
     {
       "code": "UTA",
-      "wins": 3,
+      "wins": 4,
       "losses": 17,
       "espnId": "26"
     },
