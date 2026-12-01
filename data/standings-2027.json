@@ -3,7 +3,7 @@
   "source": "ESPN NBA scoreboard and standings (third-party; not NBA official)",
   "season": 2027,
   "sourceUrl": "https://www.espn.com/nba/standings",
-  "retrievedAt": "2026-11-30T21:18:30.370Z",
+  "retrievedAt": "2026-12-01T10:47:40.789Z",
   "records": [
     {
       "code": "ATL",
@@ -14,18 +14,18 @@
     {
       "code": "BKN",
       "wins": 5,
-      "losses": 14,
+      "losses": 15,
       "espnId": "17"
     },
     {
       "code": "BOS",
-      "wins": 12,
+      "wins": 13,
       "losses": 8,
       "espnId": "2"
     },
     {
       "code": "CHA",
-      "wins": 4,
+      "wins": 5,
       "losses": 14,
       "espnId": "30"
     },
@@ -44,18 +44,18 @@
     {
       "code": "DAL",
       "wins": 12,
-      "losses": 7,
+      "losses": 8,
       "espnId": "6"
     },
     {
       "code": "DEN",
       "wins": 11,
-      "losses": 7,
+      "losses": 8,
       "espnId": "7"
     },
     {
       "code": "DET",
-      "wins": 12,
+      "wins": 13,
       "losses": 7,
       "espnId": "8"
     },
@@ -67,7 +67,7 @@
     },
     {
       "code": "HOU",
-      "wins": 15,
+      "wins": 16,
       "losses": 5,
       "espnId": "10"
     },
@@ -86,7 +86,7 @@
     {
       "code": "LAL",
       "wins": 16,
-      "losses": 4,
+      "losses": 5,
       "espnId": "13"
     },
     {
@@ -103,7 +103,7 @@
     },
     {
       "code": "MIL",
-      "wins": 3,
+      "wins": 4,
       "losses": 18,
       "espnId": "15"
     },
@@ -115,7 +115,7 @@
     },
     {
       "code": "NOP",
-      "wins": 6,
+      "wins": 7,
       "losses": 15,
       "espnId": "3"
     },
@@ -127,7 +127,7 @@
     },
     {
       "code": "OKC",
-      "wins": 10,
+      "wins": 11,
       "losses": 10,
       "espnId": "25"
     },
@@ -158,13 +158,13 @@
     {
       "code": "SAC",
       "wins": 2,
-      "losses": 17,
+      "losses": 18,
       "espnId": "23"
     },
     {
       "code": "SAS",
       "wins": 17,
-      "losses": 4,
+      "losses": 5,
       "espnId": "24"
     },
     {
@@ -182,7 +182,7 @@
     {
       "code": "WAS",
       "wins": 7,
-      "losses": 13,
+      "losses": 14,
       "espnId": "27"
     }
   ]
