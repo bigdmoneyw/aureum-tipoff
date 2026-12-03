@@ -2626,6 +2626,6 @@
     "timingWarnings": 0,
     "newlyLocked": 0,
     "skippedPendingGames": 0,
-    "sourceArchiveFresh": false
+    "sourceArchiveFresh": true
   }
 }
