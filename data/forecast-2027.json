@@ -2,8 +2,8 @@
   "format": "aureum-forecast-v1",
   "version": "aureum-elo-rest-form-v1",
   "season": 2027,
-  "retrievedAt": "2026-12-03T15:00:28.717Z",
-  "sourceArchiveCollectedAt": "2026-12-03T15:00:24.210Z",
+  "retrievedAt": "2026-12-06T13:18:42.052Z",
+  "sourceArchiveCollectedAt": "2026-12-06T13:18:37.894Z",
   "source": "ESPN archived completed scores",
   "features": [
     "ratingDifferencePer100",
@@ -11,17 +11,16 @@
     "restDifference"
   ],
   "weights": [
-    0.06315552760468174,
-    0.7827354947328801,
-    0.35577822153148453,
-    -0.09045132653952559
+    0.1552717525847097,
+    0.7556822545400317,
+    0.3781091023763427,
+    -0.07183046620134201
   ],
   "state": {
     "ATL": {
-      "rating": 1542.3916809116613,
+      "rating": 1552.2487149472017,
       "results": [
         0,
-        0,
         1,
         1,
         1,
@@ -29,15 +28,15 @@
         1,
         1,
         0,
-        0
+        0,
+        1
       ],
-      "lastDate": "2026-12-02",
-      "games": 21
+      "lastDate": "2026-12-04",
+      "games": 22
     },
     "BOS": {
-      "rating": 1541.2476642795327,
+      "rating": 1553.109786441734,
       "results": [
-        1,
         0,
         0,
         0,
@@ -45,11 +44,12 @@
         1,
         0,
         0,
+        1,
         1,
         1
       ],
-      "lastDate": "2026-12-02",
-      "games": 22
+      "lastDate": "2026-12-05",
+      "games": 23
     },
     "BKN": {
       "rating": 1439.4475460918277,
@@ -86,10 +86,9 @@
       "games": 20
     },
     "CHI": {
-      "rating": 1481.3959208049182,
+      "rating": 1469.3778243904271,
       "results": [
         1,
-        1,
         0,
         1,
         0,
@@ -97,15 +96,15 @@
         1,
         1,
         1,
-        1
+        1,
+        0
       ],
-      "lastDate": "2026-12-01",
-      "games": 20
+      "lastDate": "2026-12-03",
+      "games": 21
     },
     "CLE": {
-      "rating": 1465.304238318583,
+      "rating": 1477.322334733074,
       "results": [
-        1,
         0,
         1,
         1,
@@ -114,27 +113,28 @@
         0,
         0,
         0,
-        0
+        0,
+        1
       ],
-      "lastDate": "2026-12-01",
-      "games": 21
+      "lastDate": "2026-12-03",
+      "games": 22
     },
     "DAL": {
-      "rating": 1520.6627372771184,
+      "rating": 1510.9635732268111,
       "results": [
         0,
         0,
+        1,
+        1,
+        1,
+        1,
+        1,
         0,
-        1,
-        1,
-        1,
-        1,
-        1,
         0,
         0
       ],
-      "lastDate": "2026-12-02",
-      "games": 21
+      "lastDate": "2026-12-04",
+      "games": 22
     },
     "DEN": {
       "rating": 1516.8299502482405,
@@ -154,9 +154,8 @@
       "games": 20
     },
     "DET": {
-      "rating": 1551.7081547500898,
+      "rating": 1539.8460325878884,
       "results": [
-        0,
         1,
         1,
         0,
@@ -165,10 +164,11 @@
         1,
         0,
         1,
-        1
+        1,
+        0
       ],
-      "lastDate": "2026-12-02",
-      "games": 21
+      "lastDate": "2026-12-05",
+      "games": 22
     },
     "GSW": {
       "rating": 1499.3909107482948,
@@ -256,38 +256,38 @@
       "games": 22
     },
     "MEM": {
-      "rating": 1549.0849156180077,
+      "rating": 1561.1018385048217,
       "results": [
         1,
         1,
-        1,
         0,
         1,
         1,
         1,
         0,
         0,
-        0
+        0,
+        1
       ],
-      "lastDate": "2026-12-02",
-      "games": 23
+      "lastDate": "2026-12-05",
+      "games": 24
     },
     "MIA": {
-      "rating": 1562.192902186961,
+      "rating": 1567.5756231521582,
       "results": [
         1,
         1,
         1,
         1,
         1,
-        1,
         0,
+        1,
         1,
         1,
         1
       ],
-      "lastDate": "2026-12-01",
-      "games": 20
+      "lastDate": "2026-12-03",
+      "games": 21
     },
     "MIL": {
       "rating": 1419.1708854619042,
@@ -392,21 +392,21 @@
       "games": 20
     },
     "PHI": {
-      "rating": 1592.424196096872,
+      "rating": 1582.5671620613316,
       "results": [
         1,
         1,
         1,
-        1,
         0,
         1,
         1,
         0,
         1,
-        1
+        1,
+        0
       ],
-      "lastDate": "2026-12-02",
-      "games": 23
+      "lastDate": "2026-12-04",
+      "games": 24
     },
     "PHX": {
       "rating": 1483.1359764289173,
@@ -426,21 +426,21 @@
       "games": 21
     },
     "POR": {
-      "rating": 1560.1558037250784,
+      "rating": 1553.1171726903347,
       "results": [
-        1,
-        0,
         0,
         1,
         0,
         1,
         1,
         1,
+        1,
+        0,
         1,
         0
       ],
-      "lastDate": "2026-12-01",
-      "games": 21
+      "lastDate": "2026-12-05",
+      "games": 23
     },
     "SAC": {
       "rating": 1369.4615185509174,
@@ -460,9 +460,8 @@
       "games": 21
     },
     "SAS": {
-      "rating": 1586.1180035558507,
+      "rating": 1595.817167606158,
       "results": [
-        1,
         0,
         1,
         1,
@@ -471,10 +470,11 @@
         1,
         1,
         0,
+        1,
         1
       ],
-      "lastDate": "2026-12-02",
-      "games": 23
+      "lastDate": "2026-12-04",
+      "games": 24
     },
     "TOR": {
       "rating": 1457.428686631028,
@@ -494,10 +494,9 @@
       "games": 21
     },
     "UTA": {
-      "rating": 1423.3002171463493,
+      "rating": 1418.321925294279,
       "results": [
         0,
-        0,
         1,
         1,
         0,
@@ -505,51 +504,51 @@
         0,
         0,
         1,
-        1
+        1,
+        0
       ],
-      "lastDate": "2026-12-01",
-      "games": 22
+      "lastDate": "2026-12-03",
+      "games": 23
     },
     "WAS": {
-      "rating": 1443.6470340104802,
+      "rating": 1438.264313045283,
       "results": [
         0,
         0,
         0,
+        1,
+        1,
+        1,
         0,
-        1,
-        1,
-        1,
         0,
         0,
         0
       ],
-      "lastDate": "2026-11-30",
-      "games": 21
+      "lastDate": "2026-12-03",
+      "games": 22
     }
   },
   "backtest": {
     "method": "Date-blocked chronological holdout; features use only outcomes on earlier dates. Coefficients fitted on early dates only. No injuries or subjective adjustments included.",
-    "trainingGames": 187,
-    "trainingThrough": "2026-11-20",
-    "testFrom": "2026-11-21",
-    "testThrough": "2026-12-02",
-    "games": 87,
-    "accuracy": 0.5862068965517241,
-    "brier": 0.23170753349237008,
-    "logLoss": 0.6541184908622824,
-    "homeRateBaseline": 0.5080213903743316,
-    "baselineAccuracy": 0.5517241379310345,
-    "baselineBrier": 0.24923454369929662
+    "trainingGames": 200,
+    "trainingThrough": "2026-11-22",
+    "testFrom": "2026-11-23",
+    "testThrough": "2026-12-05",
+    "games": 81,
+    "accuracy": 0.5555555555555556,
+    "brier": 0.23510535502771474,
+    "logLoss": 0.6598619108527897,
+    "homeRateBaseline": 0.53,
+    "baselineAccuracy": 0.49382716049382713,
+    "baselineBrier": 0.25127037037037053
   },
-  "archiveGames": 322,
-  "throughDate": "2026-12-02",
+  "archiveGames": 329,
+  "throughDate": "2026-12-05",
   "todayState": {
     "ATL": {
-      "rating": 1542.3916809116613,
+      "rating": 1552.2487149472017,
       "results": [
         0,
-        0,
         1,
         1,
         1,
@@ -557,15 +556,15 @@
         1,
         1,
         0,
-        0
+        0,
+        1
       ],
-      "lastDate": "2026-12-02",
-      "games": 21
+      "lastDate": "2026-12-04",
+      "games": 22
     },
     "BOS": {
-      "rating": 1541.2476642795327,
+      "rating": 1553.109786441734,
       "results": [
-        1,
         0,
         0,
         0,
@@ -573,11 +572,12 @@
         1,
         0,
         0,
+        1,
         1,
         1
       ],
-      "lastDate": "2026-12-02",
-      "games": 22
+      "lastDate": "2026-12-05",
+      "games": 23
     },
     "BKN": {
       "rating": 1439.4475460918277,
@@ -614,10 +614,9 @@
       "games": 20
     },
     "CHI": {
-      "rating": 1481.3959208049182,
+      "rating": 1469.3778243904271,
       "results": [
         1,
-        1,
         0,
         1,
         0,
@@ -625,15 +624,15 @@
         1,
         1,
         1,
-        1
+        1,
+        0
       ],
-      "lastDate": "2026-12-01",
-      "games": 20
+      "lastDate": "2026-12-03",
+      "games": 21
     },
     "CLE": {
-      "rating": 1465.304238318583,
+      "rating": 1477.322334733074,
       "results": [
-        1,
         0,
         1,
         1,
@@ -642,27 +641,28 @@
         0,
         0,
         0,
-        0
+        0,
+        1
       ],
-      "lastDate": "2026-12-01",
-      "games": 21
+      "lastDate": "2026-12-03",
+      "games": 22
     },
     "DAL": {
-      "rating": 1520.6627372771184,
+      "rating": 1510.9635732268111,
       "results": [
         0,
         0,
+        1,
+        1,
+        1,
+        1,
+        1,
         0,
-        1,
-        1,
-        1,
-        1,
-        1,
         0,
         0
       ],
-      "lastDate": "2026-12-02",
-      "games": 21
+      "lastDate": "2026-12-04",
+      "games": 22
     },
     "DEN": {
       "rating": 1516.8299502482405,
@@ -682,9 +682,8 @@
       "games": 20
     },
     "DET": {
-      "rating": 1551.7081547500898,
+      "rating": 1539.8460325878884,
       "results": [
-        0,
         1,
         1,
         0,
@@ -693,10 +692,11 @@
         1,
         0,
         1,
-        1
+        1,
+        0
       ],
-      "lastDate": "2026-12-02",
-      "games": 21
+      "lastDate": "2026-12-05",
+      "games": 22
     },
     "GSW": {
       "rating": 1499.3909107482948,
@@ -784,38 +784,38 @@
       "games": 22
     },
     "MEM": {
-      "rating": 1549.0849156180077,
+      "rating": 1561.1018385048217,
       "results": [
         1,
         1,
-        1,
         0,
         1,
         1,
         1,
         0,
         0,
-        0
+        0,
+        1
       ],
-      "lastDate": "2026-12-02",
-      "games": 23
+      "lastDate": "2026-12-05",
+      "games": 24
     },
     "MIA": {
-      "rating": 1562.192902186961,
+      "rating": 1567.5756231521582,
       "results": [
         1,
         1,
         1,
         1,
         1,
-        1,
         0,
+        1,
         1,
         1,
         1
       ],
-      "lastDate": "2026-12-01",
-      "games": 20
+      "lastDate": "2026-12-03",
+      "games": 21
     },
     "MIL": {
       "rating": 1419.1708854619042,
@@ -920,21 +920,21 @@
       "games": 20
     },
     "PHI": {
-      "rating": 1592.424196096872,
+      "rating": 1582.5671620613316,
       "results": [
         1,
         1,
         1,
-        1,
         0,
         1,
         1,
         0,
         1,
-        1
+        1,
+        0
       ],
-      "lastDate": "2026-12-02",
-      "games": 23
+      "lastDate": "2026-12-04",
+      "games": 24
     },
     "PHX": {
       "rating": 1483.1359764289173,
@@ -954,21 +954,21 @@
       "games": 21
     },
     "POR": {
-      "rating": 1560.1558037250784,
+      "rating": 1553.1171726903347,
       "results": [
-        1,
-        0,
         0,
         1,
         0,
         1,
         1,
         1,
+        1,
+        0,
         1,
         0
       ],
-      "lastDate": "2026-12-01",
-      "games": 21
+      "lastDate": "2026-12-05",
+      "games": 23
     },
     "SAC": {
       "rating": 1369.4615185509174,
@@ -988,9 +988,8 @@
       "games": 21
     },
     "SAS": {
-      "rating": 1586.1180035558507,
+      "rating": 1595.817167606158,
       "results": [
-        1,
         0,
         1,
         1,
@@ -999,10 +998,11 @@
         1,
         1,
         0,
+        1,
         1
       ],
-      "lastDate": "2026-12-02",
-      "games": 23
+      "lastDate": "2026-12-04",
+      "games": 24
     },
     "TOR": {
       "rating": 1457.428686631028,
@@ -1022,10 +1022,9 @@
       "games": 21
     },
     "UTA": {
-      "rating": 1423.3002171463493,
+      "rating": 1418.321925294279,
       "results": [
         0,
-        0,
         1,
         1,
         0,
@@ -1033,29 +1032,30 @@
         0,
         0,
         1,
-        1
+        1,
+        0
       ],
-      "lastDate": "2026-12-01",
-      "games": 22
+      "lastDate": "2026-12-03",
+      "games": 23
     },
     "WAS": {
-      "rating": 1443.6470340104802,
+      "rating": 1438.264313045283,
       "results": [
         0,
         0,
         0,
+        1,
+        1,
+        1,
         0,
-        1,
-        1,
-        1,
         0,
         0,
         0
       ],
-      "lastDate": "2026-11-30",
-      "games": 21
+      "lastDate": "2026-12-03",
+      "games": 22
     }
   },
-  "todayDate": "2026-12-03",
+  "todayDate": "2026-12-06",
   "limitations": "Retrospective small-sample test, not prospectively locked forecasts or guaranteed future performance. Home-court neutral/swap extrapolation; player and qualitative assumptions not learned."
 }
