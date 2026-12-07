@@ -1,17 +1,17 @@
 {
   "format": "aureum-rosters-v1",
   "season": 2027,
-  "retrievedAt": "2026-12-06T21:48:13.936Z",
+  "retrievedAt": "2026-12-07T03:23:01.058Z",
   "source": "ESPN NBA team rosters and dated injury report",
   "injuryFeedAvailable": true,
-  "injurySourceTimestamp": "2026-12-06T21:48:05Z",
+  "injurySourceTimestamp": "2026-12-07T03:22:51Z",
   "teams": [
     {
       "code": "ATL",
       "espnId": "1",
       "name": "Atlanta Hawks",
-      "retrievedAt": "2026-12-06T21:48:12.816Z",
-      "providerTimestamp": "2026-12-06T21:48:11Z",
+      "retrievedAt": "2026-12-07T03:23:00.331Z",
+      "providerTimestamp": "2026-12-07T03:22:44Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -166,8 +166,8 @@
       "code": "BKN",
       "espnId": "17",
       "name": "Brooklyn Nets",
-      "retrievedAt": "2026-12-06T21:48:12.807Z",
-      "providerTimestamp": "2026-12-06T21:48:10Z",
+      "retrievedAt": "2026-12-07T03:23:00.335Z",
+      "providerTimestamp": "2026-12-07T03:22:41Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -314,8 +314,8 @@
       "code": "BOS",
       "espnId": "2",
       "name": "Boston Celtics",
-      "retrievedAt": "2026-12-06T21:48:12.839Z",
-      "providerTimestamp": "2026-12-06T21:48:07Z",
+      "retrievedAt": "2026-12-07T03:23:00.434Z",
+      "providerTimestamp": "2026-12-07T03:22:44Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -443,8 +443,8 @@
       "code": "CHA",
       "espnId": "30",
       "name": "Charlotte Hornets",
-      "retrievedAt": "2026-12-06T21:48:12.852Z",
-      "providerTimestamp": "2026-12-06T21:48:07Z",
+      "retrievedAt": "2026-12-07T03:23:00.316Z",
+      "providerTimestamp": "2026-12-07T03:22:29Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -466,18 +466,18 @@
           "name": "Coby White",
           "position": "G",
           "jersey": "3",
-          "report": null
+          "report": {
+            "status": "Day-To-Day",
+            "date": "2026-12-06T22:22Z",
+            "comment": "White (back) is listed as questionable for Monday's game in Toronto."
+          }
         },
         {
           "id": "3032979",
           "name": "Dennis Schroder",
           "position": "G",
           "jersey": "17",
-          "report": {
-            "status": "Out",
-            "date": "2026-11-24T22:32Z",
-            "comment": "Schroder (hamstring) is out for Wednesday's game the Bulls."
-          }
+          "report": null
         },
         {
           "id": "4066218",
@@ -587,8 +587,8 @@
       "code": "CHI",
       "espnId": "4",
       "name": "Chicago Bulls",
-      "retrievedAt": "2026-12-06T21:48:12.856Z",
-      "providerTimestamp": "2026-12-06T21:48:08Z",
+      "retrievedAt": "2026-12-07T03:23:00.427Z",
+      "providerTimestamp": "2026-12-07T03:22:44Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -731,8 +731,8 @@
       "code": "CLE",
       "espnId": "5",
       "name": "Cleveland Cavaliers",
-      "retrievedAt": "2026-12-06T21:48:12.825Z",
-      "providerTimestamp": "2026-12-06T21:47:52Z",
+      "retrievedAt": "2026-12-07T03:23:00.315Z",
+      "providerTimestamp": "2026-12-07T03:22:54Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -779,11 +779,7 @@
           "name": "Jarrett Allen",
           "position": "C",
           "jersey": "31",
-          "report": {
-            "status": "Day-To-Day",
-            "date": "2026-12-05T22:07Z",
-            "comment": "Allen (oblique) is listed as questionable for Sunday's game versus Orlando."
-          }
+          "report": null
         },
         {
           "id": "4683747",
@@ -812,9 +808,9 @@
           "position": "G",
           "jersey": "15",
           "report": {
-            "status": "Day-To-Day",
-            "date": "2026-12-06T17:49Z",
-            "comment": "Thomas (illness) has been downgraded to questionable for Sunday's game against Orlando."
+            "status": "Out",
+            "date": "2026-12-06T22:12Z",
+            "comment": "Thomas (illness) has been ruled out for Sunday's game against the Magic, Danny Cunningham of Sports Radio 92.3 The Fan Cleveland reports."
           }
         },
         {
@@ -887,8 +883,8 @@
       "code": "DAL",
       "espnId": "6",
       "name": "Dallas Mavericks",
-      "retrievedAt": "2026-12-06T21:48:12.892Z",
-      "providerTimestamp": "2026-12-06T21:48:07Z",
+      "retrievedAt": "2026-12-07T03:23:00.504Z",
+      "providerTimestamp": "2026-12-07T03:22:44Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -1043,8 +1039,8 @@
       "code": "DEN",
       "espnId": "7",
       "name": "Denver Nuggets",
-      "retrievedAt": "2026-12-06T21:48:12.937Z",
-      "providerTimestamp": "2026-12-06T21:48:10Z",
+      "retrievedAt": "2026-12-07T03:23:00.494Z",
+      "providerTimestamp": "2026-12-07T03:22:59Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -1176,8 +1172,8 @@
       "code": "DET",
       "espnId": "8",
       "name": "Detroit Pistons",
-      "retrievedAt": "2026-12-06T21:48:12.992Z",
-      "providerTimestamp": "2026-12-06T21:48:07Z",
+      "retrievedAt": "2026-12-07T03:23:00.506Z",
+      "providerTimestamp": "2026-12-07T03:22:44Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -1332,8 +1328,8 @@
       "code": "GSW",
       "espnId": "9",
       "name": "Golden State Warriors",
-      "retrievedAt": "2026-12-06T21:48:12.907Z",
-      "providerTimestamp": "2026-12-06T21:48:02Z",
+      "retrievedAt": "2026-12-07T03:23:00.558Z",
+      "providerTimestamp": "2026-12-07T03:22:54Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -1484,8 +1480,8 @@
       "code": "HOU",
       "espnId": "10",
       "name": "Houston Rockets",
-      "retrievedAt": "2026-12-06T21:48:12.926Z",
-      "providerTimestamp": "2026-12-06T21:48:07Z",
+      "retrievedAt": "2026-12-07T03:23:00.495Z",
+      "providerTimestamp": "2026-12-07T03:23:00Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -1613,8 +1609,8 @@
       "code": "IND",
       "espnId": "11",
       "name": "Indiana Pacers",
-      "retrievedAt": "2026-12-06T21:48:12.904Z",
-      "providerTimestamp": "2026-12-06T21:48:10Z",
+      "retrievedAt": "2026-12-07T03:23:00.514Z",
+      "providerTimestamp": "2026-12-07T03:22:40Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -1682,7 +1678,11 @@
           "name": "Johnny Furphy",
           "position": "G",
           "jersey": "12",
-          "report": null
+          "report": {
+            "status": "Out",
+            "date": "2026-12-06T22:20Z",
+            "comment": "Furphy (reconditioning) has been ruled out for Monday's game against the Heat."
+          }
         },
         {
           "id": "3133603",
@@ -1735,22 +1735,14 @@
           "name": "T.J. McConnell",
           "position": "G",
           "jersey": "9",
-          "report": {
-            "status": "Day-To-Day",
-            "date": "2026-12-03T05:38Z",
-            "comment": "McConnell (hamstring) is out for Wednesday's game against Atlanta, Brad Rowland of the Locked On Podcast Network reports."
-          }
+          "report": null
         },
         {
           "id": "4396993",
           "name": "Tyrese Haliburton",
           "position": "G",
           "jersey": "0",
-          "report": {
-            "status": "Out",
-            "date": "2026-12-02T18:24Z",
-            "comment": "Haliburton (hamstring injury management) has been ruled out for Wednesday's game against the Hawks."
-          }
+          "report": null
         }
       ]
     },
@@ -1758,8 +1750,8 @@
       "code": "LAC",
       "espnId": "12",
       "name": "LA Clippers",
-      "retrievedAt": "2026-12-06T21:48:13.044Z",
-      "providerTimestamp": "2026-12-06T21:48:03Z",
+      "retrievedAt": "2026-12-07T03:23:00.655Z",
+      "providerTimestamp": "2026-12-07T03:22:54Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -1913,8 +1905,8 @@
       "code": "LAL",
       "espnId": "13",
       "name": "Los Angeles Lakers",
-      "retrievedAt": "2026-12-06T21:48:13.031Z",
-      "providerTimestamp": "2026-12-06T21:48:11Z",
+      "retrievedAt": "2026-12-07T03:23:00.654Z",
+      "providerTimestamp": "2026-12-07T03:22:55Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -2056,8 +2048,8 @@
       "code": "MEM",
       "espnId": "29",
       "name": "Memphis Grizzlies",
-      "retrievedAt": "2026-12-06T21:48:13.338Z",
-      "providerTimestamp": "2026-12-06T21:48:08Z",
+      "retrievedAt": "2026-12-07T03:23:00.636Z",
+      "providerTimestamp": "2026-12-07T03:22:44Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -2219,8 +2211,8 @@
       "code": "MIA",
       "espnId": "14",
       "name": "Miami Heat",
-      "retrievedAt": "2026-12-06T21:48:13.022Z",
-      "providerTimestamp": "2026-12-06T21:48:10Z",
+      "retrievedAt": "2026-12-07T03:23:00.637Z",
+      "providerTimestamp": "2026-12-07T03:22:30Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -2356,8 +2348,8 @@
       "code": "MIL",
       "espnId": "15",
       "name": "Milwaukee Bucks",
-      "retrievedAt": "2026-12-06T21:48:13.036Z",
-      "providerTimestamp": "2026-12-06T21:48:09Z",
+      "retrievedAt": "2026-12-07T03:23:00.710Z",
+      "providerTimestamp": "2026-12-07T03:23:00Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -2496,8 +2488,8 @@
       "code": "MIN",
       "espnId": "16",
       "name": "Minnesota Timberwolves",
-      "retrievedAt": "2026-12-06T21:48:13.026Z",
-      "providerTimestamp": "2026-12-06T21:48:12Z",
+      "retrievedAt": "2026-12-07T03:23:00.615Z",
+      "providerTimestamp": "2026-12-07T03:22:59Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -2557,8 +2549,8 @@
           "jersey": "3",
           "report": {
             "status": "Day-To-Day",
-            "date": "2026-12-06T17:27Z",
-            "comment": "McDaniels (illness) has been downgraded to questionable for Sunday's game against the Clippers."
+            "date": "2026-12-07T03:11Z",
+            "comment": "McDaniels (illness) has been ruled out for Sunday's game against the Clippers."
           }
         },
         {
@@ -2645,8 +2637,8 @@
       "code": "NOP",
       "espnId": "3",
       "name": "New Orleans Pelicans",
-      "retrievedAt": "2026-12-06T21:48:13.379Z",
-      "providerTimestamp": "2026-12-06T21:48:12Z",
+      "retrievedAt": "2026-12-07T03:23:00.827Z",
+      "providerTimestamp": "2026-12-07T03:22:44Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -2793,8 +2785,8 @@
       "code": "NYK",
       "espnId": "18",
       "name": "New York Knicks",
-      "retrievedAt": "2026-12-06T21:48:13.381Z",
-      "providerTimestamp": "2026-12-06T21:47:52Z",
+      "retrievedAt": "2026-12-07T03:23:00.784Z",
+      "providerTimestamp": "2026-12-07T03:22:54Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -2902,8 +2894,8 @@
           "position": "F",
           "jersey": "8",
           "report": {
-            "status": "Out",
-            "date": "2026-12-06T21:31Z",
+            "status": "Day-To-Day",
+            "date": "2026-12-07T03:10Z",
             "comment": "Anunoby (hamstring) has been ruled out for Sunday's game against the Wizards, Stefan Bondy of The New York Post reports."
           }
         },
@@ -2934,8 +2926,8 @@
       "code": "OKC",
       "espnId": "25",
       "name": "Oklahoma City Thunder",
-      "retrievedAt": "2026-12-06T21:48:13.354Z",
-      "providerTimestamp": "2026-12-06T21:48:03Z",
+      "retrievedAt": "2026-12-07T03:23:00.917Z",
+      "providerTimestamp": "2026-12-07T03:22:59Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -3090,8 +3082,8 @@
       "code": "ORL",
       "espnId": "19",
       "name": "Orlando Magic",
-      "retrievedAt": "2026-12-06T21:48:13.380Z",
-      "providerTimestamp": "2026-12-06T21:48:10Z",
+      "retrievedAt": "2026-12-07T03:23:00.779Z",
+      "providerTimestamp": "2026-12-07T03:23:00Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -3242,8 +3234,8 @@
       "code": "PHI",
       "espnId": "20",
       "name": "Philadelphia 76ers",
-      "retrievedAt": "2026-12-06T21:48:13.394Z",
-      "providerTimestamp": "2026-12-06T21:47:52Z",
+      "retrievedAt": "2026-12-07T03:23:00.877Z",
+      "providerTimestamp": "2026-12-07T03:23:00Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -3383,8 +3375,8 @@
       "code": "PHX",
       "espnId": "21",
       "name": "Phoenix Suns",
-      "retrievedAt": "2026-12-06T21:48:13.572Z",
-      "providerTimestamp": "2026-12-06T21:47:56Z",
+      "retrievedAt": "2026-12-07T03:23:00.772Z",
+      "providerTimestamp": "2026-12-07T03:22:53Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -3520,8 +3512,8 @@
       "code": "POR",
       "espnId": "22",
       "name": "Portland Trail Blazers",
-      "retrievedAt": "2026-12-06T21:48:13.598Z",
-      "providerTimestamp": "2026-12-06T21:48:08Z",
+      "retrievedAt": "2026-12-07T03:23:01.008Z",
+      "providerTimestamp": "2026-12-07T03:22:44Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -3669,8 +3661,8 @@
       "code": "SAC",
       "espnId": "23",
       "name": "Sacramento Kings",
-      "retrievedAt": "2026-12-06T21:48:13.608Z",
-      "providerTimestamp": "2026-12-06T21:48:10Z",
+      "retrievedAt": "2026-12-07T03:23:00.973Z",
+      "providerTimestamp": "2026-12-07T03:23:00Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -3813,8 +3805,8 @@
       "code": "SAS",
       "espnId": "24",
       "name": "San Antonio Spurs",
-      "retrievedAt": "2026-12-06T21:48:13.607Z",
-      "providerTimestamp": "2026-12-06T21:48:08Z",
+      "retrievedAt": "2026-12-07T03:23:00.978Z",
+      "providerTimestamp": "2026-12-07T03:22:44Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -3950,8 +3942,8 @@
       "code": "TOR",
       "espnId": "28",
       "name": "Toronto Raptors",
-      "retrievedAt": "2026-12-06T21:48:13.620Z",
-      "providerTimestamp": "2026-12-06T21:47:57Z",
+      "retrievedAt": "2026-12-07T03:23:01.023Z",
+      "providerTimestamp": "2026-12-07T03:23:00Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -4091,8 +4083,8 @@
       "code": "UTA",
       "espnId": "26",
       "name": "Utah Jazz",
-      "retrievedAt": "2026-12-06T21:48:13.673Z",
-      "providerTimestamp": "2026-12-06T21:48:09Z",
+      "retrievedAt": "2026-12-07T03:23:01.050Z",
+      "providerTimestamp": "2026-12-07T03:23:00Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -4243,8 +4235,8 @@
       "code": "WAS",
       "espnId": "27",
       "name": "Washington Wizards",
-      "retrievedAt": "2026-12-06T21:48:13.936Z",
-      "providerTimestamp": "2026-12-06T21:48:07Z",
+      "retrievedAt": "2026-12-07T03:23:01.057Z",
+      "providerTimestamp": "2026-12-07T03:22:54Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -4295,8 +4287,8 @@
           "position": "C",
           "jersey": "8",
           "report": {
-            "status": "Out",
-            "date": "2026-12-06T17:18Z",
+            "status": "Day-To-Day",
+            "date": "2026-12-07T03:10Z",
             "comment": "Ayton (illness) has been ruled out for Sunday's game against the Knicks."
           }
         },
