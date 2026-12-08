@@ -2,7 +2,7 @@
   "format": "aureum-forecast-v2",
   "version": "aureum-conditions-v2",
   "season": 2027,
-  "retrievedAt": "2026-12-07T16:12:01.736Z",
+  "retrievedAt": "2026-12-08T05:24:45.534Z",
   "sourceArchiveCollectedAt": "2026-12-07T03:22:57.253Z",
   "weights": [
     0.2241884729864172,
@@ -3197,7 +3197,7 @@
       "games": 23
     }
   },
-  "todayDate": "2026-12-07",
+  "todayDate": "2026-12-08",
   "throughDate": "2026-12-06",
   "horizonModels": {
     "7": {
