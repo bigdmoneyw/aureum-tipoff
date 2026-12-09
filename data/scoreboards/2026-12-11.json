@@ -1,0 +1,42 @@
+{
+  "format": "aureum-scoreboard-v1",
+  "source": "ESPN NBA scoreboard and standings (third-party; not NBA official)",
+  "requestedDate": "2026-12-11",
+  "retrievedAt": "2026-12-09T17:50:30.959Z",
+  "events": [
+    {
+      "id": "401909456",
+      "date": "2026-12-12T01:00Z",
+      "competition": "nba-cup-championship",
+      "seasonType": 2,
+      "status": {
+        "type": {
+          "completed": false,
+          "state": "pre",
+          "shortDetail": "12/11 - 8:00 PM EST"
+        }
+      },
+      "competitions": [
+        {
+          "neutralSite": true,
+          "competitors": [
+            {
+              "homeAway": "home",
+              "team": {
+                "abbreviation": "BOS"
+              },
+              "score": ""
+            },
+            {
+              "homeAway": "away",
+              "team": {
+                "abbreviation": "SAS"
+              },
+              "score": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

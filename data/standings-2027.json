@@ -3,36 +3,36 @@
   "source": "ESPN NBA scoreboard and standings (third-party; not NBA official)",
   "season": 2027,
   "sourceUrl": "https://www.espn.com/nba/standings",
-  "retrievedAt": "2026-12-07T03:22:57.253Z",
+  "retrievedAt": "2026-12-09T17:50:30.959Z",
   "records": [
     {
       "code": "ATL",
       "wins": 14,
-      "losses": 8,
+      "losses": 9,
       "espnId": "1"
     },
     {
       "code": "BKN",
-      "wins": 6,
+      "wins": 7,
       "losses": 15,
       "espnId": "17"
     },
     {
       "code": "BOS",
-      "wins": 15,
+      "wins": 16,
       "losses": 8,
       "espnId": "2"
     },
     {
       "code": "CHA",
       "wins": 5,
-      "losses": 15,
+      "losses": 16,
       "espnId": "30"
     },
     {
       "code": "CHI",
       "wins": 8,
-      "losses": 13,
+      "losses": 14,
       "espnId": "4"
     },
     {
@@ -49,7 +49,7 @@
     },
     {
       "code": "DEN",
-      "wins": 11,
+      "wins": 12,
       "losses": 9,
       "espnId": "7"
     },
@@ -61,7 +61,7 @@
     },
     {
       "code": "GSW",
-      "wins": 11,
+      "wins": 12,
       "losses": 10,
       "espnId": "9"
     },
@@ -73,7 +73,7 @@
     },
     {
       "code": "IND",
-      "wins": 8,
+      "wins": 9,
       "losses": 14,
       "espnId": "11"
     },
@@ -92,13 +92,13 @@
     {
       "code": "MEM",
       "wins": 16,
-      "losses": 8,
+      "losses": 9,
       "espnId": "29"
     },
     {
       "code": "MIA",
       "wins": 14,
-      "losses": 7,
+      "losses": 8,
       "espnId": "14"
     },
     {
@@ -116,7 +116,7 @@
     {
       "code": "NOP",
       "wins": 7,
-      "losses": 16,
+      "losses": 17,
       "espnId": "3"
     },
     {
@@ -158,18 +158,18 @@
     {
       "code": "SAC",
       "wins": 2,
-      "losses": 19,
+      "losses": 20,
       "espnId": "23"
     },
     {
       "code": "SAS",
-      "wins": 19,
+      "wins": 20,
       "losses": 5,
       "espnId": "24"
     },
     {
       "code": "TOR",
-      "wins": 8,
+      "wins": 9,
       "losses": 13,
       "espnId": "28"
     },
