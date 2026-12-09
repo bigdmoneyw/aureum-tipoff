@@ -2,7 +2,7 @@
   "format": "aureum-forecast-v2",
   "version": "aureum-conditions-v2",
   "season": 2027,
-  "retrievedAt": "2026-12-08T19:01:21.621Z",
+  "retrievedAt": "2026-12-09T05:00:37.427Z",
   "sourceArchiveCollectedAt": "2026-12-07T03:22:57.253Z",
   "weights": [
     0.2241884729864172,
@@ -3197,7 +3197,7 @@
       "games": 23
     }
   },
-  "todayDate": "2026-12-08",
+  "todayDate": "2026-12-09",
   "throughDate": "2026-12-06",
   "horizonModels": {
     "7": {
@@ -3766,13 +3766,13 @@
     "enabled": false,
     "retrospectiveBetter": false,
     "reason": "Observed postgame participation cannot establish an actionable pregame injury effect; pregame validation required.",
-    "beta": 0.05372053433924039,
-    "trainingGames": 1175,
+    "beta": 0.05597974730478854,
+    "trainingGames": 1182,
     "games": 287,
     "trainingThrough": "2026-04-12",
     "testFrom": "2026-10-26",
     "testThrough": "2026-12-06",
-    "brier": 0.2178744628418844,
+    "brier": 0.21790426527808612,
     "baselineBrier": 0.21718866458475264,
     "previousSeasonTraining": true,
     "method": "Retrospective conditional test using explicitly listed nonparticipants and prior played-game minutes. Realized participation was not known before tipoff. Not an individual causal impact or a prospective injury forecast."
@@ -7460,7 +7460,7 @@
     }
   },
   "playerCoverage": 335,
-  "historicalPlayerCoverage": 1223,
+  "historicalPlayerCoverage": 1230,
   "limitations": "Current-season holdout is retrospective; player model uses realized participation and prior minutes as a conditional proxy, not verified impact or a causal effect.",
   "dataProvenance": {
     "format": "aureum-regular-season-input-hashes-v1",
