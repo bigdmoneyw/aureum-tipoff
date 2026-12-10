@@ -2,7 +2,7 @@
   "format": "aureum-completed-games-v1",
   "season": 2027,
   "source": "ESPN dated scoreboard game results",
-  "retrievedAt": "2026-12-09T17:50:30.959Z",
+  "retrievedAt": "2026-12-10T07:33:49.609Z",
   "count": 342,
   "notes": "Completed games only; scores are historical observations, never pregame forecasts.",
   "games": [
@@ -16,7 +16,7 @@
       "neutral": false,
       "competition": "nba-regular-season",
       "seasonType": 2,
-      "sourceAt": "2026-12-09T17:50:30.959Z"
+      "sourceAt": "2026-12-10T07:33:49.609Z"
     },
     {
       "id": "401937079",
@@ -28,7 +28,7 @@
       "neutral": false,
       "competition": "nba-regular-season",
       "seasonType": 2,
-      "sourceAt": "2026-12-09T17:50:30.959Z"
+      "sourceAt": "2026-12-10T07:33:49.609Z"
     },
     {
       "id": "401937105",
@@ -40,7 +40,7 @@
       "neutral": false,
       "competition": "nba-regular-season",
       "seasonType": 2,
-      "sourceAt": "2026-12-09T17:50:30.959Z"
+      "sourceAt": "2026-12-10T07:33:49.609Z"
     },
     {
       "id": "401937106",
@@ -52,7 +52,7 @@
       "neutral": false,
       "competition": "nba-regular-season",
       "seasonType": 2,
-      "sourceAt": "2026-12-09T17:50:30.959Z"
+      "sourceAt": "2026-12-10T07:33:49.609Z"
     },
     {
       "id": "401937104",
@@ -64,7 +64,7 @@
       "neutral": false,
       "competition": "nba-regular-season",
       "seasonType": 2,
-      "sourceAt": "2026-12-09T17:50:30.959Z"
+      "sourceAt": "2026-12-10T07:33:49.609Z"
     },
     {
       "id": "401937103",
@@ -76,7 +76,7 @@
       "neutral": false,
       "competition": "nba-regular-season",
       "seasonType": 2,
-      "sourceAt": "2026-12-09T17:50:30.959Z"
+      "sourceAt": "2026-12-10T07:33:49.609Z"
     },
     {
       "id": "401937102",
@@ -88,7 +88,7 @@
       "neutral": false,
       "competition": "nba-regular-season",
       "seasonType": 2,
-      "sourceAt": "2026-12-09T17:50:30.959Z"
+      "sourceAt": "2026-12-10T07:33:49.609Z"
     },
     {
       "id": "401937100",
@@ -100,7 +100,7 @@
       "neutral": false,
       "competition": "nba-regular-season",
       "seasonType": 2,
-      "sourceAt": "2026-12-09T17:50:30.959Z"
+      "sourceAt": "2026-12-10T07:33:49.609Z"
     },
     {
       "id": "401937101",
@@ -112,7 +112,7 @@
       "neutral": false,
       "competition": "nba-regular-season",
       "seasonType": 2,
-      "sourceAt": "2026-12-09T17:50:30.959Z"
+      "sourceAt": "2026-12-10T07:33:49.609Z"
     },
     {
       "id": "401937098",
@@ -124,7 +124,7 @@
       "neutral": false,
       "competition": "nba-regular-season",
       "seasonType": 2,
-      "sourceAt": "2026-12-09T17:50:30.959Z"
+      "sourceAt": "2026-12-10T07:33:49.609Z"
     },
     {
       "id": "401937099",
@@ -136,7 +136,7 @@
       "neutral": false,
       "competition": "nba-regular-season",
       "seasonType": 2,
-      "sourceAt": "2026-12-09T17:50:30.959Z"
+      "sourceAt": "2026-12-10T07:33:49.609Z"
     },
     {
       "id": "401937097",
@@ -148,7 +148,7 @@
       "neutral": false,
       "competition": "nba-regular-season",
       "seasonType": 2,
-      "sourceAt": "2026-12-09T17:50:30.959Z"
+      "sourceAt": "2026-12-10T07:33:49.609Z"
     },
     {
       "id": "401937096",
@@ -160,7 +160,7 @@
       "neutral": false,
       "competition": "nba-regular-season",
       "seasonType": 2,
-      "sourceAt": "2026-12-09T17:50:30.959Z"
+      "sourceAt": "2026-12-10T07:33:49.609Z"
     },
     {
       "id": "401909453",
