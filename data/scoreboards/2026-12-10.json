@@ -2,7 +2,7 @@
   "format": "aureum-scoreboard-v1",
   "source": "ESPN NBA scoreboard and standings (third-party; not NBA official)",
   "requestedDate": "2026-12-10",
-  "retrievedAt": "2026-12-10T07:33:49.609Z",
+  "retrievedAt": "2026-12-11T01:28:37.966Z",
   "events": [
     {
       "id": "401937107",
@@ -12,8 +12,8 @@
       "status": {
         "type": {
           "completed": false,
-          "state": "pre",
-          "shortDetail": "12/10 - 7:00 PM EST"
+          "state": "in",
+          "shortDetail": "Halftime"
         }
       },
       "competitions": [
@@ -25,14 +25,14 @@
               "team": {
                 "abbreviation": "CHA"
               },
-              "score": ""
+              "score": "62"
             },
             {
               "homeAway": "away",
               "team": {
                 "abbreviation": "NYK"
               },
-              "score": ""
+              "score": "51"
             }
           ]
         }
@@ -46,8 +46,8 @@
       "status": {
         "type": {
           "completed": false,
-          "state": "pre",
-          "shortDetail": "12/10 - 7:00 PM EST"
+          "state": "in",
+          "shortDetail": "8:56 - 3rd"
         }
       },
       "competitions": [
@@ -59,14 +59,14 @@
               "team": {
                 "abbreviation": "ORL"
               },
-              "score": ""
+              "score": "62"
             },
             {
               "homeAway": "away",
               "team": {
                 "abbreviation": "CHI"
               },
-              "score": ""
+              "score": "59"
             }
           ]
         }
@@ -80,8 +80,8 @@
       "status": {
         "type": {
           "completed": false,
-          "state": "pre",
-          "shortDetail": "12/10 - 7:00 PM EST"
+          "state": "in",
+          "shortDetail": "10:31 - 3rd"
         }
       },
       "competitions": [
@@ -93,14 +93,14 @@
               "team": {
                 "abbreviation": "WAS"
               },
-              "score": ""
+              "score": "56"
             },
             {
               "homeAway": "away",
               "team": {
                 "abbreviation": "IND"
               },
-              "score": ""
+              "score": "54"
             }
           ]
         }
@@ -114,8 +114,8 @@
       "status": {
         "type": {
           "completed": false,
-          "state": "pre",
-          "shortDetail": "12/10 - 7:00 PM EST"
+          "state": "in",
+          "shortDetail": "7:22 - 3rd"
         }
       },
       "competitions": [
@@ -127,14 +127,14 @@
               "team": {
                 "abbreviation": "PHI"
               },
-              "score": ""
+              "score": "51"
             },
             {
               "homeAway": "away",
               "team": {
                 "abbreviation": "DET"
               },
-              "score": ""
+              "score": "77"
             }
           ]
         }
@@ -148,8 +148,8 @@
       "status": {
         "type": {
           "completed": false,
-          "state": "pre",
-          "shortDetail": "12/10 - 7:30 PM EST"
+          "state": "in",
+          "shortDetail": "5:34 - 2nd"
         }
       },
       "competitions": [
@@ -161,14 +161,14 @@
               "team": {
                 "abbreviation": "BKN"
               },
-              "score": ""
+              "score": "39"
             },
             {
               "homeAway": "away",
               "team": {
                 "abbreviation": "NOP"
               },
-              "score": ""
+              "score": "39"
             }
           ]
         }
@@ -182,8 +182,8 @@
       "status": {
         "type": {
           "completed": false,
-          "state": "pre",
-          "shortDetail": "12/10 - 7:30 PM EST"
+          "state": "in",
+          "shortDetail": "4:02 - 2nd"
         }
       },
       "competitions": [
@@ -195,14 +195,14 @@
               "team": {
                 "abbreviation": "MIA"
               },
-              "score": ""
+              "score": "55"
             },
             {
               "homeAway": "away",
               "team": {
                 "abbreviation": "CLE"
               },
-              "score": ""
+              "score": "35"
             }
           ]
         }
@@ -216,8 +216,8 @@
       "status": {
         "type": {
           "completed": false,
-          "state": "pre",
-          "shortDetail": "12/10 - 8:00 PM EST"
+          "state": "in",
+          "shortDetail": "3:05 - 1st"
         }
       },
       "competitions": [
@@ -229,14 +229,14 @@
               "team": {
                 "abbreviation": "MIL"
               },
-              "score": ""
+              "score": "18"
             },
             {
               "homeAway": "away",
               "team": {
                 "abbreviation": "TOR"
               },
-              "score": ""
+              "score": "18"
             }
           ]
         }
@@ -250,8 +250,8 @@
       "status": {
         "type": {
           "completed": false,
-          "state": "pre",
-          "shortDetail": "12/10 - 8:00 PM EST"
+          "state": "in",
+          "shortDetail": "4:17 - 1st"
         }
       },
       "competitions": [
@@ -263,14 +263,14 @@
               "team": {
                 "abbreviation": "DAL"
               },
-              "score": ""
+              "score": "26"
             },
             {
               "homeAway": "away",
               "team": {
                 "abbreviation": "POR"
               },
-              "score": ""
+              "score": "24"
             }
           ]
         }
