@@ -2,7 +2,7 @@
   "format": "aureum-scoreboard-v1",
   "source": "ESPN NBA scoreboard and standings (third-party; not NBA official)",
   "requestedDate": "2026-12-10",
-  "retrievedAt": "2026-12-11T01:28:37.966Z",
+  "retrievedAt": "2026-12-11T18:01:54.941Z",
   "events": [
     {
       "id": "401937107",
@@ -11,9 +11,9 @@
       "seasonType": 2,
       "status": {
         "type": {
-          "completed": false,
-          "state": "in",
-          "shortDetail": "Halftime"
+          "completed": true,
+          "state": "post",
+          "shortDetail": "Final"
         }
       },
       "competitions": [
@@ -25,14 +25,14 @@
               "team": {
                 "abbreviation": "CHA"
               },
-              "score": "62"
+              "score": "103"
             },
             {
               "homeAway": "away",
               "team": {
                 "abbreviation": "NYK"
               },
-              "score": "51"
+              "score": "114"
             }
           ]
         }
@@ -45,9 +45,9 @@
       "seasonType": 2,
       "status": {
         "type": {
-          "completed": false,
-          "state": "in",
-          "shortDetail": "8:56 - 3rd"
+          "completed": true,
+          "state": "post",
+          "shortDetail": "Final"
         }
       },
       "competitions": [
@@ -59,14 +59,14 @@
               "team": {
                 "abbreviation": "ORL"
               },
-              "score": "62"
+              "score": "101"
             },
             {
               "homeAway": "away",
               "team": {
                 "abbreviation": "CHI"
               },
-              "score": "59"
+              "score": "106"
             }
           ]
         }
@@ -79,9 +79,9 @@
       "seasonType": 2,
       "status": {
         "type": {
-          "completed": false,
-          "state": "in",
-          "shortDetail": "10:31 - 3rd"
+          "completed": true,
+          "state": "post",
+          "shortDetail": "Final"
         }
       },
       "competitions": [
@@ -93,14 +93,14 @@
               "team": {
                 "abbreviation": "WAS"
               },
-              "score": "56"
+              "score": "106"
             },
             {
               "homeAway": "away",
               "team": {
                 "abbreviation": "IND"
               },
-              "score": "54"
+              "score": "105"
             }
           ]
         }
@@ -113,9 +113,9 @@
       "seasonType": 2,
       "status": {
         "type": {
-          "completed": false,
-          "state": "in",
-          "shortDetail": "7:22 - 3rd"
+          "completed": true,
+          "state": "post",
+          "shortDetail": "Final"
         }
       },
       "competitions": [
@@ -127,14 +127,14 @@
               "team": {
                 "abbreviation": "PHI"
               },
-              "score": "51"
+              "score": "93"
             },
             {
               "homeAway": "away",
               "team": {
                 "abbreviation": "DET"
               },
-              "score": "77"
+              "score": "110"
             }
           ]
         }
@@ -147,9 +147,9 @@
       "seasonType": 2,
       "status": {
         "type": {
-          "completed": false,
-          "state": "in",
-          "shortDetail": "5:34 - 2nd"
+          "completed": true,
+          "state": "post",
+          "shortDetail": "Final/OT"
         }
       },
       "competitions": [
@@ -161,14 +161,14 @@
               "team": {
                 "abbreviation": "BKN"
               },
-              "score": "39"
+              "score": "121"
             },
             {
               "homeAway": "away",
               "team": {
                 "abbreviation": "NOP"
               },
-              "score": "39"
+              "score": "116"
             }
           ]
         }
@@ -181,9 +181,9 @@
       "seasonType": 2,
       "status": {
         "type": {
-          "completed": false,
-          "state": "in",
-          "shortDetail": "4:02 - 2nd"
+          "completed": true,
+          "state": "post",
+          "shortDetail": "Final"
         }
       },
       "competitions": [
@@ -195,14 +195,14 @@
               "team": {
                 "abbreviation": "MIA"
               },
-              "score": "55"
+              "score": "139"
             },
             {
               "homeAway": "away",
               "team": {
                 "abbreviation": "CLE"
               },
-              "score": "35"
+              "score": "89"
             }
           ]
         }
@@ -215,9 +215,9 @@
       "seasonType": 2,
       "status": {
         "type": {
-          "completed": false,
-          "state": "in",
-          "shortDetail": "3:05 - 1st"
+          "completed": true,
+          "state": "post",
+          "shortDetail": "Final"
         }
       },
       "competitions": [
@@ -229,14 +229,14 @@
               "team": {
                 "abbreviation": "MIL"
               },
-              "score": "18"
+              "score": "119"
             },
             {
               "homeAway": "away",
               "team": {
                 "abbreviation": "TOR"
               },
-              "score": "18"
+              "score": "130"
             }
           ]
         }
@@ -249,9 +249,9 @@
       "seasonType": 2,
       "status": {
         "type": {
-          "completed": false,
-          "state": "in",
-          "shortDetail": "4:17 - 1st"
+          "completed": true,
+          "state": "post",
+          "shortDetail": "Final"
         }
       },
       "competitions": [
@@ -263,14 +263,14 @@
               "team": {
                 "abbreviation": "DAL"
               },
-              "score": "26"
+              "score": "129"
             },
             {
               "homeAway": "away",
               "team": {
                 "abbreviation": "POR"
               },
-              "score": "24"
+              "score": "95"
             }
           ]
         }
@@ -283,9 +283,9 @@
       "seasonType": 2,
       "status": {
         "type": {
-          "completed": false,
-          "state": "pre",
-          "shortDetail": "12/10 - 9:00 PM EST"
+          "completed": true,
+          "state": "post",
+          "shortDetail": "Final"
         }
       },
       "competitions": [
@@ -297,14 +297,14 @@
               "team": {
                 "abbreviation": "PHX"
               },
-              "score": ""
+              "score": "104"
             },
             {
               "homeAway": "away",
               "team": {
                 "abbreviation": "OKC"
               },
-              "score": ""
+              "score": "123"
             }
           ]
         }
@@ -317,9 +317,9 @@
       "seasonType": 2,
       "status": {
         "type": {
-          "completed": false,
-          "state": "pre",
-          "shortDetail": "12/10 - 10:00 PM EST"
+          "completed": true,
+          "state": "post",
+          "shortDetail": "Final"
         }
       },
       "competitions": [
@@ -331,14 +331,14 @@
               "team": {
                 "abbreviation": "GSW"
               },
-              "score": ""
+              "score": "142"
             },
             {
               "homeAway": "away",
               "team": {
                 "abbreviation": "DEN"
               },
-              "score": ""
+              "score": "117"
             }
           ]
         }
@@ -351,9 +351,9 @@
       "seasonType": 2,
       "status": {
         "type": {
-          "completed": false,
-          "state": "pre",
-          "shortDetail": "12/10 - 10:00 PM EST"
+          "completed": true,
+          "state": "post",
+          "shortDetail": "Final"
         }
       },
       "competitions": [
@@ -365,14 +365,14 @@
               "team": {
                 "abbreviation": "LAL"
               },
-              "score": ""
+              "score": "119"
             },
             {
               "homeAway": "away",
               "team": {
                 "abbreviation": "UTA"
               },
-              "score": ""
+              "score": "120"
             }
           ]
         }
@@ -385,9 +385,9 @@
       "seasonType": 2,
       "status": {
         "type": {
-          "completed": false,
-          "state": "pre",
-          "shortDetail": "12/10 - 10:00 PM EST"
+          "completed": true,
+          "state": "post",
+          "shortDetail": "Final"
         }
       },
       "competitions": [
@@ -399,14 +399,14 @@
               "team": {
                 "abbreviation": "SAC"
               },
-              "score": ""
+              "score": "109"
             },
             {
               "homeAway": "away",
               "team": {
                 "abbreviation": "MIN"
               },
-              "score": ""
+              "score": "106"
             }
           ]
         }
@@ -419,9 +419,9 @@
       "seasonType": 2,
       "status": {
         "type": {
-          "completed": false,
-          "state": "pre",
-          "shortDetail": "12/10 - 10:30 PM EST"
+          "completed": true,
+          "state": "post",
+          "shortDetail": "Final"
         }
       },
       "competitions": [
@@ -433,14 +433,14 @@
               "team": {
                 "abbreviation": "LAC"
               },
-              "score": ""
+              "score": "113"
             },
             {
               "homeAway": "away",
               "team": {
                 "abbreviation": "HOU"
               },
-              "score": ""
+              "score": "127"
             }
           ]
         }
