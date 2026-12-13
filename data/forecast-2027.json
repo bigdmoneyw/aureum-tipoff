@@ -2,8 +2,8 @@
   "format": "aureum-forecast-v1",
   "version": "aureum-elo-rest-form-v1",
   "season": 2027,
-  "retrievedAt": "2026-12-12T09:27:54.773Z",
-  "sourceArchiveCollectedAt": "2026-12-12T09:27:50.315Z",
+  "retrievedAt": "2026-12-13T01:57:56.008Z",
+  "sourceArchiveCollectedAt": "2026-12-13T01:57:50.868Z",
   "source": "ESPN archived completed scores",
   "features": [
     "ratingDifferencePer100",
@@ -256,9 +256,8 @@
       "games": 24
     },
     "MEM": {
-      "rating": 1550.5186612172163,
+      "rating": 1555.2229251054162,
       "results": [
-        1,
         0,
         1,
         1,
@@ -267,10 +266,11 @@
         0,
         0,
         1,
-        0
+        0,
+        1
       ],
-      "lastDate": "2026-12-08",
-      "games": 25
+      "lastDate": "2026-12-12",
+      "games": 26
     },
     "MIA": {
       "rating": 1562.296194589966,
@@ -290,21 +290,21 @@
       "games": 23
     },
     "MIL": {
-      "rating": 1400.6871785609737,
+      "rating": 1395.9829146727739,
       "results": [
         0,
-        0,
         1,
         0,
         0,
         1,
         1,
         1,
+        0,
         0,
         0
       ],
-      "lastDate": "2026-12-10",
-      "games": 25
+      "lastDate": "2026-12-12",
+      "games": 26
     },
     "MIN": {
       "rating": 1571.5342581708564,
@@ -533,17 +533,17 @@
     "trainingGames": 222,
     "trainingThrough": "2026-11-25",
     "testFrom": "2026-11-27",
-    "testThrough": "2026-12-10",
-    "games": 85,
-    "accuracy": 0.5176470588235295,
-    "brier": 0.25307044462937245,
-    "logLoss": 0.7024509022260348,
+    "testThrough": "2026-12-12",
+    "games": 86,
+    "accuracy": 0.5232558139534884,
+    "brier": 0.25067053818000085,
+    "logLoss": 0.6971132482011292,
     "homeRateBaseline": 0.527027027027027,
-    "baselineAccuracy": 0.4823529411764706,
-    "baselineBrier": 0.2516843552614617
+    "baselineAccuracy": 0.4883720930232558,
+    "baselineBrier": 0.251358995702176
   },
-  "archiveGames": 355,
-  "throughDate": "2026-12-10",
+  "archiveGames": 356,
+  "throughDate": "2026-12-12",
   "todayState": {
     "ATL": {
       "rating": 1540.7029620484477,
