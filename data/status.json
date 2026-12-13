@@ -1,10 +1,9 @@
 {
   "format": "aureum-data-status-v1",
   "source": "ESPN NBA scoreboard and standings (third-party; not NBA official)",
-  "retrievedAt": "2026-12-13T01:57:50.868Z",
+  "retrievedAt": "2026-12-13T15:53:49.680Z",
   "season": 2027,
   "dates": [
-    "2026-12-08",
     "2026-12-09",
     "2026-12-10",
     "2026-12-11",
@@ -12,7 +11,8 @@
     "2026-12-13",
     "2026-12-14",
     "2026-12-15",
-    "2026-12-16"
+    "2026-12-16",
+    "2026-12-17"
   ],
-  "gameCount": 56
+  "gameCount": 57
 }
