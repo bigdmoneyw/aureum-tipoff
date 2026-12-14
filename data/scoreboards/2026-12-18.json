@@ -1,0 +1,416 @@
+{
+  "format": "aureum-scoreboard-v1",
+  "source": "ESPN NBA scoreboard and standings (third-party; not NBA official)",
+  "requestedDate": "2026-12-18",
+  "retrievedAt": "2026-12-14T06:22:39.433Z",
+  "events": [
+    {
+      "id": "401910133",
+      "date": "2026-12-19T00:00Z",
+      "competition": "nba-regular-season",
+      "seasonType": 2,
+      "status": {
+        "type": {
+          "completed": false,
+          "state": "pre",
+          "shortDetail": "12/18 - 7:00 PM EST"
+        }
+      },
+      "competitions": [
+        {
+          "neutralSite": false,
+          "competitors": [
+            {
+              "homeAway": "home",
+              "team": {
+                "abbreviation": "CHA"
+              },
+              "score": ""
+            },
+            {
+              "homeAway": "away",
+              "team": {
+                "abbreviation": "OKC"
+              },
+              "score": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401910135",
+      "date": "2026-12-19T00:00Z",
+      "competition": "nba-regular-season",
+      "seasonType": 2,
+      "status": {
+        "type": {
+          "completed": false,
+          "state": "pre",
+          "shortDetail": "12/18 - 7:00 PM EST"
+        }
+      },
+      "competitions": [
+        {
+          "neutralSite": false,
+          "competitors": [
+            {
+              "homeAway": "home",
+              "team": {
+                "abbreviation": "WAS"
+              },
+              "score": ""
+            },
+            {
+              "homeAway": "away",
+              "team": {
+                "abbreviation": "NYK"
+              },
+              "score": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401910139",
+      "date": "2026-12-19T00:00Z",
+      "competition": "nba-regular-season",
+      "seasonType": 2,
+      "status": {
+        "type": {
+          "completed": false,
+          "state": "pre",
+          "shortDetail": "12/18 - 7:00 PM EST"
+        }
+      },
+      "competitions": [
+        {
+          "neutralSite": false,
+          "competitors": [
+            {
+              "homeAway": "home",
+              "team": {
+                "abbreviation": "TOR"
+              },
+              "score": ""
+            },
+            {
+              "homeAway": "away",
+              "team": {
+                "abbreviation": "GSW"
+              },
+              "score": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401910136",
+      "date": "2026-12-19T00:30Z",
+      "competition": "nba-regular-season",
+      "seasonType": 2,
+      "status": {
+        "type": {
+          "completed": false,
+          "state": "pre",
+          "shortDetail": "12/18 - 7:30 PM EST"
+        }
+      },
+      "competitions": [
+        {
+          "neutralSite": false,
+          "competitors": [
+            {
+              "homeAway": "home",
+              "team": {
+                "abbreviation": "BOS"
+              },
+              "score": ""
+            },
+            {
+              "homeAway": "away",
+              "team": {
+                "abbreviation": "UTA"
+              },
+              "score": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401910137",
+      "date": "2026-12-19T00:30Z",
+      "competition": "nba-regular-season",
+      "seasonType": 2,
+      "status": {
+        "type": {
+          "completed": false,
+          "state": "pre",
+          "shortDetail": "12/18 - 7:30 PM EST"
+        }
+      },
+      "competitions": [
+        {
+          "neutralSite": false,
+          "competitors": [
+            {
+              "homeAway": "home",
+              "team": {
+                "abbreviation": "BKN"
+              },
+              "score": ""
+            },
+            {
+              "homeAway": "away",
+              "team": {
+                "abbreviation": "ORL"
+              },
+              "score": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401910138",
+      "date": "2026-12-19T00:30Z",
+      "competition": "nba-regular-season",
+      "seasonType": 2,
+      "status": {
+        "type": {
+          "completed": false,
+          "state": "pre",
+          "shortDetail": "12/18 - 7:30 PM EST"
+        }
+      },
+      "competitions": [
+        {
+          "neutralSite": false,
+          "competitors": [
+            {
+              "homeAway": "home",
+              "team": {
+                "abbreviation": "DET"
+              },
+              "score": ""
+            },
+            {
+              "homeAway": "away",
+              "team": {
+                "abbreviation": "CLE"
+              },
+              "score": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401910134",
+      "date": "2026-12-19T01:00Z",
+      "competition": "nba-regular-season",
+      "seasonType": 2,
+      "status": {
+        "type": {
+          "completed": false,
+          "state": "pre",
+          "shortDetail": "12/18 - 8:00 PM EST"
+        }
+      },
+      "competitions": [
+        {
+          "neutralSite": false,
+          "competitors": [
+            {
+              "homeAway": "home",
+              "team": {
+                "abbreviation": "MIA"
+              },
+              "score": ""
+            },
+            {
+              "homeAway": "away",
+              "team": {
+                "abbreviation": "LAC"
+              },
+              "score": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401910140",
+      "date": "2026-12-19T01:00Z",
+      "competition": "nba-regular-season",
+      "seasonType": 2,
+      "status": {
+        "type": {
+          "completed": false,
+          "state": "pre",
+          "shortDetail": "12/18 - 8:00 PM EST"
+        }
+      },
+      "competitions": [
+        {
+          "neutralSite": false,
+          "competitors": [
+            {
+              "homeAway": "home",
+              "team": {
+                "abbreviation": "MEM"
+              },
+              "score": ""
+            },
+            {
+              "homeAway": "away",
+              "team": {
+                "abbreviation": "HOU"
+              },
+              "score": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401910141",
+      "date": "2026-12-19T01:00Z",
+      "competition": "nba-regular-season",
+      "seasonType": 2,
+      "status": {
+        "type": {
+          "completed": false,
+          "state": "pre",
+          "shortDetail": "12/18 - 8:00 PM EST"
+        }
+      },
+      "competitions": [
+        {
+          "neutralSite": false,
+          "competitors": [
+            {
+              "homeAway": "home",
+              "team": {
+                "abbreviation": "MIL"
+              },
+              "score": ""
+            },
+            {
+              "homeAway": "away",
+              "team": {
+                "abbreviation": "PHX"
+              },
+              "score": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401910142",
+      "date": "2026-12-19T01:00Z",
+      "competition": "nba-regular-season",
+      "seasonType": 2,
+      "status": {
+        "type": {
+          "completed": false,
+          "state": "pre",
+          "shortDetail": "12/18 - 8:00 PM EST"
+        }
+      },
+      "competitions": [
+        {
+          "neutralSite": false,
+          "competitors": [
+            {
+              "homeAway": "home",
+              "team": {
+                "abbreviation": "MIN"
+              },
+              "score": ""
+            },
+            {
+              "homeAway": "away",
+              "team": {
+                "abbreviation": "LAL"
+              },
+              "score": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401910143",
+      "date": "2026-12-19T01:00Z",
+      "competition": "nba-regular-season",
+      "seasonType": 2,
+      "status": {
+        "type": {
+          "completed": false,
+          "state": "pre",
+          "shortDetail": "12/18 - 8:00 PM EST"
+        }
+      },
+      "competitions": [
+        {
+          "neutralSite": false,
+          "competitors": [
+            {
+              "homeAway": "home",
+              "team": {
+                "abbreviation": "NOP"
+              },
+              "score": ""
+            },
+            {
+              "homeAway": "away",
+              "team": {
+                "abbreviation": "SAC"
+              },
+              "score": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401910144",
+      "date": "2026-12-19T01:00Z",
+      "competition": "nba-regular-season",
+      "seasonType": 2,
+      "status": {
+        "type": {
+          "completed": false,
+          "state": "pre",
+          "shortDetail": "12/18 - 8:00 PM EST"
+        }
+      },
+      "competitions": [
+        {
+          "neutralSite": false,
+          "competitors": [
+            {
+              "homeAway": "home",
+              "team": {
+                "abbreviation": "SAS"
+              },
+              "score": ""
+            },
+            {
+              "homeAway": "away",
+              "team": {
+                "abbreviation": "CHI"
+              },
+              "score": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
