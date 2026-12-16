@@ -3700,7 +3700,7 @@
     "baselineBrier": 0.25,
     "sampleStatus": "insufficient-for-reliability-claims",
     "timingWarnings": 0,
-    "newlyLocked": 1,
+    "newlyLocked": 0,
     "skippedPendingGames": 2,
     "sourceArchiveFresh": true
   }
