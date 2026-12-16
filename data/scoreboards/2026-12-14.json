@@ -2,7 +2,7 @@
   "format": "aureum-scoreboard-v1",
   "source": "ESPN NBA scoreboard and standings (third-party; not NBA official)",
   "requestedDate": "2026-12-14",
-  "retrievedAt": "2026-12-15T04:58:51.340Z",
+  "retrievedAt": "2026-12-16T02:13:20.244Z",
   "events": [
     {
       "id": "401910104",
@@ -351,9 +351,9 @@
       "seasonType": 2,
       "status": {
         "type": {
-          "completed": false,
-          "state": "in",
-          "shortDetail": "7:38 - 4th"
+          "completed": true,
+          "state": "post",
+          "shortDetail": "Final"
         }
       },
       "competitions": [
@@ -365,14 +365,14 @@
               "team": {
                 "abbreviation": "LAL"
               },
-              "score": "93"
+              "score": "111"
             },
             {
               "homeAway": "away",
               "team": {
                 "abbreviation": "NOP"
               },
-              "score": "90"
+              "score": "103"
             }
           ]
         }
