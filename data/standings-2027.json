@@ -3,7 +3,7 @@
   "source": "ESPN NBA scoreboard and standings (third-party; not NBA official)",
   "season": 2027,
   "sourceUrl": "https://www.espn.com/nba/standings",
-  "retrievedAt": "2026-12-16T23:01:15.096Z",
+  "retrievedAt": "2026-12-17T05:42:09.772Z",
   "records": [
     {
       "code": "ATL",
@@ -14,36 +14,36 @@
     {
       "code": "BKN",
       "wins": 9,
-      "losses": 16,
+      "losses": 17,
       "espnId": "17"
     },
     {
       "code": "BOS",
-      "wins": 18,
+      "wins": 19,
       "losses": 8,
       "espnId": "2"
     },
     {
       "code": "CHA",
-      "wins": 7,
+      "wins": 8,
       "losses": 17,
       "espnId": "30"
     },
     {
       "code": "CHI",
-      "wins": 10,
+      "wins": 11,
       "losses": 15,
       "espnId": "4"
     },
     {
       "code": "CLE",
-      "wins": 10,
+      "wins": 11,
       "losses": 16,
       "espnId": "5"
     },
     {
       "code": "DAL",
-      "wins": 14,
+      "wins": 15,
       "losses": 10,
       "espnId": "6"
     },
@@ -56,85 +56,85 @@
     {
       "code": "DET",
       "wins": 15,
-      "losses": 10,
+      "losses": 11,
       "espnId": "8"
     },
     {
       "code": "GSW",
       "wins": 14,
-      "losses": 11,
+      "losses": 12,
       "espnId": "9"
     },
     {
       "code": "HOU",
-      "wins": 19,
+      "wins": 20,
       "losses": 7,
       "espnId": "10"
     },
     {
       "code": "IND",
-      "wins": 10,
+      "wins": 11,
       "losses": 15,
       "espnId": "11"
     },
     {
       "code": "LAC",
       "wins": 5,
-      "losses": 19,
+      "losses": 20,
       "espnId": "12"
     },
     {
       "code": "LAL",
-      "wins": 19,
+      "wins": 20,
       "losses": 6,
       "espnId": "13"
     },
     {
       "code": "MEM",
-      "wins": 18,
+      "wins": 19,
       "losses": 9,
       "espnId": "29"
     },
     {
       "code": "MIA",
       "wins": 17,
-      "losses": 8,
+      "losses": 9,
       "espnId": "14"
     },
     {
       "code": "MIL",
       "wins": 5,
-      "losses": 22,
+      "losses": 23,
       "espnId": "15"
     },
     {
       "code": "MIN",
       "wins": 20,
-      "losses": 7,
+      "losses": 8,
       "espnId": "16"
     },
     {
       "code": "NOP",
       "wins": 8,
-      "losses": 19,
+      "losses": 20,
       "espnId": "3"
     },
     {
       "code": "NYK",
-      "wins": 14,
+      "wins": 15,
       "losses": 12,
       "espnId": "18"
     },
     {
       "code": "OKC",
-      "wins": 13,
+      "wins": 14,
       "losses": 12,
       "espnId": "25"
     },
     {
       "code": "ORL",
       "wins": 13,
-      "losses": 11,
+      "losses": 12,
       "espnId": "19"
     },
     {
@@ -145,7 +145,7 @@
     },
     {
       "code": "PHX",
-      "wins": 11,
+      "wins": 12,
       "losses": 14,
       "espnId": "21"
     },
@@ -158,31 +158,31 @@
     {
       "code": "SAC",
       "wins": 3,
-      "losses": 21,
+      "losses": 22,
       "espnId": "23"
     },
     {
       "code": "SAS",
-      "wins": 22,
+      "wins": 23,
       "losses": 5,
       "espnId": "24"
     },
     {
       "code": "TOR",
       "wins": 10,
-      "losses": 15,
+      "losses": 16,
       "espnId": "28"
     },
     {
       "code": "UTA",
       "wins": 7,
-      "losses": 20,
+      "losses": 21,
       "espnId": "26"
     },
     {
       "code": "WAS",
       "wins": 9,
-      "losses": 17,
+      "losses": 18,
       "espnId": "27"
     }
   ]
