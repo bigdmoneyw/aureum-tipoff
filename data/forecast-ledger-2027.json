@@ -4255,7 +4255,7 @@
     "sampleStatus": "insufficient-for-reliability-claims",
     "timingWarnings": 0,
     "newlyLocked": 0,
-    "skippedPendingGames": 0,
+    "skippedPendingGames": 1,
     "sourceArchiveFresh": true
   }
 }
