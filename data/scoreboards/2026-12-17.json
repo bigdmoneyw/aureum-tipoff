@@ -2,7 +2,7 @@
   "format": "aureum-scoreboard-v1",
   "source": "ESPN NBA scoreboard and standings (third-party; not NBA official)",
   "requestedDate": "2026-12-17",
-  "retrievedAt": "2026-12-17T23:35:23.992Z",
+  "retrievedAt": "2026-12-18T05:08:47.666Z",
   "events": [
     {
       "id": "401910130",
@@ -11,9 +11,9 @@
       "seasonType": 2,
       "status": {
         "type": {
-          "completed": false,
-          "state": "pre",
-          "shortDetail": "12/17 - 7:00 PM EST"
+          "completed": true,
+          "state": "post",
+          "shortDetail": "Final"
         }
       },
       "competitions": [
@@ -25,14 +25,14 @@
               "team": {
                 "abbreviation": "IND"
               },
-              "score": ""
+              "score": "100"
             },
             {
               "homeAway": "away",
               "team": {
                 "abbreviation": "POR"
               },
-              "score": ""
+              "score": "108"
             }
           ]
         }
@@ -45,9 +45,9 @@
       "seasonType": 2,
       "status": {
         "type": {
-          "completed": false,
-          "state": "pre",
-          "shortDetail": "12/17 - 7:00 PM EST"
+          "completed": true,
+          "state": "post",
+          "shortDetail": "Final"
         }
       },
       "competitions": [
@@ -59,14 +59,14 @@
               "team": {
                 "abbreviation": "PHI"
               },
-              "score": ""
+              "score": "111"
             },
             {
               "homeAway": "away",
               "team": {
                 "abbreviation": "DAL"
               },
-              "score": ""
+              "score": "108"
             }
           ]
         }
@@ -79,9 +79,9 @@
       "seasonType": 2,
       "status": {
         "type": {
-          "completed": false,
-          "state": "pre",
-          "shortDetail": "12/17 - 9:00 PM EST"
+          "completed": true,
+          "state": "post",
+          "shortDetail": "Final"
         }
       },
       "competitions": [
@@ -93,14 +93,14 @@
               "team": {
                 "abbreviation": "DEN"
               },
-              "score": ""
+              "score": "115"
             },
             {
               "homeAway": "away",
               "team": {
                 "abbreviation": "ATL"
               },
-              "score": ""
+              "score": "122"
             }
           ]
         }

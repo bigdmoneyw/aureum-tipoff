@@ -3,11 +3,11 @@
   "source": "ESPN NBA scoreboard and standings (third-party; not NBA official)",
   "season": 2027,
   "sourceUrl": "https://www.espn.com/nba/standings",
-  "retrievedAt": "2026-12-17T23:35:23.992Z",
+  "retrievedAt": "2026-12-18T05:08:47.666Z",
   "records": [
     {
       "code": "ATL",
-      "wins": 15,
+      "wins": 16,
       "losses": 10,
       "espnId": "1"
     },
@@ -44,13 +44,13 @@
     {
       "code": "DAL",
       "wins": 15,
-      "losses": 10,
+      "losses": 11,
       "espnId": "6"
     },
     {
       "code": "DEN",
       "wins": 14,
-      "losses": 10,
+      "losses": 11,
       "espnId": "7"
     },
     {
@@ -74,7 +74,7 @@
     {
       "code": "IND",
       "wins": 11,
-      "losses": 15,
+      "losses": 16,
       "espnId": "11"
     },
     {
@@ -139,7 +139,7 @@
     },
     {
       "code": "PHI",
-      "wins": 18,
+      "wins": 19,
       "losses": 9,
       "espnId": "20"
     },
@@ -151,7 +151,7 @@
     },
     {
       "code": "POR",
-      "wins": 15,
+      "wins": 16,
       "losses": 11,
       "espnId": "22"
     },
