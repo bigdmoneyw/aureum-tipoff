@@ -3766,7 +3766,13 @@
       "modelArchiveAt": "2026-12-16T15:18:28.023Z",
       "modelStateThrough": "2026-12-15",
       "modelInputSha256": "587cc18ca69924ef10b85565efd1464309429dfb7dda432129363df829e5bd05",
-      "modelTrainingThrough": "2026-04-12"
+      "modelTrainingThrough": "2026-04-12",
+      "result": {
+        "homeWon": false,
+        "homeScore": 115,
+        "awayScore": 122,
+        "recordedAt": "2026-12-18T05:52:34.976Z"
+      }
     },
     {
       "id": "401910130",
@@ -3800,7 +3806,13 @@
       "modelArchiveAt": "2026-12-17T05:42:09.772Z",
       "modelStateThrough": "2026-12-16",
       "modelInputSha256": "f0eb57dfd25cfc1d020c88d6702ffeb98afeee9dbb9f0b7a978e50c3ec433d67",
-      "modelTrainingThrough": "2026-04-12"
+      "modelTrainingThrough": "2026-04-12",
+      "result": {
+        "homeWon": false,
+        "homeScore": 100,
+        "awayScore": 108,
+        "recordedAt": "2026-12-18T05:52:34.976Z"
+      }
     },
     {
       "id": "401910131",
@@ -3834,7 +3846,13 @@
       "modelArchiveAt": "2026-12-17T05:42:09.772Z",
       "modelStateThrough": "2026-12-16",
       "modelInputSha256": "f0eb57dfd25cfc1d020c88d6702ffeb98afeee9dbb9f0b7a978e50c3ec433d67",
-      "modelTrainingThrough": "2026-04-12"
+      "modelTrainingThrough": "2026-04-12",
+      "result": {
+        "homeWon": true,
+        "homeScore": 111,
+        "awayScore": 108,
+        "recordedAt": "2026-12-18T05:52:34.976Z"
+      }
     },
     {
       "id": "401910133",
@@ -4246,16 +4264,16 @@
     }
   ],
   "evaluation": {
-    "settled": 97,
+    "settled": 100,
     "recorded": 112,
-    "brier": 0.2393835773195631,
-    "logLoss": 0.6722963707918177,
-    "accuracy": 0.6082474226804123,
+    "brier": 0.23896414003294947,
+    "logLoss": 0.6714397692501994,
+    "accuracy": 0.61,
     "baselineBrier": 0.25,
-    "sampleStatus": "insufficient-for-reliability-claims",
+    "sampleStatus": "ongoing-prospective-monitoring",
     "timingWarnings": 0,
     "newlyLocked": 0,
-    "skippedPendingGames": 1,
+    "skippedPendingGames": 4,
     "sourceArchiveFresh": true
   }
 }
