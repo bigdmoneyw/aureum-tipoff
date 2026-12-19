@@ -2,8 +2,8 @@
   "format": "aureum-forecast-v2",
   "version": "aureum-conditions-v2",
   "season": 2027,
-  "retrievedAt": "2026-12-19T12:43:56.013Z",
-  "sourceArchiveCollectedAt": "2026-12-19T11:54:25.714Z",
+  "retrievedAt": "2026-12-19T18:46:27.984Z",
+  "sourceArchiveCollectedAt": "2026-12-19T16:57:12.594Z",
   "weights": [
     0.2241884729864172,
     0.46952962929520586,
