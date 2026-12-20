@@ -2,7 +2,7 @@
   "format": "aureum-scoreboard-v1",
   "source": "ESPN NBA scoreboard and standings (third-party; not NBA official)",
   "requestedDate": "2026-12-19",
-  "retrievedAt": "2026-12-19T21:11:57.478Z",
+  "retrievedAt": "2026-12-20T00:51:55.503Z",
   "events": [
     {
       "id": "401910145",
@@ -12,8 +12,8 @@
       "status": {
         "type": {
           "completed": false,
-          "state": "pre",
-          "shortDetail": "12/19 - 6:00 PM EST"
+          "state": "in",
+          "shortDetail": "End of 3rd"
         }
       },
       "competitions": [
@@ -25,14 +25,14 @@
               "team": {
                 "abbreviation": "CHA"
               },
-              "score": ""
+              "score": "83"
             },
             {
               "homeAway": "away",
               "team": {
                 "abbreviation": "POR"
               },
-              "score": ""
+              "score": "81"
             }
           ]
         }
@@ -46,8 +46,8 @@
       "status": {
         "type": {
           "completed": false,
-          "state": "pre",
-          "shortDetail": "12/19 - 7:00 PM EST"
+          "state": "in",
+          "shortDetail": "7:34 - 2nd"
         }
       },
       "competitions": [
@@ -59,14 +59,14 @@
               "team": {
                 "abbreviation": "ATL"
               },
-              "score": ""
+              "score": "35"
             },
             {
               "homeAway": "away",
               "team": {
                 "abbreviation": "ORL"
               },
-              "score": ""
+              "score": "31"
             }
           ]
         }
