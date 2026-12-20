@@ -2,8 +2,8 @@
   "format": "aureum-forecast-v1",
   "version": "aureum-elo-rest-form-v1",
   "season": 2027,
-  "retrievedAt": "2026-12-20T14:25:43.208Z",
-  "sourceArchiveCollectedAt": "2026-12-20T14:25:30.999Z",
+  "retrievedAt": "2026-12-20T19:58:35.024Z",
+  "sourceArchiveCollectedAt": "2026-12-20T19:58:28.665Z",
   "source": "ESPN archived completed scores",
   "features": [
     "ratingDifferencePer100",
