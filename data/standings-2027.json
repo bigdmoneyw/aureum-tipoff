@@ -3,7 +3,7 @@
   "source": "ESPN NBA scoreboard and standings (third-party; not NBA official)",
   "season": 2027,
   "sourceUrl": "https://www.espn.com/nba/standings",
-  "retrievedAt": "2026-12-20T19:58:28.665Z",
+  "retrievedAt": "2026-12-20T23:27:16.902Z",
   "records": [
     {
       "code": "ATL",
@@ -13,7 +13,7 @@
     },
     {
       "code": "BKN",
-      "wins": 9,
+      "wins": 10,
       "losses": 18,
       "espnId": "17"
     },
@@ -68,7 +68,7 @@
     {
       "code": "HOU",
       "wins": 21,
-      "losses": 7,
+      "losses": 8,
       "espnId": "10"
     },
     {
@@ -92,7 +92,7 @@
     {
       "code": "MEM",
       "wins": 19,
-      "losses": 10,
+      "losses": 11,
       "espnId": "29"
     },
     {
@@ -145,7 +145,7 @@
     },
     {
       "code": "PHX",
-      "wins": 13,
+      "wins": 14,
       "losses": 14,
       "espnId": "21"
     },
@@ -169,7 +169,7 @@
     },
     {
       "code": "TOR",
-      "wins": 11,
+      "wins": 12,
       "losses": 16,
       "espnId": "28"
     },
@@ -182,7 +182,7 @@
     {
       "code": "WAS",
       "wins": 10,
-      "losses": 18,
+      "losses": 19,
       "espnId": "27"
     }
   ]
