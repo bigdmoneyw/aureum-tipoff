@@ -4787,7 +4787,7 @@
     "sampleStatus": "ongoing-prospective-monitoring",
     "timingWarnings": 0,
     "newlyLocked": 0,
-    "skippedPendingGames": 1,
+    "skippedPendingGames": 0,
     "sourceArchiveFresh": true
   }
 }
