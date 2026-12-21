@@ -4846,7 +4846,13 @@
       "modelArchiveAt": "2026-12-19T04:59:01.541Z",
       "modelStateThrough": "2026-12-18",
       "modelInputSha256": "b1254aa0203a9d98f38b0603a3f54e0d7ed220db570a4917e7a4fe08035b0b1d",
-      "modelTrainingThrough": "2026-04-12"
+      "modelTrainingThrough": "2026-04-12",
+      "result": {
+        "homeWon": false,
+        "homeScore": 124,
+        "awayScore": 132,
+        "recordedAt": "2026-12-21T16:08:18.926Z"
+      }
     },
     {
       "id": "401910154",
@@ -5332,15 +5338,15 @@
     }
   ],
   "evaluation": {
-    "settled": 125,
+    "settled": 126,
     "recorded": 139,
-    "brier": 0.2342831205443376,
-    "logLoss": 0.6611947069703817,
-    "accuracy": 0.624,
+    "brier": 0.23391132302882664,
+    "logLoss": 0.6604494261666968,
+    "accuracy": 0.626984126984127,
     "baselineBrier": 0.25,
     "sampleStatus": "ongoing-prospective-monitoring",
     "timingWarnings": 0,
-    "newlyLocked": 7,
+    "newlyLocked": 0,
     "skippedPendingGames": 0,
     "sourceArchiveFresh": true
   }
