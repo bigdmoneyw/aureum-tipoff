@@ -3,12 +3,12 @@
   "source": "ESPN NBA scoreboard and standings (third-party; not NBA official)",
   "season": 2027,
   "sourceUrl": "https://www.espn.com/nba/standings",
-  "retrievedAt": "2026-12-20T23:27:16.902Z",
+  "retrievedAt": "2026-12-21T05:23:56.208Z",
   "records": [
     {
       "code": "ATL",
       "wins": 17,
-      "losses": 10,
+      "losses": 11,
       "espnId": "1"
     },
     {
@@ -19,7 +19,7 @@
     },
     {
       "code": "BOS",
-      "wins": 20,
+      "wins": 21,
       "losses": 8,
       "espnId": "2"
     },
@@ -37,7 +37,7 @@
     },
     {
       "code": "CLE",
-      "wins": 11,
+      "wins": 12,
       "losses": 17,
       "espnId": "5"
     },
@@ -56,12 +56,12 @@
     {
       "code": "DET",
       "wins": 16,
-      "losses": 11,
+      "losses": 12,
       "espnId": "8"
     },
     {
       "code": "GSW",
-      "wins": 14,
+      "wins": 15,
       "losses": 13,
       "espnId": "9"
     },
@@ -97,14 +97,14 @@
     },
     {
       "code": "MIA",
-      "wins": 18,
+      "wins": 19,
       "losses": 9,
       "espnId": "14"
     },
     {
       "code": "MIL",
       "wins": 5,
-      "losses": 24,
+      "losses": 25,
       "espnId": "15"
     },
     {
@@ -116,7 +116,7 @@
     {
       "code": "NOP",
       "wins": 8,
-      "losses": 21,
+      "losses": 22,
       "espnId": "3"
     },
     {
@@ -127,7 +127,7 @@
     },
     {
       "code": "OKC",
-      "wins": 14,
+      "wins": 15,
       "losses": 13,
       "espnId": "25"
     },
@@ -158,12 +158,12 @@
     {
       "code": "SAC",
       "wins": 4,
-      "losses": 22,
+      "losses": 23,
       "espnId": "23"
     },
     {
       "code": "SAS",
-      "wins": 23,
+      "wins": 24,
       "losses": 6,
       "espnId": "24"
     },
@@ -176,7 +176,7 @@
     {
       "code": "UTA",
       "wins": 7,
-      "losses": 22,
+      "losses": 23,
       "espnId": "26"
     },
     {
