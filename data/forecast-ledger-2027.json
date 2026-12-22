@@ -5712,7 +5712,7 @@
     "baselineBrier": 0.25,
     "sampleStatus": "ongoing-prospective-monitoring",
     "timingWarnings": 0,
-    "newlyLocked": 9,
+    "newlyLocked": 0,
     "skippedPendingGames": 6,
     "sourceArchiveFresh": true
   }
