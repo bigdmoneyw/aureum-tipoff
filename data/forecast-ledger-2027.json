@@ -5326,7 +5326,13 @@
       "modelArchiveAt": "2026-12-21T05:23:56.208Z",
       "modelStateThrough": "2026-12-20",
       "modelInputSha256": "ca241ea451102f484ea8fb7254b8b2894250debffd84323407cd1c1dbbb12624",
-      "modelTrainingThrough": "2026-04-12"
+      "modelTrainingThrough": "2026-04-12",
+      "result": {
+        "homeWon": true,
+        "homeScore": 109,
+        "awayScore": 102,
+        "recordedAt": "2026-12-23T11:47:42.182Z"
+      }
     },
     {
       "id": "401910170",
@@ -5360,7 +5366,13 @@
       "modelArchiveAt": "2026-12-21T05:23:56.208Z",
       "modelStateThrough": "2026-12-20",
       "modelInputSha256": "ca241ea451102f484ea8fb7254b8b2894250debffd84323407cd1c1dbbb12624",
-      "modelTrainingThrough": "2026-04-12"
+      "modelTrainingThrough": "2026-04-12",
+      "result": {
+        "homeWon": false,
+        "homeScore": 117,
+        "awayScore": 127,
+        "recordedAt": "2026-12-23T11:47:42.182Z"
+      }
     },
     {
       "id": "401910171",
@@ -5394,7 +5406,13 @@
       "modelArchiveAt": "2026-12-21T05:23:56.208Z",
       "modelStateThrough": "2026-12-20",
       "modelInputSha256": "ca241ea451102f484ea8fb7254b8b2894250debffd84323407cd1c1dbbb12624",
-      "modelTrainingThrough": "2026-04-12"
+      "modelTrainingThrough": "2026-04-12",
+      "result": {
+        "homeWon": false,
+        "homeScore": 118,
+        "awayScore": 128,
+        "recordedAt": "2026-12-23T11:47:42.182Z"
+      }
     },
     {
       "id": "401910173",
@@ -5840,16 +5858,16 @@
     }
   ],
   "evaluation": {
-    "settled": 136,
+    "settled": 139,
     "recorded": 152,
-    "brier": 0.23058710338294705,
-    "logLoss": 0.6522069051565939,
-    "accuracy": 0.625,
+    "brier": 0.23247603872140726,
+    "logLoss": 0.656099847183567,
+    "accuracy": 0.6187050359712231,
     "baselineBrier": 0.25,
     "sampleStatus": "ongoing-prospective-monitoring",
     "timingWarnings": 0,
-    "newlyLocked": 4,
-    "skippedPendingGames": 2,
+    "newlyLocked": 0,
+    "skippedPendingGames": 0,
     "sourceArchiveFresh": true
   }
 }
