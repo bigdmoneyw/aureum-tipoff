@@ -2,7 +2,7 @@
   "format": "aureum-scoreboard-v1",
   "source": "ESPN NBA scoreboard and standings (third-party; not NBA official)",
   "requestedDate": "2026-12-22",
-  "retrievedAt": "2026-12-22T21:25:00.062Z",
+  "retrievedAt": "2026-12-23T02:12:44.988Z",
   "events": [
     {
       "id": "401910169",
@@ -12,8 +12,8 @@
       "status": {
         "type": {
           "completed": false,
-          "state": "pre",
-          "shortDetail": "12/22 - 7:00 PM EST"
+          "state": "in",
+          "shortDetail": "8:40 - 4th"
         }
       },
       "competitions": [
@@ -25,14 +25,14 @@
               "team": {
                 "abbreviation": "WAS"
               },
-              "score": ""
+              "score": "82"
             },
             {
               "homeAway": "away",
               "team": {
                 "abbreviation": "TOR"
               },
-              "score": ""
+              "score": "85"
             }
           ]
         }
@@ -46,8 +46,8 @@
       "status": {
         "type": {
           "completed": false,
-          "state": "pre",
-          "shortDetail": "12/22 - 8:00 PM EST"
+          "state": "in",
+          "shortDetail": "2:46 - 2nd"
         }
       },
       "competitions": [
@@ -59,14 +59,14 @@
               "team": {
                 "abbreviation": "OKC"
               },
-              "score": ""
+              "score": "54"
             },
             {
               "homeAway": "away",
               "team": {
                 "abbreviation": "DET"
               },
-              "score": ""
+              "score": "57"
             }
           ]
         }
