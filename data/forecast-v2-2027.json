@@ -2,8 +2,8 @@
   "format": "aureum-forecast-v2",
   "version": "aureum-conditions-v2",
   "season": 2027,
-  "retrievedAt": "2026-12-24T09:17:57.212Z",
-  "sourceArchiveCollectedAt": "2026-12-24T05:55:41.657Z",
+  "retrievedAt": "2026-12-24T17:26:21.443Z",
+  "sourceArchiveCollectedAt": "2026-12-24T13:42:35.086Z",
   "weights": [
     0.2241884729864172,
     0.46952962929520586,
@@ -492,9 +492,8 @@
       "games": 30
     },
     "GSW": {
-      "rating": 1473.8049731813053,
+      "rating": 1463.0118217864094,
       "results": [
-        1,
         0,
         1,
         1,
@@ -503,10 +502,10 @@
         0,
         0,
         1,
+        0,
         0
       ],
       "margins": [
-        2,
         -4,
         1,
         25,
@@ -515,10 +514,10 @@
         -23,
         -3,
         15,
-        -10
+        -10,
+        -5
       ],
       "opponents": [
-        1436.508151714073,
         1331.0248013110424,
         1388.7404024210484,
         1570.3644368158277,
@@ -527,10 +526,10 @@
         1417.4370035256534,
         1462.3870797397078,
         1350.8931113110352,
-        1494.2818417155736
+        1494.2818417155736,
+        1391.190066327059
       ],
       "dates": [
-        "2026-11-29",
         "2026-12-01",
         "2026-12-07",
         "2026-12-10",
@@ -539,10 +538,11 @@
         "2026-12-16",
         "2026-12-18",
         "2026-12-20",
-        "2026-12-22"
+        "2026-12-22",
+        "2026-12-23"
       ],
-      "lastDate": "2026-12-22",
-      "games": 29
+      "lastDate": "2026-12-23",
+      "games": 30
     },
     "HOU": {
       "rating": 1618.5888438003724,
@@ -651,9 +651,8 @@
       "games": 30
     },
     "LAC": {
-      "rating": 1391.190066327059,
+      "rating": 1401.9832177219548,
       "results": [
-        0,
         1,
         0,
         0,
@@ -662,10 +661,10 @@
         0,
         0,
         0,
-        0
+        0,
+        1
       ],
       "margins": [
-        -2,
         10,
         -2,
         -1,
@@ -674,10 +673,10 @@
         -23,
         -11,
         -8,
-        -38
+        -38,
+        5
       ],
       "opponents": [
-        1482.3799618098978,
         1500.6871305610437,
         1595.3790383037003,
         1602.6425297187795,
@@ -686,10 +685,10 @@
         1438.7197761024818,
         1572.1482826421036,
         1419.5292038239725,
-        1555.4832942755477
+        1555.4832942755477,
+        1473.8049731813053
       ],
       "dates": [
-        "2026-11-29",
         "2026-12-01",
         "2026-12-02",
         "2026-12-06",
@@ -698,10 +697,11 @@
         "2026-12-16",
         "2026-12-18",
         "2026-12-20",
-        "2026-12-21"
+        "2026-12-21",
+        "2026-12-23"
       ],
-      "lastDate": "2026-12-21",
-      "games": 28
+      "lastDate": "2026-12-23",
+      "games": 29
     },
     "LAL": {
       "rating": 1642.4991661800104,
@@ -2084,9 +2084,8 @@
       "games": 30
     },
     "GSW": {
-      "rating": 1473.8049731813053,
+      "rating": 1463.0118217864094,
       "results": [
-        1,
         0,
         1,
         1,
@@ -2095,10 +2094,10 @@
         0,
         0,
         1,
+        0,
         0
       ],
       "margins": [
-        2,
         -4,
         1,
         25,
@@ -2107,10 +2106,10 @@
         -23,
         -3,
         15,
-        -10
+        -10,
+        -5
       ],
       "opponents": [
-        1436.508151714073,
         1331.0248013110424,
         1388.7404024210484,
         1570.3644368158277,
@@ -2119,10 +2118,10 @@
         1417.4370035256534,
         1462.3870797397078,
         1350.8931113110352,
-        1494.2818417155736
+        1494.2818417155736,
+        1391.190066327059
       ],
       "dates": [
-        "2026-11-29",
         "2026-12-01",
         "2026-12-07",
         "2026-12-10",
@@ -2131,10 +2130,11 @@
         "2026-12-16",
         "2026-12-18",
         "2026-12-20",
-        "2026-12-22"
+        "2026-12-22",
+        "2026-12-23"
       ],
-      "lastDate": "2026-12-22",
-      "games": 29
+      "lastDate": "2026-12-23",
+      "games": 30
     },
     "HOU": {
       "rating": 1618.5888438003724,
@@ -2243,9 +2243,8 @@
       "games": 30
     },
     "LAC": {
-      "rating": 1391.190066327059,
+      "rating": 1401.9832177219548,
       "results": [
-        0,
         1,
         0,
         0,
@@ -2254,10 +2253,10 @@
         0,
         0,
         0,
-        0
+        0,
+        1
       ],
       "margins": [
-        -2,
         10,
         -2,
         -1,
@@ -2266,10 +2265,10 @@
         -23,
         -11,
         -8,
-        -38
+        -38,
+        5
       ],
       "opponents": [
-        1482.3799618098978,
         1500.6871305610437,
         1595.3790383037003,
         1602.6425297187795,
@@ -2278,10 +2277,10 @@
         1438.7197761024818,
         1572.1482826421036,
         1419.5292038239725,
-        1555.4832942755477
+        1555.4832942755477,
+        1473.8049731813053
       ],
       "dates": [
-        "2026-11-29",
         "2026-12-01",
         "2026-12-02",
         "2026-12-06",
@@ -2290,10 +2289,11 @@
         "2026-12-16",
         "2026-12-18",
         "2026-12-20",
-        "2026-12-21"
+        "2026-12-21",
+        "2026-12-23"
       ],
-      "lastDate": "2026-12-21",
-      "games": 28
+      "lastDate": "2026-12-23",
+      "games": 29
     },
     "LAL": {
       "rating": 1642.4991661800104,
@@ -3215,13 +3215,13 @@
       "historicalValidationGames": 613,
       "historicalValidationBrier": 0.189507818282615,
       "currentSeasonTest": {
-        "games": 355,
-        "accuracy": 0.6309859154929578,
-        "brier": 0.22827917386996324,
-        "logLoss": 0.6500246723027844,
+        "games": 356,
+        "accuracy": 0.6292134831460674,
+        "brier": 0.22848836174941184,
+        "logLoss": 0.6504431785296141,
         "homeRateBaseline": 0.550596553247901,
-        "baselineBrier": 0.25298758770688917,
-        "baselineAccuracy": 0.49577464788732395,
+        "baselineBrier": 0.2528442614997144,
+        "baselineAccuracy": 0.49719101123595505,
         "calibration": [
           {
             "from": 0,
@@ -3240,9 +3240,9 @@
           {
             "from": 0.4,
             "to": 0.6,
-            "games": 87,
-            "meanPrediction": 0.5090269261296448,
-            "observed": 0.4482758620689655
+            "games": 88,
+            "meanPrediction": 0.5083535828854262,
+            "observed": 0.45454545454545453
           },
           {
             "from": 0.6,
@@ -3260,7 +3260,7 @@
           }
         ],
         "diagnostics": {
-          "expectedCalibrationError": 0.070208,
+          "expectedCalibrationError": 0.068465,
           "highConfidence": {
             "threshold": 0.75,
             "games": 107,
@@ -3276,9 +3276,9 @@
             },
             {
               "month": "2026-12",
-              "games": 148,
-              "brier": 0.244964,
-              "accuracy": 0.594595
+              "games": 149,
+              "brier": 0.245351,
+              "accuracy": 0.590604
             }
           ],
           "warning": "Calibration bins and subgroup metrics are descriptive and may be unstable for small samples."
@@ -3301,13 +3301,13 @@
       "historicalValidationGames": 613,
       "historicalValidationBrier": 0.19881608597427242,
       "currentSeasonTest": {
-        "games": 187,
-        "accuracy": 0.5828877005347594,
-        "brier": 0.25143565681619773,
-        "logLoss": 0.7037580492501696,
+        "games": 188,
+        "accuracy": 0.5851063829787234,
+        "brier": 0.2514164978094922,
+        "logLoss": 0.7036785632460465,
         "homeRateBaseline": 0.5422937208095485,
-        "baselineBrier": 0.25382428548989466,
-        "baselineAccuracy": 0.47593582887700536,
+        "baselineBrier": 0.2535884916203227,
+        "baselineAccuracy": 0.4787234042553192,
         "calibration": [
           {
             "from": 0,
@@ -3326,9 +3326,9 @@
           {
             "from": 0.4,
             "to": 0.6,
-            "games": 54,
-            "meanPrediction": 0.5002534912234814,
-            "observed": 0.5370370370370371
+            "games": 55,
+            "meanPrediction": 0.5002883541006184,
+            "observed": 0.5454545454545454
           },
           {
             "from": 0.6,
@@ -3346,7 +3346,7 @@
           }
         ],
         "diagnostics": {
-          "expectedCalibrationError": 0.10364,
+          "expectedCalibrationError": 0.105737,
           "highConfidence": {
             "threshold": 0.75,
             "games": 51,
@@ -3362,9 +3362,9 @@
             },
             {
               "month": "2026-12",
-              "games": 148,
-              "brier": 0.246155,
-              "accuracy": 0.587838
+              "games": 149,
+              "brier": 0.246166,
+              "accuracy": 0.590604
             }
           ],
           "warning": "Calibration bins and subgroup metrics are descriptive and may be unstable for small samples."
@@ -3391,7 +3391,7 @@
     }
   },
   "historicalGameCount": 2460,
-  "archiveGames": 451,
+  "archiveGames": 452,
   "featureNames": [
     "Rating difference",
     "Recent wins",
@@ -3670,13 +3670,13 @@
     "trainingThrough": "2026-04-12",
     "testFrom": "2026-10-26",
     "testThrough": "2026-12-23",
-    "games": 403,
-    "accuracy": 0.6550868486352357,
-    "brier": 0.2219994409616401,
-    "logLoss": 0.6337764140013862,
+    "games": 404,
+    "accuracy": 0.6534653465346535,
+    "brier": 0.22231118662970734,
+    "logLoss": 0.634413791975869,
     "homeRateBaseline": 0.5497026338147833,
-    "baselineBrier": 0.2521003570154591,
-    "baselineAccuracy": 0.5037220843672456,
+    "baselineBrier": 0.2519782465228301,
+    "baselineAccuracy": 0.504950495049505,
     "calibration": [
       {
         "from": 0,
@@ -3695,9 +3695,9 @@
       {
         "from": 0.4,
         "to": 0.6,
-        "games": 110,
-        "meanPrediction": 0.5082430287030127,
-        "observed": 0.45454545454545453
+        "games": 111,
+        "meanPrediction": 0.5073591422516216,
+        "observed": 0.4594594594594595
       },
       {
         "from": 0.6,
@@ -3715,7 +3715,7 @@
       }
     ],
     "diagnostics": {
-      "expectedCalibrationError": 0.055143,
+      "expectedCalibrationError": 0.053547,
       "highConfidence": {
         "threshold": 0.75,
         "games": 110,
@@ -3737,26 +3737,26 @@
         },
         {
           "month": "2026-12",
-          "games": 148,
-          "brier": 0.236938,
-          "accuracy": 0.601351
+          "games": 149,
+          "brier": 0.237683,
+          "accuracy": 0.597315
         }
       ],
       "warning": "Calibration bins and subgroup metrics are descriptive and may be unstable for small samples."
     },
-    "simpleBrier": 0.2254219320180212,
-    "simpleAccuracy": 0.6401985111662531,
+    "simpleBrier": 0.22566319233725993,
+    "simpleAccuracy": 0.6386138613861386,
     "accuracyInterval95": {
-      "low": 0.60741,
-      "high": 0.699835,
+      "low": 0.605814,
+      "high": 0.698226,
       "method": "Wilson 95% interval; games treated as independent"
     },
     "pairedBrier": {
-      "gain": 0.003422,
+      "gain": 0.003352,
       "days": 55,
       "interval95": [
         -0.000116,
-        0.0067
+        0.006534
       ],
       "method": "Paired date-block bootstrap, 400 deterministic draws; positive favors advanced model"
     },
@@ -3768,12 +3768,12 @@
     "reason": "Observed postgame participation cannot establish an actionable pregame injury effect; pregame validation required.",
     "beta": 0.05597974730478854,
     "trainingGames": 1182,
-    "games": 403,
+    "games": 404,
     "trainingThrough": "2026-04-12",
     "testFrom": "2026-10-26",
     "testThrough": "2026-12-23",
-    "brier": 0.22249099063698413,
-    "baselineBrier": 0.2219994409616401,
+    "brier": 0.22276088779699754,
+    "baselineBrier": 0.22231118662970734,
     "previousSeasonTraining": true,
     "method": "Retrospective conditional test using explicitly listed nonparticipants and prior played-game minutes. Realized participation was not known before tipoff. Not an individual causal impact or a prospective injury forecast."
   },
@@ -3804,10 +3804,10 @@
     },
     "3213": {
       "team": "GSW",
-      "lastDate": "2026-12-20",
-      "games": 25,
-      "averageMinutes": 16.2,
-      "averagePoints": 4.6,
+      "lastDate": "2026-12-23",
+      "games": 26,
+      "averageMinutes": 15.5,
+      "averagePoints": 4,
       "sample": 10
     },
     "3442": {
@@ -3820,18 +3820,18 @@
     },
     "3448": {
       "team": "LAC",
-      "lastDate": "2026-12-21",
-      "games": 28,
-      "averageMinutes": 23.6,
-      "averagePoints": 10.3,
+      "lastDate": "2026-12-23",
+      "games": 29,
+      "averageMinutes": 23,
+      "averagePoints": 10.7,
       "sample": 10
     },
     "3975": {
       "team": "GSW",
-      "lastDate": "2026-12-20",
-      "games": 16,
-      "averageMinutes": 27.7,
-      "averagePoints": 28.2,
+      "lastDate": "2026-12-23",
+      "games": 17,
+      "averageMinutes": 28,
+      "averagePoints": 28.5,
       "sample": 10
     },
     "3978": {
@@ -3924,10 +3924,10 @@
     },
     "6589": {
       "team": "GSW",
-      "lastDate": "2026-12-16",
-      "games": 21,
-      "averageMinutes": 26.1,
-      "averagePoints": 5.1,
+      "lastDate": "2026-12-23",
+      "games": 22,
+      "averageMinutes": 26.7,
+      "averagePoints": 5.3,
       "sample": 10
     },
     "6606": {
@@ -4044,10 +4044,10 @@
     },
     "2990969": {
       "team": "GSW",
-      "lastDate": "2026-12-22",
-      "games": 29,
-      "averageMinutes": 17.7,
-      "averagePoints": 5.5,
+      "lastDate": "2026-12-23",
+      "games": 30,
+      "averageMinutes": 17.3,
+      "averagePoints": 5.1,
       "sample": 10
     },
     "2990984": {
@@ -4292,10 +4292,10 @@
     },
     "3134903": {
       "team": "GSW",
-      "lastDate": "2026-12-22",
-      "games": 26,
-      "averageMinutes": 15.4,
-      "averagePoints": 5.6,
+      "lastDate": "2026-12-23",
+      "games": 27,
+      "averageMinutes": 15,
+      "averagePoints": 5.3,
       "sample": 10
     },
     "3134907": {
@@ -4524,10 +4524,10 @@
     },
     "3913176": {
       "team": "LAC",
-      "lastDate": "2026-12-21",
-      "games": 12,
-      "averageMinutes": 29.8,
-      "averagePoints": 16.1,
+      "lastDate": "2026-12-23",
+      "games": 13,
+      "averageMinutes": 30.2,
+      "averagePoints": 15.7,
       "sample": 10
     },
     "3914044": {
@@ -4652,10 +4652,10 @@
     },
     "4065778": {
       "team": "LAC",
-      "lastDate": "2026-12-21",
-      "games": 22,
-      "averageMinutes": 25.4,
-      "averagePoints": 7.7,
+      "lastDate": "2026-12-23",
+      "games": 23,
+      "averageMinutes": 26.6,
+      "averagePoints": 8.3,
       "sample": 10
     },
     "4065804": {
@@ -5212,10 +5212,10 @@
     },
     "4396907": {
       "team": "LAC",
-      "lastDate": "2026-12-20",
-      "games": 27,
-      "averageMinutes": 31,
-      "averagePoints": 17.5,
+      "lastDate": "2026-12-23",
+      "games": 28,
+      "averageMinutes": 28.6,
+      "averagePoints": 15.8,
       "sample": 10
     },
     "4396909": {
@@ -5268,10 +5268,10 @@
     },
     "4397040": {
       "team": "GSW",
-      "lastDate": "2026-12-22",
-      "games": 22,
-      "averageMinutes": 16.3,
-      "averagePoints": 11.1,
+      "lastDate": "2026-12-23",
+      "games": 23,
+      "averageMinutes": 16.5,
+      "averagePoints": 11.9,
       "sample": 10
     },
     "4397077": {
@@ -5396,10 +5396,10 @@
     },
     "4397886": {
       "team": "GSW",
-      "lastDate": "2026-12-22",
-      "games": 27,
-      "averageMinutes": 22.5,
-      "averagePoints": 10.7,
+      "lastDate": "2026-12-23",
+      "games": 28,
+      "averageMinutes": 21.8,
+      "averagePoints": 10.2,
       "sample": 10
     },
     "4398207": {
@@ -5412,11 +5412,11 @@
     },
     "4398390": {
       "team": "LAC",
-      "lastDate": "2026-12-21",
-      "games": 8,
-      "averageMinutes": 7.75,
-      "averagePoints": 2.875,
-      "sample": 8
+      "lastDate": "2026-12-23",
+      "games": 9,
+      "averageMinutes": 8.777778,
+      "averagePoints": 3.222222,
+      "sample": 9
     },
     "4431671": {
       "team": "MIN",
@@ -6428,10 +6428,10 @@
     },
     "4702352": {
       "team": "LAC",
-      "lastDate": "2026-12-21",
-      "games": 27,
-      "averageMinutes": 17.2,
-      "averagePoints": 4.9,
+      "lastDate": "2026-12-23",
+      "games": 28,
+      "averageMinutes": 19.5,
+      "averagePoints": 6.5,
       "sample": 10
     },
     "4702382": {
@@ -6500,9 +6500,9 @@
     },
     "4709138": {
       "team": "GSW",
-      "lastDate": "2026-12-22",
-      "games": 27,
-      "averageMinutes": 34.2,
+      "lastDate": "2026-12-23",
+      "games": 28,
+      "averageMinutes": 34.5,
       "averagePoints": 19.2,
       "sample": 10
     },
@@ -6580,10 +6580,10 @@
     },
     "4845363": {
       "team": "LAC",
-      "lastDate": "2026-12-21",
-      "games": 11,
-      "averageMinutes": 6.4,
-      "averagePoints": 3.1,
+      "lastDate": "2026-12-23",
+      "games": 12,
+      "averageMinutes": 5.6,
+      "averagePoints": 2.9,
       "sample": 10
     },
     "4845367": {
@@ -6724,10 +6724,10 @@
     },
     "4897262": {
       "team": "GSW",
-      "lastDate": "2026-12-22",
-      "games": 26,
-      "averageMinutes": 16.2,
-      "averagePoints": 4.6,
+      "lastDate": "2026-12-23",
+      "games": 27,
+      "averageMinutes": 15.6,
+      "averagePoints": 4.3,
       "sample": 10
     },
     "4897449": {
@@ -6804,10 +6804,10 @@
     },
     "4997536": {
       "team": "GSW",
-      "lastDate": "2026-12-22",
-      "games": 26,
-      "averageMinutes": 23.8,
-      "averagePoints": 10.2,
+      "lastDate": "2026-12-23",
+      "games": 27,
+      "averageMinutes": 24.4,
+      "averagePoints": 10,
       "sample": 10
     },
     "4997538": {
@@ -6932,10 +6932,10 @@
     },
     "5075626": {
       "team": "LAC",
-      "lastDate": "2026-12-21",
-      "games": 22,
-      "averageMinutes": 14.9,
-      "averagePoints": 6.3,
+      "lastDate": "2026-12-23",
+      "games": 23,
+      "averageMinutes": 17.3,
+      "averagePoints": 7.3,
       "sample": 10
     },
     "5081727": {
@@ -7172,10 +7172,10 @@
     },
     "5106258": {
       "team": "LAC",
-      "lastDate": "2026-12-21",
-      "games": 21,
-      "averageMinutes": 14.4,
-      "averagePoints": 4.5,
+      "lastDate": "2026-12-23",
+      "games": 22,
+      "averageMinutes": 13.8,
+      "averagePoints": 3.8,
       "sample": 10
     },
     "5106262": {
@@ -7236,11 +7236,11 @@
     },
     "5108024": {
       "team": "LAC",
-      "lastDate": "2026-12-21",
-      "games": 7,
-      "averageMinutes": 14.714286,
-      "averagePoints": 5,
-      "sample": 7
+      "lastDate": "2026-12-23",
+      "games": 8,
+      "averageMinutes": 14.75,
+      "averagePoints": 5.375,
+      "sample": 8
     },
     "5112087": {
       "team": "MEM",
@@ -7404,10 +7404,10 @@
     },
     "5175737": {
       "team": "GSW",
-      "lastDate": "2026-12-22",
-      "games": 29,
-      "averageMinutes": 32.5,
-      "averagePoints": 18,
+      "lastDate": "2026-12-23",
+      "games": 30,
+      "averageMinutes": 32.1,
+      "averagePoints": 16.3,
       "sample": 10
     },
     "5177362": {
@@ -7579,7 +7579,7 @@
       "sample": 10
     }
   },
-  "playerCoverage": 452,
+  "playerCoverage": 453,
   "historicalPlayerCoverage": 1230,
   "limitations": "Current-season holdout is retrospective; player model uses realized participation and prior minutes as a conditional proxy, not verified impact or a causal effect.",
   "dataProvenance": {
@@ -7598,8 +7598,8 @@
     ],
     "current": {
       "season": 2027,
-      "regularSeasonGames": 451,
-      "sha256": "53921349ba58ac355d312b3b3dab312139ce836aab558caaad60f264f6eab29e"
+      "regularSeasonGames": 452,
+      "sha256": "8d25d0e3361f3aeaa559b20af2ece4a7af10aad969b982d8dc7be04d0f1808b3"
     },
     "explanation": "SHA-256 of canonical sorted game identifiers, scheduled dates, teams, scores and venue flags from the exact training input. Source retrieval timestamps excluded."
   }
