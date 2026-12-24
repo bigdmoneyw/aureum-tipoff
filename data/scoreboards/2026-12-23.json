@@ -2,7 +2,7 @@
   "format": "aureum-scoreboard-v1",
   "source": "ESPN NBA scoreboard and standings (third-party; not NBA official)",
   "requestedDate": "2026-12-23",
-  "retrievedAt": "2026-12-24T05:55:41.657Z",
+  "retrievedAt": "2026-12-24T13:42:35.086Z",
   "events": [
     {
       "id": "401910172",
@@ -487,9 +487,9 @@
       "seasonType": 2,
       "status": {
         "type": {
-          "completed": false,
-          "state": "in",
-          "shortDetail": "1:37 - 4th"
+          "completed": true,
+          "state": "post",
+          "shortDetail": "Final"
         }
       },
       "competitions": [
@@ -501,14 +501,14 @@
               "team": {
                 "abbreviation": "LAC"
               },
-              "score": "107"
+              "score": "114"
             },
             {
               "homeAway": "away",
               "team": {
                 "abbreviation": "GSW"
               },
-              "score": "102"
+              "score": "109"
             }
           ]
         }
