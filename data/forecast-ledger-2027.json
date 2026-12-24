@@ -5923,11 +5923,79 @@
       "modelStateThrough": "2026-12-22",
       "modelInputSha256": "f3d8282f196a4bfa894410db52f5893dbc89ac000a85a3320d400e558f329595",
       "modelTrainingThrough": "2026-04-12"
+    },
+    {
+      "id": "401909097",
+      "home": "NYK",
+      "away": "SAS",
+      "tipoff": "2026-12-25T17:00Z",
+      "recordedAt": "2026-12-24T00:46:21.547Z",
+      "model": "aureum-conditions-v2",
+      "homeProbability": 0.31307795643211084,
+      "featureValues": [
+        -1.442050832392731,
+        -0.35714285714285715,
+        0,
+        -0.8357142857142857,
+        -0.2,
+        0.184875115533695
+      ],
+      "coefficients": [
+        0.2241884729864172,
+        0.46952962929520586,
+        0,
+        0.16141919168225394,
+        0.4331042602247363,
+        -0.07120893591551944,
+        0.08026044797172296
+      ],
+      "venue": 1,
+      "contextDate": "2026-12-25",
+      "snapshotMode": "latest-completed",
+      "sourceScoreboardAt": "2026-12-23T22:50:42.096Z",
+      "modelArchiveAt": "2026-12-23T22:50:42.096Z",
+      "modelStateThrough": "2026-12-22",
+      "modelInputSha256": "f3d8282f196a4bfa894410db52f5893dbc89ac000a85a3320d400e558f329595",
+      "modelTrainingThrough": "2026-04-12"
+    },
+    {
+      "id": "401909098",
+      "home": "BOS",
+      "away": "MIA",
+      "tipoff": "2026-12-25T19:30Z",
+      "recordedAt": "2026-12-24T00:46:21.547Z",
+      "model": "aureum-conditions-v2",
+      "homeProbability": 0.6556838826644578,
+      "featureValues": [
+        0.5843671164187072,
+        0.0714285714285714,
+        0,
+        0.26428571428571435,
+        -0.2,
+        0.2099091322246592
+      ],
+      "coefficients": [
+        0.2241884729864172,
+        0.46952962929520586,
+        0,
+        0.16141919168225394,
+        0.4331042602247363,
+        -0.07120893591551944,
+        0.08026044797172296
+      ],
+      "venue": 1,
+      "contextDate": "2026-12-25",
+      "snapshotMode": "latest-completed",
+      "sourceScoreboardAt": "2026-12-23T22:50:42.096Z",
+      "modelArchiveAt": "2026-12-23T22:50:42.096Z",
+      "modelStateThrough": "2026-12-22",
+      "modelInputSha256": "f3d8282f196a4bfa894410db52f5893dbc89ac000a85a3320d400e558f329595",
+      "modelTrainingThrough": "2026-04-12"
     }
   ],
   "evaluation": {
     "settled": 139,
-    "recorded": 154,
+    "recorded": 156,
     "brier": 0.23247603872140726,
     "logLoss": 0.656099847183567,
     "accuracy": 0.6187050359712231,
