@@ -3,7 +3,7 @@
   "source": "ESPN NBA scoreboard and standings (third-party; not NBA official)",
   "season": 2027,
   "sourceUrl": "https://www.espn.com/nba/standings",
-  "retrievedAt": "2026-12-25T19:45:25.227Z",
+  "retrievedAt": "2026-12-25T23:54:02.313Z",
   "records": [
     {
       "code": "ATL",
@@ -19,7 +19,7 @@
     },
     {
       "code": "BOS",
-      "wins": 22,
+      "wins": 23,
       "losses": 8,
       "espnId": "2"
     },
@@ -98,7 +98,7 @@
     {
       "code": "MIA",
       "wins": 20,
-      "losses": 10,
+      "losses": 11,
       "espnId": "14"
     },
     {
@@ -122,7 +122,7 @@
     {
       "code": "NYK",
       "wins": 15,
-      "losses": 15,
+      "losses": 16,
       "espnId": "18"
     },
     {
@@ -163,7 +163,7 @@
     },
     {
       "code": "SAS",
-      "wins": 26,
+      "wins": 27,
       "losses": 6,
       "espnId": "24"
     },
