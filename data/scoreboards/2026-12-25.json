@@ -2,7 +2,7 @@
   "format": "aureum-scoreboard-v1",
   "source": "ESPN NBA scoreboard and standings (third-party; not NBA official)",
   "requestedDate": "2026-12-25",
-  "retrievedAt": "2026-12-25T13:35:14.085Z",
+  "retrievedAt": "2026-12-25T19:45:25.227Z",
   "events": [
     {
       "id": "401909097",
@@ -12,8 +12,8 @@
       "status": {
         "type": {
           "completed": false,
-          "state": "pre",
-          "shortDetail": "12/25 - 12:00 PM EST"
+          "state": "in",
+          "shortDetail": "14.0 - 4th"
         }
       },
       "competitions": [
@@ -25,14 +25,14 @@
               "team": {
                 "abbreviation": "NYK"
               },
-              "score": ""
+              "score": "86"
             },
             {
               "homeAway": "away",
               "team": {
                 "abbreviation": "SAS"
               },
-              "score": ""
+              "score": "91"
             }
           ]
         }
