@@ -2,7 +2,7 @@
   "format": "aureum-scoreboard-v1",
   "source": "ESPN NBA scoreboard and standings (third-party; not NBA official)",
   "requestedDate": "2026-12-26",
-  "retrievedAt": "2026-12-26T12:51:58.428Z",
+  "retrievedAt": "2026-12-26T18:47:48.843Z",
   "events": [
     {
       "id": "401910187",
@@ -12,8 +12,8 @@
       "status": {
         "type": {
           "completed": false,
-          "state": "pre",
-          "shortDetail": "12/26 - 1:00 PM EST"
+          "state": "in",
+          "shortDetail": "8:58 - 2nd"
         }
       },
       "competitions": [
@@ -25,14 +25,14 @@
               "team": {
                 "abbreviation": "WAS"
               },
-              "score": ""
+              "score": "40"
             },
             {
               "homeAway": "away",
               "team": {
                 "abbreviation": "POR"
               },
-              "score": ""
+              "score": "29"
             }
           ]
         }
