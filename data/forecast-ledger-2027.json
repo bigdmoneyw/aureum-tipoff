@@ -6206,7 +6206,13 @@
       "modelArchiveAt": "2026-12-25T05:49:59.955Z",
       "modelStateThrough": "2026-12-23",
       "modelInputSha256": "8d25d0e3361f3aeaa559b20af2ece4a7af10aad969b982d8dc7be04d0f1808b3",
-      "modelTrainingThrough": "2026-04-12"
+      "modelTrainingThrough": "2026-04-12",
+      "result": {
+        "homeWon": false,
+        "homeScore": 108,
+        "awayScore": 116,
+        "recordedAt": "2026-12-26T16:37:55.786Z"
+      }
     },
     {
       "id": "401910187",
@@ -6516,11 +6522,11 @@
     }
   ],
   "evaluation": {
-    "settled": 158,
+    "settled": 159,
     "recorded": 168,
-    "brier": 0.23478929940810744,
-    "logLoss": 0.6611591911264436,
-    "accuracy": 0.6139240506329114,
+    "brier": 0.23426413688903705,
+    "logLoss": 0.6600990066692815,
+    "accuracy": 0.6163522012578616,
     "baselineBrier": 0.25,
     "sampleStatus": "ongoing-prospective-monitoring",
     "timingWarnings": 0,
