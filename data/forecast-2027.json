@@ -2,8 +2,8 @@
   "format": "aureum-forecast-v1",
   "version": "aureum-elo-rest-form-v1",
   "season": 2027,
-  "retrievedAt": "2026-12-26T18:47:59.637Z",
-  "sourceArchiveCollectedAt": "2026-12-26T18:47:48.843Z",
+  "retrievedAt": "2026-12-26T23:37:03.776Z",
+  "sourceArchiveCollectedAt": "2026-12-26T23:36:59.136Z",
   "source": "ESPN archived completed scores",
   "features": [
     "ratingDifferencePer100",
@@ -18,10 +18,9 @@
   ],
   "state": {
     "ATL": {
-      "rating": 1554.8154018606645,
+      "rating": 1540.6711423258712,
       "results": [
         0,
-        0,
         1,
         0,
         1,
@@ -29,10 +28,11 @@
         1,
         1,
         0,
-        1
+        1,
+        0
       ],
-      "lastDate": "2026-12-23",
-      "games": 29
+      "lastDate": "2026-12-26",
+      "games": 30
     },
     "BOS": {
       "rating": 1608.6837599541639,
@@ -69,21 +69,21 @@
       "games": 30
     },
     "CHA": {
-      "rating": 1456.6160431639341,
+      "rating": 1470.7603026987274,
       "results": [
         0,
         0,
-        0,
         1,
         1,
         1,
         1,
         0,
+        1,
         1,
         1
       ],
-      "lastDate": "2026-12-23",
-      "games": 29
+      "lastDate": "2026-12-26",
+      "games": 30
     },
     "CHI": {
       "rating": 1496.350854640558,
@@ -426,9 +426,8 @@
       "games": 30
     },
     "POR": {
-      "rating": 1522.097122806042,
+      "rating": 1511.2583561412057,
       "results": [
-        0,
         1,
         0,
         0,
@@ -436,11 +435,12 @@
         0,
         1,
         1,
+        0,
         0,
         0
       ],
-      "lastDate": "2026-12-23",
-      "games": 30
+      "lastDate": "2026-12-26",
+      "games": 31
     },
     "SAC": {
       "rating": 1361.2105741918979,
@@ -511,9 +511,8 @@
       "games": 31
     },
     "WAS": {
-      "rating": 1437.8867538960233,
+      "rating": 1448.7255205608596,
       "results": [
-        0,
         1,
         1,
         0,
@@ -522,10 +521,11 @@
         1,
         0,
         1,
-        0
+        0,
+        1
       ],
-      "lastDate": "2026-12-23",
-      "games": 31
+      "lastDate": "2026-12-26",
+      "games": 32
     }
   },
   "backtest": {
@@ -533,17 +533,17 @@
     "trainingGames": 281,
     "trainingThrough": "2026-12-05",
     "testFrom": "2026-12-06",
-    "testThrough": "2026-12-25",
-    "games": 128,
-    "accuracy": 0.6015625,
-    "brier": 0.23212063184699352,
-    "logLoss": 0.6543104279111297,
+    "testThrough": "2026-12-26",
+    "games": 130,
+    "accuracy": 0.5923076923076923,
+    "brier": 0.2348471446448695,
+    "logLoss": 0.6599801531397228,
     "homeRateBaseline": 0.5195729537366548,
-    "baselineAccuracy": 0.4609375,
-    "baselineBrier": 0.25191223752865344
+    "baselineAccuracy": 0.46153846153846156,
+    "baselineBrier": 0.25188871234387383
   },
-  "archiveGames": 457,
-  "throughDate": "2026-12-25",
+  "archiveGames": 459,
+  "throughDate": "2026-12-26",
   "todayState": {
     "ATL": {
       "rating": 1554.8154018606645,

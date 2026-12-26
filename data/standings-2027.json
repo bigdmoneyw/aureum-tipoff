@@ -3,12 +3,12 @@
   "source": "ESPN NBA scoreboard and standings (third-party; not NBA official)",
   "season": 2027,
   "sourceUrl": "https://www.espn.com/nba/standings",
-  "retrievedAt": "2026-12-26T18:47:48.843Z",
+  "retrievedAt": "2026-12-26T23:36:59.136Z",
   "records": [
     {
       "code": "ATL",
       "wins": 18,
-      "losses": 11,
+      "losses": 12,
       "espnId": "1"
     },
     {
@@ -25,7 +25,7 @@
     },
     {
       "code": "CHA",
-      "wins": 11,
+      "wins": 12,
       "losses": 18,
       "espnId": "30"
     },
@@ -152,7 +152,7 @@
     {
       "code": "POR",
       "wins": 17,
-      "losses": 13,
+      "losses": 14,
       "espnId": "22"
     },
     {
@@ -181,7 +181,7 @@
     },
     {
       "code": "WAS",
-      "wins": 11,
+      "wins": 12,
       "losses": 20,
       "espnId": "27"
     }
