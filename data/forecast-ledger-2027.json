@@ -6519,19 +6519,87 @@
       "modelStateThrough": "2026-12-25",
       "modelInputSha256": "dd10ef34a30b5ce0cc61cfd88a3ed23a278eead5a1a8c52fcc45e9205215ba1c",
       "modelTrainingThrough": "2026-04-12"
+    },
+    {
+      "id": "401910196",
+      "home": "CLE",
+      "away": "WAS",
+      "tipoff": "2026-12-27T23:00Z",
+      "recordedAt": "2026-12-26T20:26:22.834Z",
+      "model": "aureum-conditions-v2",
+      "homeProbability": 0.7155873658532121,
+      "featureValues": [
+        1.3897208392970084,
+        0.07142857142857145,
+        0,
+        0.11428571428571428,
+        0,
+        -0.04390254429538801
+      ],
+      "coefficients": [
+        0.2241884729864172,
+        0.46952962929520586,
+        0,
+        0.16141919168225394,
+        0.4331042602247363,
+        -0.07120893591551944,
+        0.08026044797172296
+      ],
+      "venue": 1,
+      "contextDate": "2026-12-27",
+      "snapshotMode": "latest-completed",
+      "sourceScoreboardAt": "2026-12-26T18:47:48.843Z",
+      "modelArchiveAt": "2026-12-26T18:47:48.843Z",
+      "modelStateThrough": "2026-12-25",
+      "modelInputSha256": "c6c1719f8253694db1a1dea3b1791aa19d561eae1363846714b8715d0965aee9",
+      "modelTrainingThrough": "2026-04-12"
+    },
+    {
+      "id": "401910204",
+      "home": "GSW",
+      "away": "MIN",
+      "tipoff": "2026-12-28T01:30Z",
+      "recordedAt": "2026-12-26T20:26:22.834Z",
+      "model": "aureum-conditions-v2",
+      "homeProbability": 0.42691434863785455,
+      "featureValues": [
+        -1.085400473151192,
+        -0.07142857142857145,
+        0,
+        0.02142857142857143,
+        0.2,
+        -0.050480524460448525
+      ],
+      "coefficients": [
+        0.2241884729864172,
+        0.46952962929520586,
+        0,
+        0.16141919168225394,
+        0.4331042602247363,
+        -0.07120893591551944,
+        0.08026044797172296
+      ],
+      "venue": 1,
+      "contextDate": "2026-12-27",
+      "snapshotMode": "latest-completed",
+      "sourceScoreboardAt": "2026-12-26T18:47:48.843Z",
+      "modelArchiveAt": "2026-12-26T18:47:48.843Z",
+      "modelStateThrough": "2026-12-25",
+      "modelInputSha256": "c6c1719f8253694db1a1dea3b1791aa19d561eae1363846714b8715d0965aee9",
+      "modelTrainingThrough": "2026-04-12"
     }
   ],
   "evaluation": {
     "settled": 159,
-    "recorded": 168,
+    "recorded": 170,
     "brier": 0.23426413688903705,
     "logLoss": 0.6600990066692815,
     "accuracy": 0.6163522012578616,
     "baselineBrier": 0.25,
     "sampleStatus": "ongoing-prospective-monitoring",
     "timingWarnings": 0,
-    "newlyLocked": 0,
-    "skippedPendingGames": 0,
+    "newlyLocked": 2,
+    "skippedPendingGames": 9,
     "sourceArchiveFresh": true
   }
 }
