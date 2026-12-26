@@ -2,8 +2,8 @@
   "format": "aureum-forecast-v1",
   "version": "aureum-elo-rest-form-v1",
   "season": 2027,
-  "retrievedAt": "2026-12-26T05:42:59.961Z",
-  "sourceArchiveCollectedAt": "2026-12-26T05:42:48.717Z",
+  "retrievedAt": "2026-12-26T12:52:16.134Z",
+  "sourceArchiveCollectedAt": "2026-12-26T12:51:58.428Z",
   "source": "ESPN archived completed scores",
   "features": [
     "ratingDifferencePer100",
@@ -137,21 +137,21 @@
       "games": 29
     },
     "DEN": {
-      "rating": 1535.73866178138,
+      "rating": 1545.8793442919073,
       "results": [
         0,
-        0,
         1,
         0,
         1,
         1,
         0,
         0,
+        1,
         1,
         1
       ],
-      "lastDate": "2026-12-23",
-      "games": 28
+      "lastDate": "2026-12-25",
+      "games": 29
     },
     "DET": {
       "rating": 1518.241989805111,
@@ -171,9 +171,8 @@
       "games": 30
     },
     "GSW": {
-      "rating": 1485.6267953196266,
+      "rating": 1475.4861128090993,
       "results": [
-        0,
         1,
         1,
         1,
@@ -181,11 +180,12 @@
         0,
         0,
         1,
+        0,
         0,
         0
       ],
-      "lastDate": "2026-12-23",
-      "games": 30
+      "lastDate": "2026-12-25",
+      "games": 31
     },
     "HOU": {
       "rating": 1588.7891584552106,
@@ -534,15 +534,15 @@
     "trainingThrough": "2026-12-05",
     "testFrom": "2026-12-06",
     "testThrough": "2026-12-25",
-    "games": 127,
-    "accuracy": 0.5984251968503937,
-    "brier": 0.23245355279403299,
-    "logLoss": 0.6549571258363832,
+    "games": 128,
+    "accuracy": 0.6015625,
+    "brier": 0.23212063184699352,
+    "logLoss": 0.6543104279111297,
     "homeRateBaseline": 0.5195729537366548,
-    "baselineAccuracy": 0.4645669291338583,
-    "baselineBrier": 0.2517701602315985
+    "baselineAccuracy": 0.4609375,
+    "baselineBrier": 0.25191223752865344
   },
-  "archiveGames": 456,
+  "archiveGames": 457,
   "throughDate": "2026-12-25",
   "todayState": {
     "ATL": {
@@ -665,21 +665,21 @@
       "games": 29
     },
     "DEN": {
-      "rating": 1535.73866178138,
+      "rating": 1545.8793442919073,
       "results": [
         0,
-        0,
         1,
         0,
         1,
         1,
         0,
         0,
+        1,
         1,
         1
       ],
-      "lastDate": "2026-12-23",
-      "games": 28
+      "lastDate": "2026-12-25",
+      "games": 29
     },
     "DET": {
       "rating": 1518.241989805111,
@@ -699,9 +699,8 @@
       "games": 30
     },
     "GSW": {
-      "rating": 1485.6267953196266,
+      "rating": 1475.4861128090993,
       "results": [
-        0,
         1,
         1,
         1,
@@ -709,11 +708,12 @@
         0,
         0,
         1,
+        0,
         0,
         0
       ],
-      "lastDate": "2026-12-23",
-      "games": 30
+      "lastDate": "2026-12-25",
+      "games": 31
     },
     "HOU": {
       "rating": 1588.7891584552106,

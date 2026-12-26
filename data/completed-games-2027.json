@@ -2,10 +2,22 @@
   "format": "aureum-completed-games-v1",
   "season": 2027,
   "source": "ESPN dated scoreboard game results",
-  "retrievedAt": "2026-12-26T05:42:48.717Z",
-  "count": 457,
+  "retrievedAt": "2026-12-26T12:51:58.428Z",
+  "count": 458,
   "notes": "Completed games only; scores are historical observations, never pregame forecasts.",
   "games": [
+    {
+      "id": "401909101",
+      "date": "2026-12-26T03:30Z",
+      "home": "GSW",
+      "away": "DEN",
+      "hs": 108,
+      "as": 116,
+      "neutral": false,
+      "competition": "nba-regular-season",
+      "seasonType": 2,
+      "sourceAt": "2026-12-26T12:51:58.428Z"
+    },
     {
       "id": "401909100",
       "date": "2026-12-26T01:00Z",
@@ -16,7 +28,7 @@
       "neutral": false,
       "competition": "nba-regular-season",
       "seasonType": 2,
-      "sourceAt": "2026-12-26T05:42:48.717Z"
+      "sourceAt": "2026-12-26T12:51:58.428Z"
     },
     {
       "id": "401909099",
@@ -28,7 +40,7 @@
       "neutral": false,
       "competition": "nba-regular-season",
       "seasonType": 2,
-      "sourceAt": "2026-12-26T05:42:48.717Z"
+      "sourceAt": "2026-12-26T12:51:58.428Z"
     },
     {
       "id": "401909098",
@@ -40,7 +52,7 @@
       "neutral": false,
       "competition": "nba-regular-season",
       "seasonType": 2,
-      "sourceAt": "2026-12-26T05:42:48.717Z"
+      "sourceAt": "2026-12-26T12:51:58.428Z"
     },
     {
       "id": "401909097",
@@ -52,7 +64,7 @@
       "neutral": false,
       "competition": "nba-regular-season",
       "seasonType": 2,
-      "sourceAt": "2026-12-26T05:42:48.717Z"
+      "sourceAt": "2026-12-26T12:51:58.428Z"
     },
     {
       "id": "401910186",
@@ -64,7 +76,7 @@
       "neutral": false,
       "competition": "nba-regular-season",
       "seasonType": 2,
-      "sourceAt": "2026-12-26T05:42:48.717Z"
+      "sourceAt": "2026-12-26T12:51:58.428Z"
     },
     {
       "id": "401910184",
@@ -76,7 +88,7 @@
       "neutral": false,
       "competition": "nba-regular-season",
       "seasonType": 2,
-      "sourceAt": "2026-12-26T05:42:48.717Z"
+      "sourceAt": "2026-12-26T12:51:58.428Z"
     },
     {
       "id": "401910185",
@@ -88,7 +100,7 @@
       "neutral": false,
       "competition": "nba-regular-season",
       "seasonType": 2,
-      "sourceAt": "2026-12-26T05:42:48.717Z"
+      "sourceAt": "2026-12-26T12:51:58.428Z"
     },
     {
       "id": "401910183",
@@ -100,7 +112,7 @@
       "neutral": false,
       "competition": "nba-regular-season",
       "seasonType": 2,
-      "sourceAt": "2026-12-26T05:42:48.717Z"
+      "sourceAt": "2026-12-26T12:51:58.428Z"
     },
     {
       "id": "401910180",
@@ -112,7 +124,7 @@
       "neutral": false,
       "competition": "nba-regular-season",
       "seasonType": 2,
-      "sourceAt": "2026-12-26T05:42:48.717Z"
+      "sourceAt": "2026-12-26T12:51:58.428Z"
     },
     {
       "id": "401910181",
@@ -124,7 +136,7 @@
       "neutral": false,
       "competition": "nba-regular-season",
       "seasonType": 2,
-      "sourceAt": "2026-12-26T05:42:48.717Z"
+      "sourceAt": "2026-12-26T12:51:58.428Z"
     },
     {
       "id": "401910182",
@@ -136,7 +148,7 @@
       "neutral": false,
       "competition": "nba-regular-season",
       "seasonType": 2,
-      "sourceAt": "2026-12-26T05:42:48.717Z"
+      "sourceAt": "2026-12-26T12:51:58.428Z"
     },
     {
       "id": "401910175",
@@ -148,7 +160,7 @@
       "neutral": false,
       "competition": "nba-regular-season",
       "seasonType": 2,
-      "sourceAt": "2026-12-26T05:42:48.717Z"
+      "sourceAt": "2026-12-26T12:51:58.428Z"
     },
     {
       "id": "401910176",
@@ -160,7 +172,7 @@
       "neutral": false,
       "competition": "nba-regular-season",
       "seasonType": 2,
-      "sourceAt": "2026-12-26T05:42:48.717Z"
+      "sourceAt": "2026-12-26T12:51:58.428Z"
     },
     {
       "id": "401910177",
@@ -172,7 +184,7 @@
       "neutral": false,
       "competition": "nba-regular-season",
       "seasonType": 2,
-      "sourceAt": "2026-12-26T05:42:48.717Z"
+      "sourceAt": "2026-12-26T12:51:58.428Z"
     },
     {
       "id": "401910178",
@@ -184,7 +196,7 @@
       "neutral": false,
       "competition": "nba-regular-season",
       "seasonType": 2,
-      "sourceAt": "2026-12-26T05:42:48.717Z"
+      "sourceAt": "2026-12-26T12:51:58.428Z"
     },
     {
       "id": "401910179",
@@ -196,7 +208,7 @@
       "neutral": false,
       "competition": "nba-regular-season",
       "seasonType": 2,
-      "sourceAt": "2026-12-26T05:42:48.717Z"
+      "sourceAt": "2026-12-26T12:51:58.428Z"
     },
     {
       "id": "401910172",
@@ -208,7 +220,7 @@
       "neutral": false,
       "competition": "nba-regular-season",
       "seasonType": 2,
-      "sourceAt": "2026-12-26T05:42:48.717Z"
+      "sourceAt": "2026-12-26T12:51:58.428Z"
     },
     {
       "id": "401910173",
@@ -220,7 +232,7 @@
       "neutral": false,
       "competition": "nba-regular-season",
       "seasonType": 2,
-      "sourceAt": "2026-12-26T05:42:48.717Z"
+      "sourceAt": "2026-12-26T12:51:58.428Z"
     },
     {
       "id": "401910174",
@@ -232,7 +244,7 @@
       "neutral": false,
       "competition": "nba-regular-season",
       "seasonType": 2,
-      "sourceAt": "2026-12-26T05:42:48.717Z"
+      "sourceAt": "2026-12-26T12:51:58.428Z"
     },
     {
       "id": "401910171",
@@ -244,7 +256,7 @@
       "neutral": false,
       "competition": "nba-regular-season",
       "seasonType": 2,
-      "sourceAt": "2026-12-26T05:42:48.717Z"
+      "sourceAt": "2026-12-26T12:51:58.428Z"
     },
     {
       "id": "401910170",
@@ -256,7 +268,7 @@
       "neutral": false,
       "competition": "nba-regular-season",
       "seasonType": 2,
-      "sourceAt": "2026-12-26T05:42:48.717Z"
+      "sourceAt": "2026-12-26T12:51:58.428Z"
     },
     {
       "id": "401910169",
@@ -268,7 +280,7 @@
       "neutral": false,
       "competition": "nba-regular-season",
       "seasonType": 2,
-      "sourceAt": "2026-12-26T05:42:48.717Z"
+      "sourceAt": "2026-12-26T12:51:58.428Z"
     },
     {
       "id": "401910168",
