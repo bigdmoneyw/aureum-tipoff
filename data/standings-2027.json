@@ -3,7 +3,7 @@
   "source": "ESPN NBA scoreboard and standings (third-party; not NBA official)",
   "season": 2027,
   "sourceUrl": "https://www.espn.com/nba/standings",
-  "retrievedAt": "2026-12-27T05:32:49.655Z",
+  "retrievedAt": "2026-12-27T13:02:48.806Z",
   "records": [
     {
       "code": "ATL",
@@ -80,7 +80,7 @@
     {
       "code": "LAC",
       "wins": 6,
-      "losses": 23,
+      "losses": 24,
       "espnId": "12"
     },
     {
@@ -91,7 +91,7 @@
     },
     {
       "code": "MEM",
-      "wins": 21,
+      "wins": 22,
       "losses": 11,
       "espnId": "29"
     },

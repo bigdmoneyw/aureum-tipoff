@@ -2,8 +2,8 @@
   "format": "aureum-forecast-v1",
   "version": "aureum-elo-rest-form-v1",
   "season": 2027,
-  "retrievedAt": "2026-12-27T05:32:54.084Z",
-  "sourceArchiveCollectedAt": "2026-12-27T05:32:49.655Z",
+  "retrievedAt": "2026-12-27T13:02:58.780Z",
+  "sourceArchiveCollectedAt": "2026-12-27T13:02:48.806Z",
   "source": "ESPN archived completed scores",
   "features": [
     "ratingDifferencePer100",
@@ -222,21 +222,21 @@
       "games": 31
     },
     "LAC": {
-      "rating": 1386.0984334316129,
+      "rating": 1379.397554163833,
       "results": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
         1,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1
+        0
       ],
-      "lastDate": "2026-12-23",
-      "games": 29
+      "lastDate": "2026-12-26",
+      "games": 30
     },
     "LAL": {
       "rating": 1594.7938052857603,
@@ -256,9 +256,8 @@
       "games": 31
     },
     "MEM": {
-      "rating": 1560.174887628262,
+      "rating": 1566.8757668960418,
       "results": [
-        0,
         1,
         0,
         1,
@@ -266,11 +265,12 @@
         1,
         0,
         0,
+        1,
         1,
         1
       ],
-      "lastDate": "2026-12-23",
-      "games": 32
+      "lastDate": "2026-12-26",
+      "games": 33
     },
     "MIA": {
       "rating": 1561.650273472229,
@@ -534,15 +534,15 @@
     "trainingThrough": "2026-12-05",
     "testFrom": "2026-12-06",
     "testThrough": "2026-12-26",
-    "games": 135,
-    "accuracy": 0.6074074074074074,
-    "brier": 0.2320437333790119,
-    "logLoss": 0.6543154386285966,
+    "games": 136,
+    "accuracy": 0.6102941176470589,
+    "brier": 0.2307668080272365,
+    "logLoss": 0.6515379371119404,
     "homeRateBaseline": 0.5195729537366548,
-    "baselineAccuracy": 0.4666666666666667,
-    "baselineBrier": 0.251687964100421
+    "baselineAccuracy": 0.4632352941176471,
+    "baselineBrier": 0.2518222882927314
   },
-  "archiveGames": 464,
+  "archiveGames": 465,
   "throughDate": "2026-12-26",
   "todayState": {
     "ATL": {
@@ -750,21 +750,21 @@
       "games": 31
     },
     "LAC": {
-      "rating": 1386.0984334316129,
+      "rating": 1379.397554163833,
       "results": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
         1,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1
+        0
       ],
-      "lastDate": "2026-12-23",
-      "games": 29
+      "lastDate": "2026-12-26",
+      "games": 30
     },
     "LAL": {
       "rating": 1594.7938052857603,
@@ -784,9 +784,8 @@
       "games": 31
     },
     "MEM": {
-      "rating": 1560.174887628262,
+      "rating": 1566.8757668960418,
       "results": [
-        0,
         1,
         0,
         1,
@@ -794,11 +793,12 @@
         1,
         0,
         0,
+        1,
         1,
         1
       ],
-      "lastDate": "2026-12-23",
-      "games": 32
+      "lastDate": "2026-12-26",
+      "games": 33
     },
     "MIA": {
       "rating": 1561.650273472229,
