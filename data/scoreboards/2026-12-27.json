@@ -2,7 +2,7 @@
   "format": "aureum-scoreboard-v1",
   "source": "ESPN NBA scoreboard and standings (third-party; not NBA official)",
   "requestedDate": "2026-12-27",
-  "retrievedAt": "2026-12-27T18:49:50.286Z",
+  "retrievedAt": "2026-12-27T23:45:16.196Z",
   "events": [
     {
       "id": "401910195",
@@ -11,9 +11,9 @@
       "seasonType": 2,
       "status": {
         "type": {
-          "completed": false,
-          "state": "pre",
-          "shortDetail": "12/27 - 3:30 PM EST"
+          "completed": true,
+          "state": "post",
+          "shortDetail": "Final"
         }
       },
       "competitions": [
@@ -25,14 +25,14 @@
               "team": {
                 "abbreviation": "HOU"
               },
-              "score": ""
+              "score": "102"
             },
             {
               "homeAway": "away",
               "team": {
                 "abbreviation": "OKC"
               },
-              "score": ""
+              "score": "119"
             }
           ]
         }
@@ -46,8 +46,8 @@
       "status": {
         "type": {
           "completed": false,
-          "state": "pre",
-          "shortDetail": "12/27 - 6:00 PM EST"
+          "state": "in",
+          "shortDetail": "8:59 - 2nd"
         }
       },
       "competitions": [
@@ -59,14 +59,14 @@
               "team": {
                 "abbreviation": "CLE"
               },
-              "score": ""
+              "score": "35"
             },
             {
               "homeAway": "away",
               "team": {
                 "abbreviation": "WAS"
               },
-              "score": ""
+              "score": "37"
             }
           ]
         }
@@ -80,8 +80,8 @@
       "status": {
         "type": {
           "completed": false,
-          "state": "pre",
-          "shortDetail": "12/27 - 6:00 PM EST"
+          "state": "in",
+          "shortDetail": "8:47 - 2nd"
         }
       },
       "competitions": [
@@ -93,14 +93,14 @@
               "team": {
                 "abbreviation": "MIA"
               },
-              "score": ""
+              "score": "51"
             },
             {
               "homeAway": "away",
               "team": {
                 "abbreviation": "CHA"
               },
-              "score": ""
+              "score": "35"
             }
           ]
         }
@@ -114,8 +114,8 @@
       "status": {
         "type": {
           "completed": false,
-          "state": "pre",
-          "shortDetail": "12/27 - 6:00 PM EST"
+          "state": "in",
+          "shortDetail": "10:06 - 2nd"
         }
       },
       "competitions": [
@@ -127,14 +127,14 @@
               "team": {
                 "abbreviation": "NYK"
               },
-              "score": ""
+              "score": "36"
             },
             {
               "homeAway": "away",
               "team": {
                 "abbreviation": "BKN"
               },
-              "score": ""
+              "score": "40"
             }
           ]
         }
@@ -148,8 +148,8 @@
       "status": {
         "type": {
           "completed": false,
-          "state": "pre",
-          "shortDetail": "12/27 - 6:00 PM EST"
+          "state": "in",
+          "shortDetail": "8:25 - 2nd"
         }
       },
       "competitions": [
@@ -161,14 +161,14 @@
               "team": {
                 "abbreviation": "ORL"
               },
-              "score": ""
+              "score": "35"
             },
             {
               "homeAway": "away",
               "team": {
                 "abbreviation": "MIL"
               },
-              "score": ""
+              "score": "31"
             }
           ]
         }
@@ -182,8 +182,8 @@
       "status": {
         "type": {
           "completed": false,
-          "state": "pre",
-          "shortDetail": "12/27 - 6:00 PM EST"
+          "state": "in",
+          "shortDetail": "9:13 - 2nd"
         }
       },
       "competitions": [
@@ -195,14 +195,14 @@
               "team": {
                 "abbreviation": "SAC"
               },
-              "score": ""
+              "score": "30"
             },
             {
               "homeAway": "away",
               "team": {
                 "abbreviation": "UTA"
               },
-              "score": ""
+              "score": "46"
             }
           ]
         }

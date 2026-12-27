@@ -3,7 +3,7 @@
   "source": "ESPN NBA scoreboard and standings (third-party; not NBA official)",
   "season": 2027,
   "sourceUrl": "https://www.espn.com/nba/standings",
-  "retrievedAt": "2026-12-27T18:49:50.286Z",
+  "retrievedAt": "2026-12-27T23:45:16.196Z",
   "records": [
     {
       "code": "ATL",
@@ -68,7 +68,7 @@
     {
       "code": "HOU",
       "wins": 22,
-      "losses": 8,
+      "losses": 9,
       "espnId": "10"
     },
     {
@@ -127,7 +127,7 @@
     },
     {
       "code": "OKC",
-      "wins": 17,
+      "wins": 18,
       "losses": 14,
       "espnId": "25"
     },

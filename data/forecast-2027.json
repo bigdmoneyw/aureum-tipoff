@@ -2,8 +2,8 @@
   "format": "aureum-forecast-v1",
   "version": "aureum-elo-rest-form-v1",
   "season": 2027,
-  "retrievedAt": "2026-12-27T18:49:59.675Z",
-  "sourceArchiveCollectedAt": "2026-12-27T18:49:50.286Z",
+  "retrievedAt": "2026-12-27T23:45:23.849Z",
+  "sourceArchiveCollectedAt": "2026-12-27T23:45:16.196Z",
   "source": "ESPN archived completed scores",
   "features": [
     "ratingDifferencePer100",
@@ -11,10 +11,10 @@
     "restDifference"
   ],
   "weights": [
-    0.09408025497451399,
-    0.6555410899974509,
-    0.33858000942129207,
-    -0.03325124294340195
+    0.09159665937054981,
+    0.6780508146324897,
+    0.33641890863709656,
+    -0.044527348192386636
   ],
   "state": {
     "ATL": {
@@ -188,21 +188,21 @@
       "games": 31
     },
     "HOU": {
-      "rating": 1588.7891584552106,
+      "rating": 1575.22557187214,
       "results": [
         1,
         1,
         1,
-        1,
         0,
         0,
         1,
         1,
         0,
-        1
+        1,
+        0
       ],
-      "lastDate": "2026-12-23",
-      "games": 30
+      "lastDate": "2026-12-27",
+      "games": 31
     },
     "IND": {
       "rating": 1503.4863141482329,
@@ -358,21 +358,21 @@
       "games": 31
     },
     "OKC": {
-      "rating": 1514.2969134226985,
+      "rating": 1527.860500005769,
       "results": [
         0,
-        0,
         1,
         1,
         1,
         0,
         1,
         0,
+        1,
         1,
         1
       ],
-      "lastDate": "2026-12-25",
-      "games": 31
+      "lastDate": "2026-12-27",
+      "games": 32
     },
     "ORL": {
       "rating": 1521.1191428084207,
@@ -530,20 +530,20 @@
   },
   "backtest": {
     "method": "Date-blocked chronological holdout; features use only outcomes on earlier dates. Coefficients fitted on early dates only. No injuries or subjective adjustments included.",
-    "trainingGames": 281,
-    "trainingThrough": "2026-12-05",
-    "testFrom": "2026-12-06",
-    "testThrough": "2026-12-26",
-    "games": 136,
-    "accuracy": 0.6102941176470589,
-    "brier": 0.2307668080272365,
-    "logLoss": 0.6515379371119404,
-    "homeRateBaseline": 0.5195729537366548,
-    "baselineAccuracy": 0.4632352941176471,
-    "baselineBrier": 0.2518222882927314
+    "trainingGames": 288,
+    "trainingThrough": "2026-12-06",
+    "testFrom": "2026-12-07",
+    "testThrough": "2026-12-27",
+    "games": 130,
+    "accuracy": 0.5923076923076923,
+    "brier": 0.23606980954051177,
+    "logLoss": 0.6627950845937502,
+    "homeRateBaseline": 0.5208333333333334,
+    "baselineAccuracy": 0.45384615384615384,
+    "baselineBrier": 0.25235710470085426
   },
-  "archiveGames": 465,
-  "throughDate": "2026-12-26",
+  "archiveGames": 466,
+  "throughDate": "2026-12-27",
   "todayState": {
     "ATL": {
       "rating": 1540.6711423258712,
