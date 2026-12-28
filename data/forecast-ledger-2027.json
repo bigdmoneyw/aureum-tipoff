@@ -6566,7 +6566,13 @@
       "modelArchiveAt": "2026-12-25T23:54:02.313Z",
       "modelStateThrough": "2026-12-25",
       "modelInputSha256": "dd10ef34a30b5ce0cc61cfd88a3ed23a278eead5a1a8c52fcc45e9205215ba1c",
-      "modelTrainingThrough": "2026-04-12"
+      "modelTrainingThrough": "2026-04-12",
+      "result": {
+        "homeWon": false,
+        "homeScore": 102,
+        "awayScore": 119,
+        "recordedAt": "2026-12-28T00:13:28.021Z"
+      }
     },
     {
       "id": "401910196",
@@ -6975,18 +6981,120 @@
       "modelStateThrough": "2026-12-26",
       "modelInputSha256": "d46a3bfee89a0a4b6b1a95e1dc436915ba0164a1abb81e94a644747515993ab1",
       "modelTrainingThrough": "2026-04-12"
+    },
+    {
+      "id": "401910208",
+      "home": "BOS",
+      "away": "CLE",
+      "tipoff": "2026-12-29T01:00Z",
+      "recordedAt": "2026-12-28T00:13:28.021Z",
+      "model": "aureum-conditions-v2",
+      "homeProbability": 0.8014143362464131,
+      "featureValues": [
+        1.464904554113748,
+        0.3571428571428571,
+        -0.3333333333333333,
+        1.2785714285714285,
+        0,
+        -0.209260931985871
+      ],
+      "coefficients": [
+        0.2241884729864172,
+        0.46952962929520586,
+        0,
+        0.16141919168225394,
+        0.4331042602247363,
+        -0.07120893591551944,
+        0.08026044797172296
+      ],
+      "venue": 1,
+      "contextDate": "2026-12-28",
+      "snapshotMode": "latest-completed",
+      "sourceScoreboardAt": "2026-12-27T23:45:16.196Z",
+      "modelArchiveAt": "2026-12-27T23:45:16.196Z",
+      "modelStateThrough": "2026-12-27",
+      "modelInputSha256": "a65d594a68daa873d2910cadaf45415ee27a9783d155955a5263fbc45e2a70e7",
+      "modelTrainingThrough": "2026-04-12"
+    },
+    {
+      "id": "401910211",
+      "home": "ATL",
+      "away": "CHI",
+      "tipoff": "2026-12-30T00:00Z",
+      "recordedAt": "2026-12-28T00:13:28.021Z",
+      "model": "aureum-conditions-v2",
+      "homeProbability": 0.6732539047314846,
+      "featureValues": [
+        1.1515972779230652,
+        0,
+        0,
+        -0.09285714285714285,
+        0,
+        -0.021698888932678528
+      ],
+      "coefficients": [
+        0.2241884729864172,
+        0.46952962929520586,
+        0,
+        0.16141919168225394,
+        0.4331042602247363,
+        -0.07120893591551944,
+        0.08026044797172296
+      ],
+      "venue": 1,
+      "contextDate": "2026-12-29",
+      "snapshotMode": "latest-completed",
+      "sourceScoreboardAt": "2026-12-27T23:45:16.196Z",
+      "modelArchiveAt": "2026-12-27T23:45:16.196Z",
+      "modelStateThrough": "2026-12-27",
+      "modelInputSha256": "a65d594a68daa873d2910cadaf45415ee27a9783d155955a5263fbc45e2a70e7",
+      "modelTrainingThrough": "2026-04-12"
+    },
+    {
+      "id": "401910212",
+      "home": "CHA",
+      "away": "ORL",
+      "tipoff": "2026-12-30T00:00Z",
+      "recordedAt": "2026-12-28T00:13:28.021Z",
+      "model": "aureum-conditions-v2",
+      "homeProbability": 0.5067803906375684,
+      "featureValues": [
+        -0.3896350798517892,
+        0.07142857142857151,
+        0,
+        -0.0714285714285714,
+        0,
+        0.2095177122436787
+      ],
+      "coefficients": [
+        0.2241884729864172,
+        0.46952962929520586,
+        0,
+        0.16141919168225394,
+        0.4331042602247363,
+        -0.07120893591551944,
+        0.08026044797172296
+      ],
+      "venue": 1,
+      "contextDate": "2026-12-29",
+      "snapshotMode": "latest-completed",
+      "sourceScoreboardAt": "2026-12-27T23:45:16.196Z",
+      "modelArchiveAt": "2026-12-27T23:45:16.196Z",
+      "modelStateThrough": "2026-12-27",
+      "modelInputSha256": "a65d594a68daa873d2910cadaf45415ee27a9783d155955a5263fbc45e2a70e7",
+      "modelTrainingThrough": "2026-04-12"
     }
   ],
   "evaluation": {
-    "settled": 167,
-    "recorded": 180,
-    "brier": 0.23264825976864117,
-    "logLoss": 0.6567498134912503,
-    "accuracy": 0.6227544910179641,
+    "settled": 168,
+    "recorded": 183,
+    "brier": 0.23387764292781005,
+    "logLoss": 0.6593097097076065,
+    "accuracy": 0.6190476190476191,
     "baselineBrier": 0.25,
     "sampleStatus": "ongoing-prospective-monitoring",
     "timingWarnings": 0,
-    "newlyLocked": 0,
+    "newlyLocked": 3,
     "skippedPendingGames": 3,
     "sourceArchiveFresh": true
   }
