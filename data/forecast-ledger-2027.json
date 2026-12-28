@@ -6606,7 +6606,13 @@
       "modelArchiveAt": "2026-12-26T18:47:48.843Z",
       "modelStateThrough": "2026-12-25",
       "modelInputSha256": "c6c1719f8253694db1a1dea3b1791aa19d561eae1363846714b8715d0965aee9",
-      "modelTrainingThrough": "2026-04-12"
+      "modelTrainingThrough": "2026-04-12",
+      "result": {
+        "homeWon": true,
+        "homeScore": 123,
+        "awayScore": 104,
+        "recordedAt": "2026-12-28T07:21:16.148Z"
+      }
     },
     {
       "id": "401910204",
@@ -6640,7 +6646,13 @@
       "modelArchiveAt": "2026-12-26T18:47:48.843Z",
       "modelStateThrough": "2026-12-25",
       "modelInputSha256": "c6c1719f8253694db1a1dea3b1791aa19d561eae1363846714b8715d0965aee9",
-      "modelTrainingThrough": "2026-04-12"
+      "modelTrainingThrough": "2026-04-12",
+      "result": {
+        "homeWon": true,
+        "homeScore": 105,
+        "awayScore": 104,
+        "recordedAt": "2026-12-28T07:21:16.148Z"
+      }
     },
     {
       "id": "401910197",
@@ -6674,7 +6686,13 @@
       "modelArchiveAt": "2026-12-26T23:36:59.136Z",
       "modelStateThrough": "2026-12-26",
       "modelInputSha256": "64693fd884ec7864db4de7754535b4b86d6ed1746cb22a560c09e20d12967fb9",
-      "modelTrainingThrough": "2026-04-12"
+      "modelTrainingThrough": "2026-04-12",
+      "result": {
+        "homeWon": false,
+        "homeScore": 123,
+        "awayScore": 129,
+        "recordedAt": "2026-12-28T07:21:16.148Z"
+      }
     },
     {
       "id": "401910198",
@@ -6708,7 +6726,13 @@
       "modelArchiveAt": "2026-12-26T23:36:59.136Z",
       "modelStateThrough": "2026-12-26",
       "modelInputSha256": "64693fd884ec7864db4de7754535b4b86d6ed1746cb22a560c09e20d12967fb9",
-      "modelTrainingThrough": "2026-04-12"
+      "modelTrainingThrough": "2026-04-12",
+      "result": {
+        "homeWon": true,
+        "homeScore": 115,
+        "awayScore": 106,
+        "recordedAt": "2026-12-28T07:21:16.148Z"
+      }
     },
     {
       "id": "401910200",
@@ -6742,7 +6766,13 @@
       "modelArchiveAt": "2026-12-26T23:36:59.136Z",
       "modelStateThrough": "2026-12-26",
       "modelInputSha256": "64693fd884ec7864db4de7754535b4b86d6ed1746cb22a560c09e20d12967fb9",
-      "modelTrainingThrough": "2026-04-12"
+      "modelTrainingThrough": "2026-04-12",
+      "result": {
+        "homeWon": false,
+        "homeScore": 117,
+        "awayScore": 122,
+        "recordedAt": "2026-12-28T07:21:16.148Z"
+      }
     },
     {
       "id": "401910202",
@@ -6776,7 +6806,13 @@
       "modelArchiveAt": "2026-12-26T23:36:59.136Z",
       "modelStateThrough": "2026-12-26",
       "modelInputSha256": "64693fd884ec7864db4de7754535b4b86d6ed1746cb22a560c09e20d12967fb9",
-      "modelTrainingThrough": "2026-04-12"
+      "modelTrainingThrough": "2026-04-12",
+      "result": {
+        "homeWon": true,
+        "homeScore": 132,
+        "awayScore": 96,
+        "recordedAt": "2026-12-28T07:21:16.148Z"
+      }
     },
     {
       "id": "401910203",
@@ -6810,7 +6846,13 @@
       "modelArchiveAt": "2026-12-26T23:36:59.136Z",
       "modelStateThrough": "2026-12-26",
       "modelInputSha256": "64693fd884ec7864db4de7754535b4b86d6ed1746cb22a560c09e20d12967fb9",
-      "modelTrainingThrough": "2026-04-12"
+      "modelTrainingThrough": "2026-04-12",
+      "result": {
+        "homeWon": true,
+        "homeScore": 125,
+        "awayScore": 102,
+        "recordedAt": "2026-12-28T07:21:16.148Z"
+      }
     },
     {
       "id": "401910199",
@@ -6844,7 +6886,13 @@
       "modelArchiveAt": "2026-12-27T05:32:49.655Z",
       "modelStateThrough": "2026-12-26",
       "modelInputSha256": "d46a3bfee89a0a4b6b1a95e1dc436915ba0164a1abb81e94a644747515993ab1",
-      "modelTrainingThrough": "2026-04-12"
+      "modelTrainingThrough": "2026-04-12",
+      "result": {
+        "homeWon": true,
+        "homeScore": 113,
+        "awayScore": 92,
+        "recordedAt": "2026-12-28T07:21:16.148Z"
+      }
     },
     {
       "id": "401910201",
@@ -6878,7 +6926,13 @@
       "modelArchiveAt": "2026-12-27T05:32:49.655Z",
       "modelStateThrough": "2026-12-26",
       "modelInputSha256": "d46a3bfee89a0a4b6b1a95e1dc436915ba0164a1abb81e94a644747515993ab1",
-      "modelTrainingThrough": "2026-04-12"
+      "modelTrainingThrough": "2026-04-12",
+      "result": {
+        "homeWon": true,
+        "homeScore": 104,
+        "awayScore": 97,
+        "recordedAt": "2026-12-28T07:21:16.148Z"
+      }
     },
     {
       "id": "401910205",
@@ -6912,7 +6966,13 @@
       "modelArchiveAt": "2026-12-27T05:32:49.655Z",
       "modelStateThrough": "2026-12-26",
       "modelInputSha256": "d46a3bfee89a0a4b6b1a95e1dc436915ba0164a1abb81e94a644747515993ab1",
-      "modelTrainingThrough": "2026-04-12"
+      "modelTrainingThrough": "2026-04-12",
+      "result": {
+        "homeWon": false,
+        "homeScore": 117,
+        "awayScore": 119,
+        "recordedAt": "2026-12-28T07:21:16.148Z"
+      }
     },
     {
       "id": "401910206",
@@ -6946,7 +7006,13 @@
       "modelArchiveAt": "2026-12-27T05:32:49.655Z",
       "modelStateThrough": "2026-12-26",
       "modelInputSha256": "d46a3bfee89a0a4b6b1a95e1dc436915ba0164a1abb81e94a644747515993ab1",
-      "modelTrainingThrough": "2026-04-12"
+      "modelTrainingThrough": "2026-04-12",
+      "result": {
+        "homeWon": true,
+        "homeScore": 110,
+        "awayScore": 98,
+        "recordedAt": "2026-12-28T07:21:16.148Z"
+      }
     },
     {
       "id": "401910207",
@@ -7083,19 +7149,325 @@
       "modelStateThrough": "2026-12-27",
       "modelInputSha256": "a65d594a68daa873d2910cadaf45415ee27a9783d155955a5263fbc45e2a70e7",
       "modelTrainingThrough": "2026-04-12"
+    },
+    {
+      "id": "401910209",
+      "home": "PHX",
+      "away": "GSW",
+      "tipoff": "2026-12-29T02:00Z",
+      "recordedAt": "2026-12-28T07:21:16.148Z",
+      "model": "aureum-conditions-v2",
+      "homeProbability": 0.6048449193861467,
+      "featureValues": [
+        0.38190623391708867,
+        0.07142857142857145,
+        0.3333333333333333,
+        -0.17142857142857143,
+        -0.2,
+        0.35368966998818224
+      ],
+      "coefficients": [
+        0.2241884729864172,
+        0.46952962929520586,
+        0,
+        0.16141919168225394,
+        0.4331042602247363,
+        -0.07120893591551944,
+        0.08026044797172296
+      ],
+      "venue": 1,
+      "contextDate": "2026-12-28",
+      "snapshotMode": "pre-date",
+      "sourceScoreboardAt": "2026-12-28T06:08:03.372Z",
+      "modelArchiveAt": "2026-12-28T06:08:03.372Z",
+      "modelStateThrough": "2026-12-27",
+      "modelInputSha256": "372682e66c141d8ec2651735ae05aba289e919db3e92d9f6dc1ad860256fbe85",
+      "modelTrainingThrough": "2026-04-12"
+    },
+    {
+      "id": "401910210",
+      "home": "DEN",
+      "away": "MIN",
+      "tipoff": "2026-12-29T03:30Z",
+      "recordedAt": "2026-12-28T07:21:16.148Z",
+      "model": "aureum-conditions-v2",
+      "homeProbability": 0.6712935514617245,
+      "featureValues": [
+        0.38336766654088705,
+        0.21428571428571436,
+        0,
+        0.6928571428571428,
+        0,
+        0.12174233602401385
+      ],
+      "coefficients": [
+        0.2241884729864172,
+        0.46952962929520586,
+        0,
+        0.16141919168225394,
+        0.4331042602247363,
+        -0.07120893591551944,
+        0.08026044797172296
+      ],
+      "venue": 1,
+      "contextDate": "2026-12-28",
+      "snapshotMode": "pre-date",
+      "sourceScoreboardAt": "2026-12-28T06:08:03.372Z",
+      "modelArchiveAt": "2026-12-28T06:08:03.372Z",
+      "modelStateThrough": "2026-12-27",
+      "modelInputSha256": "372682e66c141d8ec2651735ae05aba289e919db3e92d9f6dc1ad860256fbe85",
+      "modelTrainingThrough": "2026-04-12"
+    },
+    {
+      "id": "401910213",
+      "home": "IND",
+      "away": "LAC",
+      "tipoff": "2026-12-30T00:00Z",
+      "recordedAt": "2026-12-28T07:21:16.148Z",
+      "model": "aureum-conditions-v2",
+      "homeProbability": 0.7463856390514969,
+      "featureValues": [
+        0.5943889051897667,
+        0.3571428571428571,
+        0,
+        1.3714285714285714,
+        0,
+        -0.22197324920878322
+      ],
+      "coefficients": [
+        0.2241884729864172,
+        0.46952962929520586,
+        0,
+        0.16141919168225394,
+        0.4331042602247363,
+        -0.07120893591551944,
+        0.08026044797172296
+      ],
+      "venue": 1,
+      "contextDate": "2026-12-29",
+      "snapshotMode": "latest-completed",
+      "sourceScoreboardAt": "2026-12-28T06:08:03.372Z",
+      "modelArchiveAt": "2026-12-28T06:08:03.372Z",
+      "modelStateThrough": "2026-12-27",
+      "modelInputSha256": "372682e66c141d8ec2651735ae05aba289e919db3e92d9f6dc1ad860256fbe85",
+      "modelTrainingThrough": "2026-04-12"
+    },
+    {
+      "id": "401910214",
+      "home": "DAL",
+      "away": "MIA",
+      "tipoff": "2026-12-30T01:00Z",
+      "recordedAt": "2026-12-28T07:21:16.148Z",
+      "model": "aureum-conditions-v2",
+      "homeProbability": 0.5997810091522374,
+      "featureValues": [
+        -0.2928242405667811,
+        0.07142857142857151,
+        0.3333333333333333,
+        0.6,
+        0,
+        0.052142248259481876
+      ],
+      "coefficients": [
+        0.2241884729864172,
+        0.46952962929520586,
+        0,
+        0.16141919168225394,
+        0.4331042602247363,
+        -0.07120893591551944,
+        0.08026044797172296
+      ],
+      "venue": 1,
+      "contextDate": "2026-12-29",
+      "snapshotMode": "latest-completed",
+      "sourceScoreboardAt": "2026-12-28T06:08:03.372Z",
+      "modelArchiveAt": "2026-12-28T06:08:03.372Z",
+      "modelStateThrough": "2026-12-27",
+      "modelInputSha256": "372682e66c141d8ec2651735ae05aba289e919db3e92d9f6dc1ad860256fbe85",
+      "modelTrainingThrough": "2026-04-12"
+    },
+    {
+      "id": "401910215",
+      "home": "MEM",
+      "away": "SAS",
+      "tipoff": "2026-12-30T01:00Z",
+      "recordedAt": "2026-12-28T07:21:16.148Z",
+      "model": "aureum-conditions-v2",
+      "homeProbability": 0.3184980378583759,
+      "featureValues": [
+        -1.8087153931861712,
+        -0.2142857142857143,
+        0,
+        -0.39285714285714285,
+        0,
+        0.4301281928971894
+      ],
+      "coefficients": [
+        0.2241884729864172,
+        0.46952962929520586,
+        0,
+        0.16141919168225394,
+        0.4331042602247363,
+        -0.07120893591551944,
+        0.08026044797172296
+      ],
+      "venue": 1,
+      "contextDate": "2026-12-29",
+      "snapshotMode": "latest-completed",
+      "sourceScoreboardAt": "2026-12-28T06:08:03.372Z",
+      "modelArchiveAt": "2026-12-28T06:08:03.372Z",
+      "modelStateThrough": "2026-12-27",
+      "modelInputSha256": "372682e66c141d8ec2651735ae05aba289e919db3e92d9f6dc1ad860256fbe85",
+      "modelTrainingThrough": "2026-04-12"
+    },
+    {
+      "id": "401910216",
+      "home": "OKC",
+      "away": "MIL",
+      "tipoff": "2026-12-30T01:00Z",
+      "recordedAt": "2026-12-28T07:21:16.148Z",
+      "model": "aureum-conditions-v2",
+      "homeProbability": 0.888026531128633,
+      "featureValues": [
+        2.579579629645207,
+        0.5,
+        0,
+        1.542857142857143,
+        0.4,
+        -0.05447646603561744
+      ],
+      "coefficients": [
+        0.2241884729864172,
+        0.46952962929520586,
+        0,
+        0.16141919168225394,
+        0.4331042602247363,
+        -0.07120893591551944,
+        0.08026044797172296
+      ],
+      "venue": 1,
+      "contextDate": "2026-12-29",
+      "snapshotMode": "latest-completed",
+      "sourceScoreboardAt": "2026-12-28T06:08:03.372Z",
+      "modelArchiveAt": "2026-12-28T06:08:03.372Z",
+      "modelStateThrough": "2026-12-27",
+      "modelInputSha256": "372682e66c141d8ec2651735ae05aba289e919db3e92d9f6dc1ad860256fbe85",
+      "modelTrainingThrough": "2026-04-12"
+    },
+    {
+      "id": "401910217",
+      "home": "POR",
+      "away": "BKN",
+      "tipoff": "2026-12-30T03:00Z",
+      "recordedAt": "2026-12-28T07:21:16.148Z",
+      "model": "aureum-conditions-v2",
+      "homeProbability": 0.6238705260453846,
+      "featureValues": [
+        1.1350473382111546,
+        -0.2142857142857143,
+        0,
+        -0.5642857142857143,
+        0,
+        -0.08376299248355638
+      ],
+      "coefficients": [
+        0.2241884729864172,
+        0.46952962929520586,
+        0,
+        0.16141919168225394,
+        0.4331042602247363,
+        -0.07120893591551944,
+        0.08026044797172296
+      ],
+      "venue": 1,
+      "contextDate": "2026-12-29",
+      "snapshotMode": "latest-completed",
+      "sourceScoreboardAt": "2026-12-28T06:08:03.372Z",
+      "modelArchiveAt": "2026-12-28T06:08:03.372Z",
+      "modelStateThrough": "2026-12-27",
+      "modelInputSha256": "372682e66c141d8ec2651735ae05aba289e919db3e92d9f6dc1ad860256fbe85",
+      "modelTrainingThrough": "2026-04-12"
+    },
+    {
+      "id": "401910218",
+      "home": "SAC",
+      "away": "PHI",
+      "tipoff": "2026-12-30T03:00Z",
+      "recordedAt": "2026-12-28T07:21:16.148Z",
+      "model": "aureum-conditions-v2",
+      "homeProbability": 0.25777214248224256,
+      "featureValues": [
+        -2.560562978992823,
+        -0.14285714285714285,
+        0,
+        -0.1571428571428572,
+        -0.2,
+        -0.32009650104826265
+      ],
+      "coefficients": [
+        0.2241884729864172,
+        0.46952962929520586,
+        0,
+        0.16141919168225394,
+        0.4331042602247363,
+        -0.07120893591551944,
+        0.08026044797172296
+      ],
+      "venue": 1,
+      "contextDate": "2026-12-29",
+      "snapshotMode": "latest-completed",
+      "sourceScoreboardAt": "2026-12-28T06:08:03.372Z",
+      "modelArchiveAt": "2026-12-28T06:08:03.372Z",
+      "modelStateThrough": "2026-12-27",
+      "modelInputSha256": "372682e66c141d8ec2651735ae05aba289e919db3e92d9f6dc1ad860256fbe85",
+      "modelTrainingThrough": "2026-04-12"
+    },
+    {
+      "id": "401910219",
+      "home": "LAL",
+      "away": "HOU",
+      "tipoff": "2026-12-30T03:30Z",
+      "recordedAt": "2026-12-28T07:21:16.148Z",
+      "model": "aureum-conditions-v2",
+      "homeProbability": 0.5458100596072532,
+      "featureValues": [
+        0.2793774139965058,
+        0.07142857142857151,
+        0,
+        -0.4,
+        0.2,
+        0.19778860755829408
+      ],
+      "coefficients": [
+        0.2241884729864172,
+        0.46952962929520586,
+        0,
+        0.16141919168225394,
+        0.4331042602247363,
+        -0.07120893591551944,
+        0.08026044797172296
+      ],
+      "venue": 1,
+      "contextDate": "2026-12-29",
+      "snapshotMode": "latest-completed",
+      "sourceScoreboardAt": "2026-12-28T06:08:03.372Z",
+      "modelArchiveAt": "2026-12-28T06:08:03.372Z",
+      "modelStateThrough": "2026-12-27",
+      "modelInputSha256": "372682e66c141d8ec2651735ae05aba289e919db3e92d9f6dc1ad860256fbe85",
+      "modelTrainingThrough": "2026-04-12"
     }
   ],
   "evaluation": {
-    "settled": 168,
-    "recorded": 183,
-    "brier": 0.23387764292781005,
-    "logLoss": 0.6593097097076065,
-    "accuracy": 0.6190476190476191,
+    "settled": 179,
+    "recorded": 192,
+    "brier": 0.2293464247512837,
+    "logLoss": 0.6496362484853788,
+    "accuracy": 0.6312849162011173,
     "baselineBrier": 0.25,
     "sampleStatus": "ongoing-prospective-monitoring",
     "timingWarnings": 0,
-    "newlyLocked": 3,
-    "skippedPendingGames": 3,
+    "newlyLocked": 9,
+    "skippedPendingGames": 0,
     "sourceArchiveFresh": true
   }
 }
