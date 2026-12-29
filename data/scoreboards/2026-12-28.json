@@ -2,7 +2,7 @@
   "format": "aureum-scoreboard-v1",
   "source": "ESPN NBA scoreboard and standings (third-party; not NBA official)",
   "requestedDate": "2026-12-28",
-  "retrievedAt": "2026-12-28T16:24:06.705Z",
+  "retrievedAt": "2026-12-29T01:47:04.939Z",
   "events": [
     {
       "id": "401910207",
@@ -12,8 +12,8 @@
       "status": {
         "type": {
           "completed": false,
-          "state": "pre",
-          "shortDetail": "12/28 - 7:30 PM EST"
+          "state": "in",
+          "shortDetail": "Halftime"
         }
       },
       "competitions": [
@@ -25,14 +25,14 @@
               "team": {
                 "abbreviation": "TOR"
               },
-              "score": ""
+              "score": "55"
             },
             {
               "homeAway": "away",
               "team": {
                 "abbreviation": "NOP"
               },
-              "score": ""
+              "score": "52"
             }
           ]
         }
@@ -46,8 +46,8 @@
       "status": {
         "type": {
           "completed": false,
-          "state": "pre",
-          "shortDetail": "12/28 - 8:00 PM EST"
+          "state": "in",
+          "shortDetail": "11:05 - 2nd"
         }
       },
       "competitions": [
@@ -59,14 +59,14 @@
               "team": {
                 "abbreviation": "BOS"
               },
-              "score": ""
+              "score": "34"
             },
             {
               "homeAway": "away",
               "team": {
                 "abbreviation": "CLE"
               },
-              "score": ""
+              "score": "26"
             }
           ]
         }
