@@ -7046,7 +7046,13 @@
       "modelArchiveAt": "2026-12-27T05:32:49.655Z",
       "modelStateThrough": "2026-12-26",
       "modelInputSha256": "d46a3bfee89a0a4b6b1a95e1dc436915ba0164a1abb81e94a644747515993ab1",
-      "modelTrainingThrough": "2026-04-12"
+      "modelTrainingThrough": "2026-04-12",
+      "result": {
+        "homeWon": true,
+        "homeScore": 108,
+        "awayScore": 95,
+        "recordedAt": "2026-12-29T13:01:05.546Z"
+      }
     },
     {
       "id": "401910208",
@@ -7080,7 +7086,13 @@
       "modelArchiveAt": "2026-12-27T23:45:16.196Z",
       "modelStateThrough": "2026-12-27",
       "modelInputSha256": "a65d594a68daa873d2910cadaf45415ee27a9783d155955a5263fbc45e2a70e7",
-      "modelTrainingThrough": "2026-04-12"
+      "modelTrainingThrough": "2026-04-12",
+      "result": {
+        "homeWon": true,
+        "homeScore": 134,
+        "awayScore": 120,
+        "recordedAt": "2026-12-29T13:01:05.546Z"
+      }
     },
     {
       "id": "401910211",
@@ -7182,7 +7194,13 @@
       "modelArchiveAt": "2026-12-28T06:08:03.372Z",
       "modelStateThrough": "2026-12-27",
       "modelInputSha256": "372682e66c141d8ec2651735ae05aba289e919db3e92d9f6dc1ad860256fbe85",
-      "modelTrainingThrough": "2026-04-12"
+      "modelTrainingThrough": "2026-04-12",
+      "result": {
+        "homeWon": true,
+        "homeScore": 110,
+        "awayScore": 107,
+        "recordedAt": "2026-12-29T13:01:05.546Z"
+      }
     },
     {
       "id": "401910210",
@@ -7216,7 +7234,13 @@
       "modelArchiveAt": "2026-12-28T06:08:03.372Z",
       "modelStateThrough": "2026-12-27",
       "modelInputSha256": "372682e66c141d8ec2651735ae05aba289e919db3e92d9f6dc1ad860256fbe85",
-      "modelTrainingThrough": "2026-04-12"
+      "modelTrainingThrough": "2026-04-12",
+      "result": {
+        "homeWon": false,
+        "homeScore": 101,
+        "awayScore": 113,
+        "recordedAt": "2026-12-29T13:01:05.546Z"
+      }
     },
     {
       "id": "401910213",
@@ -7560,16 +7584,16 @@
     }
   ],
   "evaluation": {
-    "settled": 179,
+    "settled": 183,
     "recorded": 195,
-    "brier": 0.2293464247512837,
-    "logLoss": 0.6496362484853788,
-    "accuracy": 0.6312849162011173,
+    "brier": 0.22840162871765685,
+    "logLoss": 0.6475287308526616,
+    "accuracy": 0.6338797814207651,
     "baselineBrier": 0.25,
     "sampleStatus": "ongoing-prospective-monitoring",
     "timingWarnings": 0,
-    "newlyLocked": 3,
-    "skippedPendingGames": 3,
+    "newlyLocked": 0,
+    "skippedPendingGames": 0,
     "sourceArchiveFresh": true
   }
 }
