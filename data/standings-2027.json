@@ -3,18 +3,18 @@
   "source": "ESPN NBA scoreboard and standings (third-party; not NBA official)",
   "season": 2027,
   "sourceUrl": "https://www.espn.com/nba/standings",
-  "retrievedAt": "2026-12-29T23:29:00.676Z",
+  "retrievedAt": "2026-12-30T06:06:11.758Z",
   "records": [
     {
       "code": "ATL",
-      "wins": 18,
+      "wins": 19,
       "losses": 13,
       "espnId": "1"
     },
     {
       "code": "BKN",
       "wins": 12,
-      "losses": 20,
+      "losses": 21,
       "espnId": "17"
     },
     {
@@ -25,14 +25,14 @@
     },
     {
       "code": "CHA",
-      "wins": 13,
+      "wins": 14,
       "losses": 18,
       "espnId": "30"
     },
     {
       "code": "CHI",
       "wins": 13,
-      "losses": 18,
+      "losses": 19,
       "espnId": "4"
     },
     {
@@ -43,7 +43,7 @@
     },
     {
       "code": "DAL",
-      "wins": 19,
+      "wins": 20,
       "losses": 11,
       "espnId": "6"
     },
@@ -73,14 +73,14 @@
     },
     {
       "code": "IND",
-      "wins": 14,
+      "wins": 15,
       "losses": 18,
       "espnId": "11"
     },
     {
       "code": "LAC",
       "wins": 6,
-      "losses": 25,
+      "losses": 26,
       "espnId": "12"
     },
     {
@@ -92,19 +92,19 @@
     {
       "code": "MEM",
       "wins": 22,
-      "losses": 12,
+      "losses": 13,
       "espnId": "29"
     },
     {
       "code": "MIA",
       "wins": 20,
-      "losses": 12,
+      "losses": 13,
       "espnId": "14"
     },
     {
       "code": "MIL",
       "wins": 5,
-      "losses": 28,
+      "losses": 29,
       "espnId": "15"
     },
     {
@@ -127,19 +127,19 @@
     },
     {
       "code": "OKC",
-      "wins": 18,
+      "wins": 19,
       "losses": 14,
       "espnId": "25"
     },
     {
       "code": "ORL",
       "wins": 17,
-      "losses": 14,
+      "losses": 15,
       "espnId": "19"
     },
     {
       "code": "PHI",
-      "wins": 21,
+      "wins": 22,
       "losses": 11,
       "espnId": "20"
     },
@@ -151,19 +151,19 @@
     },
     {
       "code": "POR",
-      "wins": 17,
+      "wins": 18,
       "losses": 15,
       "espnId": "22"
     },
     {
       "code": "SAC",
       "wins": 4,
-      "losses": 26,
+      "losses": 27,
       "espnId": "23"
     },
     {
       "code": "SAS",
-      "wins": 28,
+      "wins": 29,
       "losses": 6,
       "espnId": "24"
     },
