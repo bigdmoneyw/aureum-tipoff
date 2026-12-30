@@ -1,17 +1,17 @@
 {
   "format": "aureum-rosters-v1",
   "season": 2027,
-  "retrievedAt": "2026-12-30T06:06:13.783Z",
+  "retrievedAt": "2026-12-30T14:07:50.465Z",
   "source": "ESPN NBA team rosters and dated injury report",
   "injuryFeedAvailable": true,
-  "injurySourceTimestamp": "2026-12-30T06:06:04Z",
+  "injurySourceTimestamp": "2026-12-30T14:07:45Z",
   "teams": [
     {
       "code": "ATL",
       "espnId": "1",
       "name": "Atlanta Hawks",
-      "retrievedAt": "2026-12-30T06:06:13.371Z",
-      "providerTimestamp": "2026-12-30T06:06:07Z",
+      "retrievedAt": "2026-12-30T14:07:50.071Z",
+      "providerTimestamp": "2026-12-30T14:07:48Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -166,8 +166,8 @@
       "code": "BKN",
       "espnId": "17",
       "name": "Brooklyn Nets",
-      "retrievedAt": "2026-12-30T06:06:13.361Z",
-      "providerTimestamp": "2026-12-30T06:05:54Z",
+      "retrievedAt": "2026-12-30T14:07:50.097Z",
+      "providerTimestamp": "2026-12-30T14:07:44Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -306,8 +306,8 @@
       "code": "BOS",
       "espnId": "2",
       "name": "Boston Celtics",
-      "retrievedAt": "2026-12-30T06:06:13.370Z",
-      "providerTimestamp": "2026-12-30T06:06:11Z",
+      "retrievedAt": "2026-12-30T14:07:50.115Z",
+      "providerTimestamp": "2026-12-30T14:07:47Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -439,8 +439,8 @@
       "code": "CHA",
       "espnId": "30",
       "name": "Charlotte Hornets",
-      "retrievedAt": "2026-12-30T06:06:13.368Z",
-      "providerTimestamp": "2026-12-30T06:06:05Z",
+      "retrievedAt": "2026-12-30T14:07:50.155Z",
+      "providerTimestamp": "2026-12-30T14:07:48Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -583,8 +583,8 @@
       "code": "CHI",
       "espnId": "4",
       "name": "Chicago Bulls",
-      "retrievedAt": "2026-12-30T06:06:13.376Z",
-      "providerTimestamp": "2026-12-30T06:06:07Z",
+      "retrievedAt": "2026-12-30T14:07:50.098Z",
+      "providerTimestamp": "2026-12-30T14:07:33Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -716,8 +716,8 @@
       "code": "CLE",
       "espnId": "5",
       "name": "Cleveland Cavaliers",
-      "retrievedAt": "2026-12-30T06:06:13.378Z",
-      "providerTimestamp": "2026-12-30T06:06:13Z",
+      "retrievedAt": "2026-12-30T14:07:50.171Z",
+      "providerTimestamp": "2026-12-30T14:07:44Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -853,8 +853,8 @@
       "code": "DAL",
       "espnId": "6",
       "name": "Dallas Mavericks",
-      "retrievedAt": "2026-12-30T06:06:13.406Z",
-      "providerTimestamp": "2026-12-30T06:06:11Z",
+      "retrievedAt": "2026-12-30T14:07:50.248Z",
+      "providerTimestamp": "2026-12-30T14:07:44Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -1009,8 +1009,8 @@
       "code": "DEN",
       "espnId": "7",
       "name": "Denver Nuggets",
-      "retrievedAt": "2026-12-30T06:06:13.416Z",
-      "providerTimestamp": "2026-12-30T06:06:07Z",
+      "retrievedAt": "2026-12-30T14:07:50.228Z",
+      "providerTimestamp": "2026-12-30T14:07:49Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -1154,8 +1154,8 @@
       "code": "DET",
       "espnId": "8",
       "name": "Detroit Pistons",
-      "retrievedAt": "2026-12-30T06:06:13.420Z",
-      "providerTimestamp": "2026-12-30T06:06:13Z",
+      "retrievedAt": "2026-12-30T14:07:50.209Z",
+      "providerTimestamp": "2026-12-30T14:07:44Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -1310,8 +1310,8 @@
       "code": "GSW",
       "espnId": "9",
       "name": "Golden State Warriors",
-      "retrievedAt": "2026-12-30T06:06:13.415Z",
-      "providerTimestamp": "2026-12-30T06:06:05Z",
+      "retrievedAt": "2026-12-30T14:07:50.217Z",
+      "providerTimestamp": "2026-12-30T14:07:44Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -1452,8 +1452,8 @@
       "code": "HOU",
       "espnId": "10",
       "name": "Houston Rockets",
-      "retrievedAt": "2026-12-30T06:06:13.427Z",
-      "providerTimestamp": "2026-12-30T06:06:04Z",
+      "retrievedAt": "2026-12-30T14:07:50.211Z",
+      "providerTimestamp": "2026-12-30T14:07:44Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -1574,8 +1574,8 @@
           "position": "F",
           "jersey": "17",
           "report": {
-            "status": "Out",
-            "date": "2026-12-30T02:10Z",
+            "status": "Day-To-Day",
+            "date": "2026-12-30T06:24Z",
             "comment": "Eason (thigh) has been ruled out for Tuesday's game against the Lakers, Benjamin Royer of The Orange County Register reports."
           }
         }
@@ -1585,8 +1585,8 @@
       "code": "IND",
       "espnId": "11",
       "name": "Indiana Pacers",
-      "retrievedAt": "2026-12-30T06:06:13.434Z",
-      "providerTimestamp": "2026-12-30T06:06:11Z",
+      "retrievedAt": "2026-12-30T14:07:50.216Z",
+      "providerTimestamp": "2026-12-30T14:07:33Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -1733,8 +1733,8 @@
       "code": "LAC",
       "espnId": "12",
       "name": "LA Clippers",
-      "retrievedAt": "2026-12-30T06:06:13.479Z",
-      "providerTimestamp": "2026-12-30T06:06:11Z",
+      "retrievedAt": "2026-12-30T14:07:50.327Z",
+      "providerTimestamp": "2026-12-30T14:07:49Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -1874,8 +1874,8 @@
       "code": "LAL",
       "espnId": "13",
       "name": "Los Angeles Lakers",
-      "retrievedAt": "2026-12-30T06:06:13.462Z",
-      "providerTimestamp": "2026-12-30T06:05:54Z",
+      "retrievedAt": "2026-12-30T14:07:50.307Z",
+      "providerTimestamp": "2026-12-30T14:07:46Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -1919,8 +1919,8 @@
           "position": "G",
           "jersey": "43",
           "report": {
-            "status": "Out",
-            "date": "2026-12-29T01:14Z",
+            "status": "Day-To-Day",
+            "date": "2026-12-30T06:25Z",
             "comment": "Carr (hip) is out for Tuesday's game against the Rockets."
           }
         },
@@ -2021,8 +2021,8 @@
       "code": "MEM",
       "espnId": "29",
       "name": "Memphis Grizzlies",
-      "retrievedAt": "2026-12-30T06:06:13.457Z",
-      "providerTimestamp": "2026-12-30T06:05:54Z",
+      "retrievedAt": "2026-12-30T14:07:50.306Z",
+      "providerTimestamp": "2026-12-30T14:07:48Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -2192,8 +2192,8 @@
       "code": "MIA",
       "espnId": "14",
       "name": "Miami Heat",
-      "retrievedAt": "2026-12-30T06:06:13.473Z",
-      "providerTimestamp": "2026-12-30T06:06:06Z",
+      "retrievedAt": "2026-12-30T14:07:50.342Z",
+      "providerTimestamp": "2026-12-30T14:07:49Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -2321,8 +2321,8 @@
       "code": "MIL",
       "espnId": "15",
       "name": "Milwaukee Bucks",
-      "retrievedAt": "2026-12-30T06:06:13.470Z",
-      "providerTimestamp": "2026-12-30T06:05:59Z",
+      "retrievedAt": "2026-12-30T14:07:50.285Z",
+      "providerTimestamp": "2026-12-30T14:07:34Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -2466,8 +2466,8 @@
       "code": "MIN",
       "espnId": "16",
       "name": "Minnesota Timberwolves",
-      "retrievedAt": "2026-12-30T06:06:13.464Z",
-      "providerTimestamp": "2026-12-30T06:06:09Z",
+      "retrievedAt": "2026-12-30T14:07:50.312Z",
+      "providerTimestamp": "2026-12-30T14:07:49Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -2619,8 +2619,8 @@
       "code": "NOP",
       "espnId": "3",
       "name": "New Orleans Pelicans",
-      "retrievedAt": "2026-12-30T06:06:13.498Z",
-      "providerTimestamp": "2026-12-30T06:05:54Z",
+      "retrievedAt": "2026-12-30T14:07:50.371Z",
+      "providerTimestamp": "2026-12-30T14:07:45Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -2759,8 +2759,8 @@
       "code": "NYK",
       "espnId": "18",
       "name": "New York Knicks",
-      "retrievedAt": "2026-12-30T06:06:13.530Z",
-      "providerTimestamp": "2026-12-30T06:06:10Z",
+      "retrievedAt": "2026-12-30T14:07:50.400Z",
+      "providerTimestamp": "2026-12-30T14:07:50Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -2904,8 +2904,8 @@
       "code": "OKC",
       "espnId": "25",
       "name": "Oklahoma City Thunder",
-      "retrievedAt": "2026-12-30T06:06:13.517Z",
-      "providerTimestamp": "2026-12-30T06:06:08Z",
+      "retrievedAt": "2026-12-30T14:07:50.378Z",
+      "providerTimestamp": "2026-12-30T14:07:38Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -3064,8 +3064,8 @@
       "code": "ORL",
       "espnId": "19",
       "name": "Orlando Magic",
-      "retrievedAt": "2026-12-30T06:06:13.534Z",
-      "providerTimestamp": "2026-12-30T06:06:05Z",
+      "retrievedAt": "2026-12-30T14:07:50.390Z",
+      "providerTimestamp": "2026-12-30T14:07:49Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -3224,8 +3224,8 @@
       "code": "PHI",
       "espnId": "20",
       "name": "Philadelphia 76ers",
-      "retrievedAt": "2026-12-30T06:06:13.713Z",
-      "providerTimestamp": "2026-12-30T06:06:09Z",
+      "retrievedAt": "2026-12-30T14:07:50.382Z",
+      "providerTimestamp": "2026-12-30T14:07:45Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -3361,8 +3361,8 @@
       "code": "PHX",
       "espnId": "21",
       "name": "Phoenix Suns",
-      "retrievedAt": "2026-12-30T06:06:13.515Z",
-      "providerTimestamp": "2026-12-30T06:06:09Z",
+      "retrievedAt": "2026-12-30T14:07:50.401Z",
+      "providerTimestamp": "2026-12-30T14:07:50Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -3502,8 +3502,8 @@
       "code": "POR",
       "espnId": "22",
       "name": "Portland Trail Blazers",
-      "retrievedAt": "2026-12-30T06:06:13.741Z",
-      "providerTimestamp": "2026-12-30T06:06:13Z",
+      "retrievedAt": "2026-12-30T14:07:50.450Z",
+      "providerTimestamp": "2026-12-30T14:07:48Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -3646,8 +3646,8 @@
       "code": "SAC",
       "espnId": "23",
       "name": "Sacramento Kings",
-      "retrievedAt": "2026-12-30T06:06:13.733Z",
-      "providerTimestamp": "2026-12-30T06:05:54Z",
+      "retrievedAt": "2026-12-30T14:07:50.436Z",
+      "providerTimestamp": "2026-12-30T14:07:44Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -3791,8 +3791,8 @@
       "code": "SAS",
       "espnId": "24",
       "name": "San Antonio Spurs",
-      "retrievedAt": "2026-12-30T06:06:13.734Z",
-      "providerTimestamp": "2026-12-30T06:06:11Z",
+      "retrievedAt": "2026-12-30T14:07:50.456Z",
+      "providerTimestamp": "2026-12-30T14:07:46Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -3936,8 +3936,8 @@
       "code": "TOR",
       "espnId": "28",
       "name": "Toronto Raptors",
-      "retrievedAt": "2026-12-30T06:06:13.743Z",
-      "providerTimestamp": "2026-12-30T06:06:10Z",
+      "retrievedAt": "2026-12-30T14:07:50.464Z",
+      "providerTimestamp": "2026-12-30T14:07:50Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -4092,8 +4092,8 @@
       "code": "UTA",
       "espnId": "26",
       "name": "Utah Jazz",
-      "retrievedAt": "2026-12-30T06:06:13.763Z",
-      "providerTimestamp": "2026-12-30T06:06:08Z",
+      "retrievedAt": "2026-12-30T14:07:50.440Z",
+      "providerTimestamp": "2026-12-30T14:07:33Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -4240,8 +4240,8 @@
       "code": "WAS",
       "espnId": "27",
       "name": "Washington Wizards",
-      "retrievedAt": "2026-12-30T06:06:13.783Z",
-      "providerTimestamp": "2026-12-30T06:06:11Z",
+      "retrievedAt": "2026-12-30T14:07:50.450Z",
+      "providerTimestamp": "2026-12-30T14:07:46Z",
       "injuryFeedAvailable": true,
       "players": [
         {
