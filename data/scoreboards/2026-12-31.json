@@ -2,7 +2,7 @@
   "format": "aureum-scoreboard-v1",
   "source": "ESPN NBA scoreboard and standings (third-party; not NBA official)",
   "requestedDate": "2026-12-31",
-  "retrievedAt": "2026-12-31T12:11:10.791Z",
+  "retrievedAt": "2026-12-31T19:47:56.471Z",
   "events": [
     {
       "id": "401910226",
@@ -12,8 +12,8 @@
       "status": {
         "type": {
           "completed": false,
-          "state": "pre",
-          "shortDetail": "12/31 - 1:00 PM EST"
+          "state": "in",
+          "shortDetail": "4:00 - 3rd"
         }
       },
       "competitions": [
@@ -25,14 +25,14 @@
               "team": {
                 "abbreviation": "CHA"
               },
-              "score": ""
+              "score": "70"
             },
             {
               "homeAway": "away",
               "team": {
                 "abbreviation": "SAS"
               },
-              "score": ""
+              "score": "69"
             }
           ]
         }
