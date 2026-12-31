@@ -7566,7 +7566,13 @@
       "modelArchiveAt": "2026-12-29T01:47:04.939Z",
       "modelStateThrough": "2026-12-27",
       "modelInputSha256": "372682e66c141d8ec2651735ae05aba289e919db3e92d9f6dc1ad860256fbe85",
-      "modelTrainingThrough": "2026-04-12"
+      "modelTrainingThrough": "2026-04-12",
+      "result": {
+        "homeWon": true,
+        "homeScore": 115,
+        "awayScore": 97,
+        "recordedAt": "2026-12-31T18:07:01.628Z"
+      }
     },
     {
       "id": "401910221",
@@ -7600,7 +7606,13 @@
       "modelArchiveAt": "2026-12-29T01:47:04.939Z",
       "modelStateThrough": "2026-12-27",
       "modelInputSha256": "372682e66c141d8ec2651735ae05aba289e919db3e92d9f6dc1ad860256fbe85",
-      "modelTrainingThrough": "2026-04-12"
+      "modelTrainingThrough": "2026-04-12",
+      "result": {
+        "homeWon": true,
+        "homeScore": 113,
+        "awayScore": 100,
+        "recordedAt": "2026-12-31T18:07:01.628Z"
+      }
     },
     {
       "id": "401910224",
@@ -7634,7 +7646,13 @@
       "modelArchiveAt": "2026-12-29T01:47:04.939Z",
       "modelStateThrough": "2026-12-27",
       "modelInputSha256": "372682e66c141d8ec2651735ae05aba289e919db3e92d9f6dc1ad860256fbe85",
-      "modelTrainingThrough": "2026-04-12"
+      "modelTrainingThrough": "2026-04-12",
+      "result": {
+        "homeWon": false,
+        "homeScore": 111,
+        "awayScore": 115,
+        "recordedAt": "2026-12-31T18:07:01.628Z"
+      }
     },
     {
       "id": "401910223",
@@ -7668,7 +7686,13 @@
       "modelArchiveAt": "2026-12-30T23:40:34.436Z",
       "modelStateThrough": "2026-12-29",
       "modelInputSha256": "e111489999ce0ba4a3b3acff6092c18cb47a5fcf2aa730dc70740ed386c3a84e",
-      "modelTrainingThrough": "2026-04-12"
+      "modelTrainingThrough": "2026-04-12",
+      "result": {
+        "homeWon": true,
+        "homeScore": 123,
+        "awayScore": 117,
+        "recordedAt": "2026-12-31T18:07:01.628Z"
+      }
     },
     {
       "id": "401910225",
@@ -7702,7 +7726,13 @@
       "modelArchiveAt": "2026-12-30T23:40:34.436Z",
       "modelStateThrough": "2026-12-29",
       "modelInputSha256": "e111489999ce0ba4a3b3acff6092c18cb47a5fcf2aa730dc70740ed386c3a84e",
-      "modelTrainingThrough": "2026-04-12"
+      "modelTrainingThrough": "2026-04-12",
+      "result": {
+        "homeWon": true,
+        "homeScore": 106,
+        "awayScore": 105,
+        "recordedAt": "2026-12-31T18:07:01.628Z"
+      }
     },
     {
       "id": "401910226",
@@ -7978,11 +8008,11 @@
     }
   ],
   "evaluation": {
-    "settled": 192,
+    "settled": 197,
     "recorded": 205,
-    "brier": 0.22343859141823189,
-    "logLoss": 0.6367415470304486,
-    "accuracy": 0.6510416666666666,
+    "brier": 0.22251323734969497,
+    "logLoss": 0.6346764650308038,
+    "accuracy": 0.6548223350253807,
     "baselineBrier": 0.25,
     "sampleStatus": "ongoing-prospective-monitoring",
     "timingWarnings": 0,
