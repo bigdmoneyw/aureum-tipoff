@@ -1,17 +1,17 @@
 {
   "format": "aureum-rosters-v1",
   "season": 2027,
-  "retrievedAt": "2027-01-01T18:07:51.015Z",
+  "retrievedAt": "2027-01-01T23:29:49.624Z",
   "source": "ESPN NBA team rosters and dated injury report",
   "injuryFeedAvailable": true,
-  "injurySourceTimestamp": "2027-01-01T18:07:46Z",
+  "injurySourceTimestamp": "2027-01-01T23:29:40Z",
   "teams": [
     {
       "code": "ATL",
       "espnId": "1",
       "name": "Atlanta Hawks",
-      "retrievedAt": "2027-01-01T18:07:50.369Z",
-      "providerTimestamp": "2027-01-01T18:07:49Z",
+      "retrievedAt": "2027-01-01T23:29:49.275Z",
+      "providerTimestamp": "2027-01-01T23:29:42Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -99,9 +99,9 @@
           "position": "C",
           "jersey": "31",
           "report": {
-            "status": "Day-To-Day",
-            "date": "2026-12-31T22:31Z",
-            "comment": "Landale (knee) has been ruled out for Thursday's game against the Bucks."
+            "status": "Out",
+            "date": "2027-01-01T22:17Z",
+            "comment": "Landale (knee) is listed as out ahead of Saturday's game against Dallas."
           }
         },
         {
@@ -170,8 +170,8 @@
       "code": "BKN",
       "espnId": "17",
       "name": "Brooklyn Nets",
-      "retrievedAt": "2027-01-01T18:07:50.441Z",
-      "providerTimestamp": "2027-01-01T18:07:46Z",
+      "retrievedAt": "2027-01-01T23:29:49.290Z",
+      "providerTimestamp": "2027-01-01T23:29:42Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -310,8 +310,8 @@
       "code": "BOS",
       "espnId": "2",
       "name": "Boston Celtics",
-      "retrievedAt": "2027-01-01T18:07:50.414Z",
-      "providerTimestamp": "2027-01-01T18:07:46Z",
+      "retrievedAt": "2027-01-01T23:29:49.263Z",
+      "providerTimestamp": "2027-01-01T23:29:42Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -348,9 +348,9 @@
           "position": "G",
           "jersey": "99",
           "report": {
-            "status": "Day-To-Day",
-            "date": "2027-01-01T00:16Z",
-            "comment": "Carter (wrist) is listed as doubtful for Friday's game against the Jazz, Bobby Krivitsky of Forbes.com reports."
+            "status": "Out",
+            "date": "2027-01-01T19:15Z",
+            "comment": "Carter (right wrist sprain) is out for Friday's game against the Jazz, Jack Simone of BostonSportsJournal.com reports."
           }
         },
         {
@@ -373,9 +373,9 @@
           "position": "F",
           "jersey": "0",
           "report": {
-            "status": "Day-To-Day",
-            "date": "2027-01-01T00:13Z",
-            "comment": "Tatum (rest) is questionable for Friday's game versus Utah, Bobby Krivitsky of Forbes.com reports."
+            "status": "Out",
+            "date": "2027-01-01T19:11Z",
+            "comment": "Tatum (rest) is out for Friday's game against the Jazz, Bobby Krivitsky of Forbes.com reports."
           }
         },
         {
@@ -405,9 +405,9 @@
           "position": "C",
           "jersey": "4",
           "report": {
-            "status": "Day-To-Day",
-            "date": "2027-01-01T00:18Z",
-            "comment": "Robinson (rest) is listed as questionable for Friday's game against the Jazz, Bobby Krivitsky of Forbes.com reports."
+            "status": "Out",
+            "date": "2027-01-01T19:13Z",
+            "comment": "Robinson (rest) is out for Friday's game against the Jazz, Bobby Krivitsky of Forbes.com reports."
           }
         },
         {
@@ -451,8 +451,8 @@
       "code": "CHA",
       "espnId": "30",
       "name": "Charlotte Hornets",
-      "retrievedAt": "2027-01-01T18:07:50.405Z",
-      "providerTimestamp": "2027-01-01T18:07:38Z",
+      "retrievedAt": "2027-01-01T23:29:49.259Z",
+      "providerTimestamp": "2027-01-01T23:29:44Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -599,8 +599,8 @@
       "code": "CHI",
       "espnId": "4",
       "name": "Chicago Bulls",
-      "retrievedAt": "2027-01-01T18:07:50.430Z",
-      "providerTimestamp": "2027-01-01T18:07:48Z",
+      "retrievedAt": "2027-01-01T23:29:49.253Z",
+      "providerTimestamp": "2027-01-01T23:29:30Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -661,7 +661,11 @@
           "name": "Josh Giddey",
           "position": "G",
           "jersey": "3",
-          "report": null
+          "report": {
+            "status": "Day-To-Day",
+            "date": "2027-01-01T21:22Z",
+            "comment": "Giddey (right low back spasms) is questionable for Saturday's game against the Lakers."
+          }
         },
         {
           "id": "5044385",
@@ -736,8 +740,8 @@
       "code": "CLE",
       "espnId": "5",
       "name": "Cleveland Cavaliers",
-      "retrievedAt": "2027-01-01T18:07:50.452Z",
-      "providerTimestamp": "2027-01-01T18:07:46Z",
+      "retrievedAt": "2027-01-01T23:29:49.330Z",
+      "providerTimestamp": "2027-01-01T23:29:43Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -784,7 +788,11 @@
           "name": "Jarrett Allen",
           "position": "C",
           "jersey": "31",
-          "report": null
+          "report": {
+            "status": "Day-To-Day",
+            "date": "2027-01-01T21:49Z",
+            "comment": "Allen (right knee injury management) is questionable for Saturday's game against the Hornets."
+          }
         },
         {
           "id": "4683747",
@@ -793,8 +801,8 @@
           "jersey": "20",
           "report": {
             "status": "Out",
-            "date": "2026-12-30T23:18Z",
-            "comment": "Tyson (ankle) will remain on the inactive list for Thursday's game against the Clippers."
+            "date": "2027-01-01T21:53Z",
+            "comment": "Tyson (right ankle injury management) is questionable for Saturday's game against the Hornets."
           }
         },
         {
@@ -877,8 +885,8 @@
       "code": "DAL",
       "espnId": "6",
       "name": "Dallas Mavericks",
-      "retrievedAt": "2027-01-01T18:07:50.532Z",
-      "providerTimestamp": "2027-01-01T18:07:49Z",
+      "retrievedAt": "2027-01-01T23:29:49.360Z",
+      "providerTimestamp": "2027-01-01T23:29:30Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -1045,8 +1053,8 @@
       "code": "DEN",
       "espnId": "7",
       "name": "Denver Nuggets",
-      "retrievedAt": "2027-01-01T18:07:50.571Z",
-      "providerTimestamp": "2027-01-01T18:07:34Z",
+      "retrievedAt": "2027-01-01T23:29:49.355Z",
+      "providerTimestamp": "2027-01-01T23:29:30Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -1097,9 +1105,9 @@
           "position": "F",
           "jersey": "24",
           "report": {
-            "status": "Day-To-Day",
-            "date": "2027-01-01T05:22Z",
-            "comment": "Jones (right adductor strain) is out for Thursday's game against Minnesota, per Brendan Vogt of TheDNVR.com."
+            "status": "Out",
+            "date": "2027-01-01T22:57Z",
+            "comment": "Jones (adductor) is listed as out for Saturday's game versus the Knicks."
           }
         },
         {
@@ -1144,8 +1152,8 @@
           "jersey": "8",
           "report": {
             "status": "Out",
-            "date": "2026-12-30T20:30Z",
-            "comment": "Hachimura (illness) is out for Thursday's game against Minnesota, per Harrison Wind of TheDNVR.com."
+            "date": "2027-01-01T22:52Z",
+            "comment": "Hachimura (illness) is listed as out for Saturday's game versus New York."
           }
         },
         {
@@ -1190,8 +1198,8 @@
       "code": "DET",
       "espnId": "8",
       "name": "Detroit Pistons",
-      "retrievedAt": "2027-01-01T18:07:50.589Z",
-      "providerTimestamp": "2027-01-01T18:07:45Z",
+      "retrievedAt": "2027-01-01T23:29:49.355Z",
+      "providerTimestamp": "2027-01-01T23:29:41Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -1342,8 +1350,8 @@
       "code": "GSW",
       "espnId": "9",
       "name": "Golden State Warriors",
-      "retrievedAt": "2027-01-01T18:07:50.553Z",
-      "providerTimestamp": "2027-01-01T18:07:49Z",
+      "retrievedAt": "2027-01-01T23:29:49.391Z",
+      "providerTimestamp": "2027-01-01T23:29:43Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -1484,8 +1492,8 @@
       "code": "HOU",
       "espnId": "10",
       "name": "Houston Rockets",
-      "retrievedAt": "2027-01-01T18:07:50.552Z",
-      "providerTimestamp": "2027-01-01T18:07:29Z",
+      "retrievedAt": "2027-01-01T23:29:49.398Z",
+      "providerTimestamp": "2027-01-01T23:29:30Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -1625,8 +1633,8 @@
       "code": "IND",
       "espnId": "11",
       "name": "Indiana Pacers",
-      "retrievedAt": "2027-01-01T18:07:50.564Z",
-      "providerTimestamp": "2027-01-01T18:07:46Z",
+      "retrievedAt": "2027-01-01T23:29:49.402Z",
+      "providerTimestamp": "2027-01-01T23:29:43Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -1773,8 +1781,8 @@
       "code": "LAC",
       "espnId": "12",
       "name": "LA Clippers",
-      "retrievedAt": "2027-01-01T18:07:50.667Z",
-      "providerTimestamp": "2027-01-01T18:07:49Z",
+      "retrievedAt": "2027-01-01T23:29:49.432Z",
+      "providerTimestamp": "2027-01-01T23:29:43Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -1790,9 +1798,9 @@
           "position": "F",
           "jersey": "18",
           "report": {
-            "status": "Day-To-Day",
-            "date": "2026-12-31T22:32Z",
-            "comment": "Miller (right foot injury management) is out for Thursday's game against the Cavaliers, Danny Cunningham of Sports Radio 92.3 The Fan Cleveland reports."
+            "status": "Out",
+            "date": "2027-01-01T18:08Z",
+            "comment": "Miller (foot) is out for Friday's game against Toronto."
           }
         },
         {
@@ -1832,7 +1840,11 @@
           "name": "Darius Garland",
           "position": "G",
           "jersey": "10",
-          "report": null
+          "report": {
+            "status": "Out",
+            "date": "2027-01-01T18:07Z",
+            "comment": "Garland has been ruled out for Friday's game against the Raptors due to a left ankle sprain, Ohm Youngmisuk of ESPN reports."
+          }
         },
         {
           "id": "5106258",
@@ -1914,8 +1926,8 @@
       "code": "LAL",
       "espnId": "13",
       "name": "Los Angeles Lakers",
-      "retrievedAt": "2027-01-01T18:07:50.704Z",
-      "providerTimestamp": "2027-01-01T18:07:50Z",
+      "retrievedAt": "2027-01-01T23:29:49.471Z",
+      "providerTimestamp": "2027-01-01T23:29:43Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -2047,9 +2059,9 @@
           "position": "C",
           "jersey": "14",
           "report": {
-            "status": "Out",
-            "date": "2026-12-31T23:10Z",
-            "comment": "Kessler (illness) is listed as out for Thursday's game versus New Orleans, Khobi Price of The California Post reports."
+            "status": "Day-To-Day",
+            "date": "2027-01-01T23:05Z",
+            "comment": "Kessler (illness) is listed as questionable for Saturday's game in Chicago."
           }
         },
         {
@@ -2065,8 +2077,8 @@
       "code": "MEM",
       "espnId": "29",
       "name": "Memphis Grizzlies",
-      "retrievedAt": "2027-01-01T18:07:50.681Z",
-      "providerTimestamp": "2027-01-01T18:07:34Z",
+      "retrievedAt": "2027-01-01T23:29:49.459Z",
+      "providerTimestamp": "2027-01-01T23:29:44Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -2143,8 +2155,8 @@
           "jersey": "35",
           "report": {
             "status": "Out",
-            "date": "2026-12-21T19:11Z",
-            "comment": "Lopez (hamstring) has been ruled out for Monday's game at New Orleans."
+            "date": "2027-01-01T21:25Z",
+            "comment": "Lopez underwent successful surgery to repair a high-grade musculotendinous right hamstring injury and will miss the rest of the regular season, Michael Scotto of HoopsHype.com reports."
           }
         },
         {
@@ -2236,8 +2248,8 @@
       "code": "MIA",
       "espnId": "14",
       "name": "Miami Heat",
-      "retrievedAt": "2027-01-01T18:07:50.679Z",
-      "providerTimestamp": "2027-01-01T18:07:49Z",
+      "retrievedAt": "2027-01-01T23:29:49.469Z",
+      "providerTimestamp": "2027-01-01T23:29:43Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -2322,7 +2334,11 @@
           "name": "Pelle Larsson",
           "position": "G",
           "jersey": "9",
-          "report": null
+          "report": {
+            "status": "Day-To-Day",
+            "date": "2027-01-01T23:07Z",
+            "comment": "Larsson (ankle) is listed as probable for Saturday's game against the Pelicans."
+          }
         },
         {
           "id": "5107157",
@@ -2369,8 +2385,8 @@
       "code": "MIL",
       "espnId": "15",
       "name": "Milwaukee Bucks",
-      "retrievedAt": "2027-01-01T18:07:50.660Z",
-      "providerTimestamp": "2027-01-01T18:07:45Z",
+      "retrievedAt": "2027-01-01T23:29:49.477Z",
+      "providerTimestamp": "2027-01-01T23:29:49Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -2454,8 +2470,8 @@
           "jersey": "18",
           "report": {
             "status": "Out",
-            "date": "2026-12-30T21:51Z",
-            "comment": "Kuzma (right external oblique muscle strain) is out for Thursday's game against the Hawks."
+            "date": "2027-01-01T19:05Z",
+            "comment": "Kuzma (right external oblique muscle strain) is out for Friday's game against the 76ers."
           }
         },
         {
@@ -2496,9 +2512,9 @@
           "position": "G",
           "jersey": "13",
           "report": {
-            "status": "Day-To-Day",
-            "date": "2026-12-31T22:31Z",
-            "comment": "Rollins (lumbar spine spasm) is out for Thursday's game against the Hawks."
+            "status": "Out",
+            "date": "2027-01-01T23:06Z",
+            "comment": "Rollins (lumbar spine spasm) is out for Friday's game against Philadelphia."
           }
         },
         {
@@ -2514,8 +2530,8 @@
       "code": "MIN",
       "espnId": "16",
       "name": "Minnesota Timberwolves",
-      "retrievedAt": "2027-01-01T18:07:50.665Z",
-      "providerTimestamp": "2027-01-01T18:07:50Z",
+      "retrievedAt": "2027-01-01T23:29:49.466Z",
+      "providerTimestamp": "2027-01-01T23:29:43Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -2543,8 +2559,8 @@
           "jersey": "8",
           "report": {
             "status": "Out",
-            "date": "2026-12-30T22:19Z",
-            "comment": "Hyland (ankle) has been ruled out for Thursday's game against the Nuggets."
+            "date": "2027-01-01T22:08Z",
+            "comment": "Hyland (ankle) is out for Saturday's game against the Pacers."
           }
         },
         {
@@ -2643,8 +2659,8 @@
           "jersey": "4",
           "report": {
             "status": "Out",
-            "date": "2026-12-28T20:11Z",
-            "comment": "Shannon (wrist) remains out for Monday's game against Minnesota, per Vinny Benedetto of The Denver Gazette."
+            "date": "2027-01-01T22:12Z",
+            "comment": "Shannon (wrist) is listed as questionable for Saturday's game versus the Pacers."
           }
         },
         {
@@ -2667,8 +2683,8 @@
       "code": "NOP",
       "espnId": "3",
       "name": "New Orleans Pelicans",
-      "retrievedAt": "2027-01-01T18:07:50.790Z",
-      "providerTimestamp": "2027-01-01T18:07:48Z",
+      "retrievedAt": "2027-01-01T23:29:49.547Z",
+      "providerTimestamp": "2027-01-01T23:29:45Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -2713,8 +2729,8 @@
           "jersey": "2",
           "report": {
             "status": "Day-To-Day",
-            "date": "2027-01-01T05:24Z",
-            "comment": "Jones (ankle) has been ruled out for Thursday's game against the Lakers."
+            "date": "2027-01-01T23:02Z",
+            "comment": "Jones (ankle) is listed as questionable for Saturday's game against the Heat."
           }
         },
         {
@@ -2766,8 +2782,8 @@
           "jersey": "5",
           "report": {
             "status": "Day-To-Day",
-            "date": "2027-01-01T05:24Z",
-            "comment": "Porter (illness) has been ruled out for Thursday's game against the Lakers."
+            "date": "2027-01-01T22:50Z",
+            "comment": "Porter (illness) is listed as questionable for Saturday's game against Miami."
           }
         },
         {
@@ -2775,7 +2791,11 @@
           "name": "Saddiq Bey",
           "position": "F",
           "jersey": "41",
-          "report": null
+          "report": {
+            "status": "Day-To-Day",
+            "date": "2027-01-01T22:59Z",
+            "comment": "Bey (illness) is listed as probable for Saturday's game versus Miami."
+          }
         },
         {
           "id": "3907823",
@@ -2805,8 +2825,8 @@
           "jersey": "1",
           "report": {
             "status": "Day-To-Day",
-            "date": "2027-01-01T05:24Z",
-            "comment": "Williamson (lower back pain) is out for Thursday's game against the Lakers."
+            "date": "2027-01-01T22:55Z",
+            "comment": "Williamson (back) is listed as probable for Saturday's game against the Heat."
           }
         }
       ]
@@ -2815,8 +2835,8 @@
       "code": "NYK",
       "espnId": "18",
       "name": "New York Knicks",
-      "retrievedAt": "2027-01-01T18:07:50.813Z",
-      "providerTimestamp": "2027-01-01T18:07:50Z",
+      "retrievedAt": "2027-01-01T23:29:49.510Z",
+      "providerTimestamp": "2027-01-01T23:29:31Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -2968,8 +2988,8 @@
       "code": "OKC",
       "espnId": "25",
       "name": "Oklahoma City Thunder",
-      "retrievedAt": "2027-01-01T18:07:50.845Z",
-      "providerTimestamp": "2027-01-01T18:07:48Z",
+      "retrievedAt": "2027-01-01T23:29:49.536Z",
+      "providerTimestamp": "2027-01-01T23:29:43Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -3124,8 +3144,8 @@
       "code": "ORL",
       "espnId": "19",
       "name": "Orlando Magic",
-      "retrievedAt": "2027-01-01T18:07:50.860Z",
-      "providerTimestamp": "2027-01-01T18:07:41Z",
+      "retrievedAt": "2027-01-01T23:29:49.509Z",
+      "providerTimestamp": "2027-01-01T23:29:43Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -3284,8 +3304,8 @@
       "code": "PHI",
       "espnId": "20",
       "name": "Philadelphia 76ers",
-      "retrievedAt": "2027-01-01T18:07:50.771Z",
-      "providerTimestamp": "2027-01-01T18:07:49Z",
+      "retrievedAt": "2027-01-01T23:29:49.504Z",
+      "providerTimestamp": "2027-01-01T23:29:43Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -3425,8 +3445,8 @@
       "code": "PHX",
       "espnId": "21",
       "name": "Phoenix Suns",
-      "retrievedAt": "2027-01-01T18:07:50.835Z",
-      "providerTimestamp": "2027-01-01T18:07:46Z",
+      "retrievedAt": "2027-01-01T23:29:49.503Z",
+      "providerTimestamp": "2027-01-01T23:29:31Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -3570,8 +3590,8 @@
       "code": "POR",
       "espnId": "22",
       "name": "Portland Trail Blazers",
-      "retrievedAt": "2027-01-01T18:07:50.932Z",
-      "providerTimestamp": "2027-01-01T18:07:25Z",
+      "retrievedAt": "2027-01-01T23:29:49.577Z",
+      "providerTimestamp": "2027-01-01T23:29:35Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -3718,8 +3738,8 @@
       "code": "SAC",
       "espnId": "23",
       "name": "Sacramento Kings",
-      "retrievedAt": "2027-01-01T18:07:50.967Z",
-      "providerTimestamp": "2027-01-01T18:07:39Z",
+      "retrievedAt": "2027-01-01T23:29:49.624Z",
+      "providerTimestamp": "2027-01-01T23:29:38Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -3863,8 +3883,8 @@
       "code": "SAS",
       "espnId": "24",
       "name": "San Antonio Spurs",
-      "retrievedAt": "2027-01-01T18:07:51.014Z",
-      "providerTimestamp": "2027-01-01T18:07:43Z",
+      "retrievedAt": "2027-01-01T23:29:49.610Z",
+      "providerTimestamp": "2027-01-01T23:29:42Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -4016,8 +4036,8 @@
       "code": "TOR",
       "espnId": "28",
       "name": "Toronto Raptors",
-      "retrievedAt": "2027-01-01T18:07:50.998Z",
-      "providerTimestamp": "2027-01-01T18:07:48Z",
+      "retrievedAt": "2027-01-01T23:29:49.592Z",
+      "providerTimestamp": "2027-01-01T23:29:35Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -4046,11 +4066,7 @@
           "name": "Immanuel Quickley",
           "position": "G",
           "jersey": "5",
-          "report": {
-            "status": "Day-To-Day",
-            "date": "2026-12-31T17:52Z",
-            "comment": "Quickley (finger) is questionable for Friday's game against the Clippers, Michael Grange of Sportsnet.ca reports."
-          }
+          "report": null
         },
         {
           "id": "4684272",
@@ -4072,9 +4088,9 @@
           "position": "C",
           "jersey": "19",
           "report": {
-            "status": "Day-To-Day",
-            "date": "2026-12-31T21:19Z",
-            "comment": "Poeltl (rib) is listed as questionable for Friday's game against the Clippers."
+            "status": "Out",
+            "date": "2027-01-01T22:54Z",
+            "comment": "Poeltl (rib) is out for Friday's game against the Clippers, Michael Grange of Sportsnet.ca reports."
           }
         },
         {
@@ -4172,8 +4188,8 @@
       "code": "UTA",
       "espnId": "26",
       "name": "Utah Jazz",
-      "retrievedAt": "2027-01-01T18:07:50.934Z",
-      "providerTimestamp": "2027-01-01T18:07:49Z",
+      "retrievedAt": "2027-01-01T23:29:49.578Z",
+      "providerTimestamp": "2027-01-01T23:29:40Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -4336,8 +4352,8 @@
       "code": "WAS",
       "espnId": "27",
       "name": "Washington Wizards",
-      "retrievedAt": "2027-01-01T18:07:50.947Z",
-      "providerTimestamp": "2027-01-01T18:07:45Z",
+      "retrievedAt": "2027-01-01T23:29:49.596Z",
+      "providerTimestamp": "2027-01-01T23:29:39Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -4352,11 +4368,7 @@
           "name": "Alex Sarr",
           "position": "C",
           "jersey": "20",
-          "report": {
-            "status": "Day-To-Day",
-            "date": "2026-12-31T21:52Z",
-            "comment": "Sarr (thumb) is listed as questionable for Friday's game against the Spurs."
-          }
+          "report": null
         },
         {
           "id": "2581184",
@@ -4511,9 +4523,9 @@
           "position": "G",
           "jersey": "27",
           "report": {
-            "status": "Day-To-Day",
-            "date": "2026-12-31T21:55Z",
-            "comment": "Riley (head) is listed as questionable for Friday's game against the Spurs."
+            "status": "Out",
+            "date": "2027-01-01T21:10Z",
+            "comment": "Riley (head) is listed as out for Friday's game against the Spurs."
           }
         }
       ]
