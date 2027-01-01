@@ -1,17 +1,17 @@
 {
   "format": "aureum-rosters-v1",
   "season": 2027,
-  "retrievedAt": "2027-01-01T01:21:23.832Z",
+  "retrievedAt": "2027-01-01T09:39:47.183Z",
   "source": "ESPN NBA team rosters and dated injury report",
   "injuryFeedAvailable": true,
-  "injurySourceTimestamp": "2027-01-01T01:21:20Z",
+  "injurySourceTimestamp": "2027-01-01T09:39:40Z",
   "teams": [
     {
       "code": "ATL",
       "espnId": "1",
       "name": "Atlanta Hawks",
-      "retrievedAt": "2027-01-01T01:21:23.296Z",
-      "providerTimestamp": "2027-01-01T01:21:21Z",
+      "retrievedAt": "2027-01-01T09:39:46.768Z",
+      "providerTimestamp": "2027-01-01T09:39:33Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -170,8 +170,8 @@
       "code": "BKN",
       "espnId": "17",
       "name": "Brooklyn Nets",
-      "retrievedAt": "2027-01-01T01:21:23.388Z",
-      "providerTimestamp": "2027-01-01T01:21:20Z",
+      "retrievedAt": "2027-01-01T09:39:46.788Z",
+      "providerTimestamp": "2027-01-01T09:39:44Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -310,8 +310,8 @@
       "code": "BOS",
       "espnId": "2",
       "name": "Boston Celtics",
-      "retrievedAt": "2027-01-01T01:21:23.368Z",
-      "providerTimestamp": "2027-01-01T01:21:21Z",
+      "retrievedAt": "2027-01-01T09:39:46.783Z",
+      "providerTimestamp": "2027-01-01T09:39:44Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -451,8 +451,8 @@
       "code": "CHA",
       "espnId": "30",
       "name": "Charlotte Hornets",
-      "retrievedAt": "2027-01-01T01:21:23.341Z",
-      "providerTimestamp": "2027-01-01T01:21:21Z",
+      "retrievedAt": "2027-01-01T09:39:46.796Z",
+      "providerTimestamp": "2027-01-01T09:39:18Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -599,8 +599,8 @@
       "code": "CHI",
       "espnId": "4",
       "name": "Chicago Bulls",
-      "retrievedAt": "2027-01-01T01:21:23.384Z",
-      "providerTimestamp": "2027-01-01T01:21:20Z",
+      "retrievedAt": "2027-01-01T09:39:46.807Z",
+      "providerTimestamp": "2027-01-01T09:39:40Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -736,8 +736,8 @@
       "code": "CLE",
       "espnId": "5",
       "name": "Cleveland Cavaliers",
-      "retrievedAt": "2027-01-01T01:21:23.337Z",
-      "providerTimestamp": "2027-01-01T01:21:21Z",
+      "retrievedAt": "2027-01-01T09:39:46.803Z",
+      "providerTimestamp": "2027-01-01T09:39:38Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -873,8 +873,8 @@
       "code": "DAL",
       "espnId": "6",
       "name": "Dallas Mavericks",
-      "retrievedAt": "2027-01-01T01:21:23.498Z",
-      "providerTimestamp": "2027-01-01T01:21:20Z",
+      "retrievedAt": "2027-01-01T09:39:46.837Z",
+      "providerTimestamp": "2027-01-01T09:39:34Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -1041,8 +1041,8 @@
       "code": "DEN",
       "espnId": "7",
       "name": "Denver Nuggets",
-      "retrievedAt": "2027-01-01T01:21:23.462Z",
-      "providerTimestamp": "2027-01-01T01:21:21Z",
+      "retrievedAt": "2027-01-01T09:39:46.837Z",
+      "providerTimestamp": "2027-01-01T09:39:45Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -1093,8 +1093,8 @@
           "position": "F",
           "jersey": "24",
           "report": {
-            "status": "Out",
-            "date": "2026-12-30T19:45Z",
+            "status": "Day-To-Day",
+            "date": "2027-01-01T05:22Z",
             "comment": "Jones (right adductor strain) is out for Thursday's game against Minnesota, per Brendan Vogt of TheDNVR.com."
           }
         },
@@ -1186,8 +1186,8 @@
       "code": "DET",
       "espnId": "8",
       "name": "Detroit Pistons",
-      "retrievedAt": "2027-01-01T01:21:23.483Z",
-      "providerTimestamp": "2027-01-01T01:21:15Z",
+      "retrievedAt": "2027-01-01T09:39:46.834Z",
+      "providerTimestamp": "2027-01-01T09:39:37Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -1338,8 +1338,8 @@
       "code": "GSW",
       "espnId": "9",
       "name": "Golden State Warriors",
-      "retrievedAt": "2027-01-01T01:21:23.438Z",
-      "providerTimestamp": "2027-01-01T01:21:21Z",
+      "retrievedAt": "2027-01-01T09:39:46.832Z",
+      "providerTimestamp": "2027-01-01T09:39:37Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -1484,8 +1484,8 @@
       "code": "HOU",
       "espnId": "10",
       "name": "Houston Rockets",
-      "retrievedAt": "2027-01-01T01:21:23.510Z",
-      "providerTimestamp": "2027-01-01T01:21:21Z",
+      "retrievedAt": "2027-01-01T09:39:46.836Z",
+      "providerTimestamp": "2027-01-01T09:39:40Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -1621,8 +1621,8 @@
       "code": "IND",
       "espnId": "11",
       "name": "Indiana Pacers",
-      "retrievedAt": "2027-01-01T01:21:23.443Z",
-      "providerTimestamp": "2027-01-01T01:21:21Z",
+      "retrievedAt": "2027-01-01T09:39:46.844Z",
+      "providerTimestamp": "2027-01-01T09:39:38Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -1769,8 +1769,8 @@
       "code": "LAC",
       "espnId": "12",
       "name": "LA Clippers",
-      "retrievedAt": "2027-01-01T01:21:23.597Z",
-      "providerTimestamp": "2027-01-01T01:21:20Z",
+      "retrievedAt": "2027-01-01T09:39:46.882Z",
+      "providerTimestamp": "2027-01-01T09:39:32Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -1910,8 +1910,8 @@
       "code": "LAL",
       "espnId": "13",
       "name": "Los Angeles Lakers",
-      "retrievedAt": "2027-01-01T01:21:23.554Z",
-      "providerTimestamp": "2027-01-01T01:21:21Z",
+      "retrievedAt": "2027-01-01T09:39:46.876Z",
+      "providerTimestamp": "2027-01-01T09:39:41Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -2061,8 +2061,8 @@
       "code": "MEM",
       "espnId": "29",
       "name": "Memphis Grizzlies",
-      "retrievedAt": "2027-01-01T01:21:23.579Z",
-      "providerTimestamp": "2027-01-01T01:21:21Z",
+      "retrievedAt": "2027-01-01T09:39:46.876Z",
+      "providerTimestamp": "2027-01-01T09:39:45Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -2232,8 +2232,8 @@
       "code": "MIA",
       "espnId": "14",
       "name": "Miami Heat",
-      "retrievedAt": "2027-01-01T01:21:23.554Z",
-      "providerTimestamp": "2027-01-01T01:21:20Z",
+      "retrievedAt": "2027-01-01T09:39:46.882Z",
+      "providerTimestamp": "2027-01-01T09:39:38Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -2340,8 +2340,8 @@
           "position": "G",
           "jersey": "10",
           "report": {
-            "status": "Out",
-            "date": "2026-12-31T23:37Z",
+            "status": "Day-To-Day",
+            "date": "2027-01-01T05:24Z",
             "comment": "Hardaway (illness) is listed as out for Thursday's game versus the Thunder."
           }
         },
@@ -2365,8 +2365,8 @@
       "code": "MIL",
       "espnId": "15",
       "name": "Milwaukee Bucks",
-      "retrievedAt": "2027-01-01T01:21:23.615Z",
-      "providerTimestamp": "2027-01-01T01:21:20Z",
+      "retrievedAt": "2027-01-01T09:39:46.874Z",
+      "providerTimestamp": "2027-01-01T09:39:42Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -2510,8 +2510,8 @@
       "code": "MIN",
       "espnId": "16",
       "name": "Minnesota Timberwolves",
-      "retrievedAt": "2027-01-01T01:21:23.576Z",
-      "providerTimestamp": "2027-01-01T01:21:21Z",
+      "retrievedAt": "2027-01-01T09:39:46.878Z",
+      "providerTimestamp": "2027-01-01T09:39:26Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -2663,8 +2663,8 @@
       "code": "NOP",
       "espnId": "3",
       "name": "New Orleans Pelicans",
-      "retrievedAt": "2027-01-01T01:21:23.692Z",
-      "providerTimestamp": "2027-01-01T01:21:20Z",
+      "retrievedAt": "2027-01-01T09:39:46.918Z",
+      "providerTimestamp": "2027-01-01T09:39:36Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -2708,8 +2708,8 @@
           "position": "F",
           "jersey": "2",
           "report": {
-            "status": "Out",
-            "date": "2027-01-01T00:23Z",
+            "status": "Day-To-Day",
+            "date": "2027-01-01T05:24Z",
             "comment": "Jones (ankle) has been ruled out for Thursday's game against the Lakers."
           }
         },
@@ -2761,8 +2761,8 @@
           "position": "F",
           "jersey": "5",
           "report": {
-            "status": "Out",
-            "date": "2027-01-01T00:19Z",
+            "status": "Day-To-Day",
+            "date": "2027-01-01T05:24Z",
             "comment": "Porter (illness) has been ruled out for Thursday's game against the Lakers."
           }
         },
@@ -2800,8 +2800,8 @@
           "position": "F",
           "jersey": "1",
           "report": {
-            "status": "Out",
-            "date": "2026-12-31T19:09Z",
+            "status": "Day-To-Day",
+            "date": "2027-01-01T05:24Z",
             "comment": "Williamson (lower back pain) is out for Thursday's game against the Lakers."
           }
         }
@@ -2811,8 +2811,8 @@
       "code": "NYK",
       "espnId": "18",
       "name": "New York Knicks",
-      "retrievedAt": "2027-01-01T01:21:23.714Z",
-      "providerTimestamp": "2027-01-01T01:21:20Z",
+      "retrievedAt": "2027-01-01T09:39:47.123Z",
+      "providerTimestamp": "2027-01-01T09:39:43Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -2855,7 +2855,11 @@
           "name": "Jordan Clarkson",
           "position": "G",
           "jersey": "00",
-          "report": null
+          "report": {
+            "status": "Day-To-Day",
+            "date": "2027-01-01T05:24Z",
+            "comment": "Clarkson (foot) won't return to Thursday's game against Phoenix. He finished with three points (1-4 FG, 1-2 FT), one rebound and one assist over 12 minutes."
+          }
         },
         {
           "id": "4277869",
@@ -2884,8 +2888,8 @@
           "position": "G",
           "jersey": "44",
           "report": {
-            "status": "Out",
-            "date": "2026-12-31T20:07Z",
+            "status": "Day-To-Day",
+            "date": "2027-01-01T05:24Z",
             "comment": "Shamet (calf) has been ruled out for Thursday's game at Phoenix."
           }
         },
@@ -2924,8 +2928,8 @@
           "position": "F",
           "jersey": "8",
           "report": {
-            "status": "Out",
-            "date": "2026-12-31T20:04Z",
+            "status": "Day-To-Day",
+            "date": "2027-01-01T05:25Z",
             "comment": "Anunoby (left toe sprain) is out for Thursday's game against the Suns."
           }
         },
@@ -2960,8 +2964,8 @@
       "code": "OKC",
       "espnId": "25",
       "name": "Oklahoma City Thunder",
-      "retrievedAt": "2027-01-01T01:21:23.693Z",
-      "providerTimestamp": "2027-01-01T01:21:20Z",
+      "retrievedAt": "2027-01-01T09:39:46.913Z",
+      "providerTimestamp": "2027-01-01T09:39:41Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -3116,8 +3120,8 @@
       "code": "ORL",
       "espnId": "19",
       "name": "Orlando Magic",
-      "retrievedAt": "2027-01-01T01:21:23.687Z",
-      "providerTimestamp": "2027-01-01T01:21:21Z",
+      "retrievedAt": "2027-01-01T09:39:46.912Z",
+      "providerTimestamp": "2027-01-01T09:39:45Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -3276,8 +3280,8 @@
       "code": "PHI",
       "espnId": "20",
       "name": "Philadelphia 76ers",
-      "retrievedAt": "2027-01-01T01:21:23.695Z",
-      "providerTimestamp": "2027-01-01T01:21:21Z",
+      "retrievedAt": "2027-01-01T09:39:47.056Z",
+      "providerTimestamp": "2027-01-01T09:39:40Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -3417,8 +3421,8 @@
       "code": "PHX",
       "espnId": "21",
       "name": "Phoenix Suns",
-      "retrievedAt": "2027-01-01T01:21:23.692Z",
-      "providerTimestamp": "2027-01-01T01:21:21Z",
+      "retrievedAt": "2027-01-01T09:39:46.915Z",
+      "providerTimestamp": "2027-01-01T09:39:43Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -3435,8 +3439,8 @@
           "jersey": "4",
           "report": {
             "status": "Day-To-Day",
-            "date": "2027-01-01T00:26Z",
-            "comment": "Murray (illness) is listed as questionable for Thursday's game versus the Knicks."
+            "date": "2027-01-01T05:25Z",
+            "comment": "Murray (illness) is listed as out for Thursday's game versus New York, Duane Rankin of The Arizona Republic reports."
           }
         },
         {
@@ -3562,8 +3566,8 @@
       "code": "POR",
       "espnId": "22",
       "name": "Portland Trail Blazers",
-      "retrievedAt": "2027-01-01T01:21:23.791Z",
-      "providerTimestamp": "2027-01-01T01:21:21Z",
+      "retrievedAt": "2027-01-01T09:39:47.159Z",
+      "providerTimestamp": "2027-01-01T09:39:44Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -3710,8 +3714,8 @@
       "code": "SAC",
       "espnId": "23",
       "name": "Sacramento Kings",
-      "retrievedAt": "2027-01-01T01:21:23.796Z",
-      "providerTimestamp": "2027-01-01T01:21:20Z",
+      "retrievedAt": "2027-01-01T09:39:47.160Z",
+      "providerTimestamp": "2027-01-01T09:39:44Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -3752,8 +3756,8 @@
           "position": "F",
           "jersey": "15",
           "report": {
-            "status": "Out",
-            "date": "2026-12-31T18:19Z",
+            "status": "Day-To-Day",
+            "date": "2027-01-01T05:23Z",
             "comment": "Hunter (right hip soreness) is out for Thursday's game against the Nets."
           }
         },
@@ -3762,11 +3766,7 @@
           "name": "Domantas Sabonis",
           "position": "F",
           "jersey": "11",
-          "report": {
-            "status": "Day-To-Day",
-            "date": "2027-01-01T00:55Z",
-            "comment": "Sabonis exited to the locker room during Thursday's game against Brooklyn after taking a shot to the face, per Darius Joshua of KCRA News in Sacramento."
-          }
+          "report": null
         },
         {
           "id": "4433174",
@@ -3859,8 +3859,8 @@
       "code": "SAS",
       "espnId": "24",
       "name": "San Antonio Spurs",
-      "retrievedAt": "2027-01-01T01:21:23.784Z",
-      "providerTimestamp": "2027-01-01T01:21:20Z",
+      "retrievedAt": "2027-01-01T09:39:47.183Z",
+      "providerTimestamp": "2027-01-01T09:39:40Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -4004,8 +4004,8 @@
       "code": "TOR",
       "espnId": "28",
       "name": "Toronto Raptors",
-      "retrievedAt": "2027-01-01T01:21:23.779Z",
-      "providerTimestamp": "2027-01-01T01:21:21Z",
+      "retrievedAt": "2027-01-01T09:39:47.177Z",
+      "providerTimestamp": "2027-01-01T09:39:32Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -4160,8 +4160,8 @@
       "code": "UTA",
       "espnId": "26",
       "name": "Utah Jazz",
-      "retrievedAt": "2027-01-01T01:21:23.832Z",
-      "providerTimestamp": "2027-01-01T01:21:21Z",
+      "retrievedAt": "2027-01-01T09:39:47.152Z",
+      "providerTimestamp": "2027-01-01T09:39:42Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -4324,8 +4324,8 @@
       "code": "WAS",
       "espnId": "27",
       "name": "Washington Wizards",
-      "retrievedAt": "2027-01-01T01:21:23.787Z",
-      "providerTimestamp": "2027-01-01T01:21:21Z",
+      "retrievedAt": "2027-01-01T09:39:47.164Z",
+      "providerTimestamp": "2027-01-01T09:39:42Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -4378,7 +4378,7 @@
           "id": "6589",
           "name": "Draymond Green",
           "position": "PF",
-          "jersey": "23",
+          "jersey": "",
           "report": {
             "status": "Out",
             "date": "2026-12-31T23:28Z",
@@ -4454,7 +4454,7 @@
           "id": "4432171",
           "name": "Moses Moody",
           "position": "G",
-          "jersey": "4",
+          "jersey": "",
           "report": {
             "status": "Out",
             "date": "2026-12-29T18:35Z",
