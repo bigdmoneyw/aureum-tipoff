@@ -1,17 +1,17 @@
 {
   "format": "aureum-rosters-v1",
   "season": 2027,
-  "retrievedAt": "2027-01-01T09:39:47.183Z",
+  "retrievedAt": "2027-01-01T18:07:51.015Z",
   "source": "ESPN NBA team rosters and dated injury report",
   "injuryFeedAvailable": true,
-  "injurySourceTimestamp": "2027-01-01T09:39:40Z",
+  "injurySourceTimestamp": "2027-01-01T18:07:46Z",
   "teams": [
     {
       "code": "ATL",
       "espnId": "1",
       "name": "Atlanta Hawks",
-      "retrievedAt": "2027-01-01T09:39:46.768Z",
-      "providerTimestamp": "2027-01-01T09:39:33Z",
+      "retrievedAt": "2027-01-01T18:07:50.369Z",
+      "providerTimestamp": "2027-01-01T18:07:49Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -170,8 +170,8 @@
       "code": "BKN",
       "espnId": "17",
       "name": "Brooklyn Nets",
-      "retrievedAt": "2027-01-01T09:39:46.788Z",
-      "providerTimestamp": "2027-01-01T09:39:44Z",
+      "retrievedAt": "2027-01-01T18:07:50.441Z",
+      "providerTimestamp": "2027-01-01T18:07:46Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -310,8 +310,8 @@
       "code": "BOS",
       "espnId": "2",
       "name": "Boston Celtics",
-      "retrievedAt": "2027-01-01T09:39:46.783Z",
-      "providerTimestamp": "2027-01-01T09:39:44Z",
+      "retrievedAt": "2027-01-01T18:07:50.414Z",
+      "providerTimestamp": "2027-01-01T18:07:46Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -451,8 +451,8 @@
       "code": "CHA",
       "espnId": "30",
       "name": "Charlotte Hornets",
-      "retrievedAt": "2027-01-01T09:39:46.796Z",
-      "providerTimestamp": "2027-01-01T09:39:18Z",
+      "retrievedAt": "2027-01-01T18:07:50.405Z",
+      "providerTimestamp": "2027-01-01T18:07:38Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -599,8 +599,8 @@
       "code": "CHI",
       "espnId": "4",
       "name": "Chicago Bulls",
-      "retrievedAt": "2027-01-01T09:39:46.807Z",
-      "providerTimestamp": "2027-01-01T09:39:40Z",
+      "retrievedAt": "2027-01-01T18:07:50.430Z",
+      "providerTimestamp": "2027-01-01T18:07:48Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -736,8 +736,8 @@
       "code": "CLE",
       "espnId": "5",
       "name": "Cleveland Cavaliers",
-      "retrievedAt": "2027-01-01T09:39:46.803Z",
-      "providerTimestamp": "2027-01-01T09:39:38Z",
+      "retrievedAt": "2027-01-01T18:07:50.452Z",
+      "providerTimestamp": "2027-01-01T18:07:46Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -759,7 +759,11 @@
           "name": "Ernest Udeh Jr.",
           "position": "C",
           "jersey": "88",
-          "report": null
+          "report": {
+            "status": "Day-To-Day",
+            "date": "2027-01-01T15:43Z",
+            "comment": ""
+          }
         },
         {
           "id": "4432158",
@@ -873,8 +877,8 @@
       "code": "DAL",
       "espnId": "6",
       "name": "Dallas Mavericks",
-      "retrievedAt": "2027-01-01T09:39:46.837Z",
-      "providerTimestamp": "2027-01-01T09:39:34Z",
+      "retrievedAt": "2027-01-01T18:07:50.532Z",
+      "providerTimestamp": "2027-01-01T18:07:49Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -1041,8 +1045,8 @@
       "code": "DEN",
       "espnId": "7",
       "name": "Denver Nuggets",
-      "retrievedAt": "2027-01-01T09:39:46.837Z",
-      "providerTimestamp": "2027-01-01T09:39:45Z",
+      "retrievedAt": "2027-01-01T18:07:50.571Z",
+      "providerTimestamp": "2027-01-01T18:07:34Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -1186,8 +1190,8 @@
       "code": "DET",
       "espnId": "8",
       "name": "Detroit Pistons",
-      "retrievedAt": "2027-01-01T09:39:46.834Z",
-      "providerTimestamp": "2027-01-01T09:39:37Z",
+      "retrievedAt": "2027-01-01T18:07:50.589Z",
+      "providerTimestamp": "2027-01-01T18:07:45Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -1338,8 +1342,8 @@
       "code": "GSW",
       "espnId": "9",
       "name": "Golden State Warriors",
-      "retrievedAt": "2027-01-01T09:39:46.832Z",
-      "providerTimestamp": "2027-01-01T09:39:37Z",
+      "retrievedAt": "2027-01-01T18:07:50.553Z",
+      "providerTimestamp": "2027-01-01T18:07:49Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -1354,11 +1358,7 @@
           "name": "Anthony Davis",
           "position": "F",
           "jersey": "3",
-          "report": {
-            "status": "Day-To-Day",
-            "date": "2026-12-31T05:43Z",
-            "comment": "Davis (trade pending) will not play in Wednesday's game against the Rockets, Anthony Slater of ESPN.com reports."
-          }
+          "report": null
         },
         {
           "id": "4709138",
@@ -1484,8 +1484,8 @@
       "code": "HOU",
       "espnId": "10",
       "name": "Houston Rockets",
-      "retrievedAt": "2027-01-01T09:39:46.836Z",
-      "providerTimestamp": "2027-01-01T09:39:40Z",
+      "retrievedAt": "2027-01-01T18:07:50.552Z",
+      "providerTimestamp": "2027-01-01T18:07:29Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -1574,7 +1574,11 @@
           "name": "Marcus Smart",
           "position": "G",
           "jersey": "36",
-          "report": null
+          "report": {
+            "status": "Day-To-Day",
+            "date": "2027-01-01T17:40Z",
+            "comment": "Smart is questionable for Friday's game against the Mavericks due to an illness."
+          }
         },
         {
           "id": "4432827",
@@ -1621,8 +1625,8 @@
       "code": "IND",
       "espnId": "11",
       "name": "Indiana Pacers",
-      "retrievedAt": "2027-01-01T09:39:46.844Z",
-      "providerTimestamp": "2027-01-01T09:39:38Z",
+      "retrievedAt": "2027-01-01T18:07:50.564Z",
+      "providerTimestamp": "2027-01-01T18:07:46Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -1769,8 +1773,8 @@
       "code": "LAC",
       "espnId": "12",
       "name": "LA Clippers",
-      "retrievedAt": "2027-01-01T09:39:46.882Z",
-      "providerTimestamp": "2027-01-01T09:39:32Z",
+      "retrievedAt": "2027-01-01T18:07:50.667Z",
+      "providerTimestamp": "2027-01-01T18:07:49Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -1910,8 +1914,8 @@
       "code": "LAL",
       "espnId": "13",
       "name": "Los Angeles Lakers",
-      "retrievedAt": "2027-01-01T09:39:46.876Z",
-      "providerTimestamp": "2027-01-01T09:39:41Z",
+      "retrievedAt": "2027-01-01T18:07:50.704Z",
+      "providerTimestamp": "2027-01-01T18:07:50Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -2061,8 +2065,8 @@
       "code": "MEM",
       "espnId": "29",
       "name": "Memphis Grizzlies",
-      "retrievedAt": "2027-01-01T09:39:46.876Z",
-      "providerTimestamp": "2027-01-01T09:39:45Z",
+      "retrievedAt": "2027-01-01T18:07:50.681Z",
+      "providerTimestamp": "2027-01-01T18:07:34Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -2232,8 +2236,8 @@
       "code": "MIA",
       "espnId": "14",
       "name": "Miami Heat",
-      "retrievedAt": "2027-01-01T09:39:46.882Z",
-      "providerTimestamp": "2027-01-01T09:39:38Z",
+      "retrievedAt": "2027-01-01T18:07:50.679Z",
+      "providerTimestamp": "2027-01-01T18:07:49Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -2365,8 +2369,8 @@
       "code": "MIL",
       "espnId": "15",
       "name": "Milwaukee Bucks",
-      "retrievedAt": "2027-01-01T09:39:46.874Z",
-      "providerTimestamp": "2027-01-01T09:39:42Z",
+      "retrievedAt": "2027-01-01T18:07:50.660Z",
+      "providerTimestamp": "2027-01-01T18:07:45Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -2510,8 +2514,8 @@
       "code": "MIN",
       "espnId": "16",
       "name": "Minnesota Timberwolves",
-      "retrievedAt": "2027-01-01T09:39:46.878Z",
-      "providerTimestamp": "2027-01-01T09:39:26Z",
+      "retrievedAt": "2027-01-01T18:07:50.665Z",
+      "providerTimestamp": "2027-01-01T18:07:50Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -2663,8 +2667,8 @@
       "code": "NOP",
       "espnId": "3",
       "name": "New Orleans Pelicans",
-      "retrievedAt": "2027-01-01T09:39:46.918Z",
-      "providerTimestamp": "2027-01-01T09:39:36Z",
+      "retrievedAt": "2027-01-01T18:07:50.790Z",
+      "providerTimestamp": "2027-01-01T18:07:48Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -2811,8 +2815,8 @@
       "code": "NYK",
       "espnId": "18",
       "name": "New York Knicks",
-      "retrievedAt": "2027-01-01T09:39:47.123Z",
-      "providerTimestamp": "2027-01-01T09:39:43Z",
+      "retrievedAt": "2027-01-01T18:07:50.813Z",
+      "providerTimestamp": "2027-01-01T18:07:50Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -2964,8 +2968,8 @@
       "code": "OKC",
       "espnId": "25",
       "name": "Oklahoma City Thunder",
-      "retrievedAt": "2027-01-01T09:39:46.913Z",
-      "providerTimestamp": "2027-01-01T09:39:41Z",
+      "retrievedAt": "2027-01-01T18:07:50.845Z",
+      "providerTimestamp": "2027-01-01T18:07:48Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -3120,8 +3124,8 @@
       "code": "ORL",
       "espnId": "19",
       "name": "Orlando Magic",
-      "retrievedAt": "2027-01-01T09:39:46.912Z",
-      "providerTimestamp": "2027-01-01T09:39:45Z",
+      "retrievedAt": "2027-01-01T18:07:50.860Z",
+      "providerTimestamp": "2027-01-01T18:07:41Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -3280,8 +3284,8 @@
       "code": "PHI",
       "espnId": "20",
       "name": "Philadelphia 76ers",
-      "retrievedAt": "2027-01-01T09:39:47.056Z",
-      "providerTimestamp": "2027-01-01T09:39:40Z",
+      "retrievedAt": "2027-01-01T18:07:50.771Z",
+      "providerTimestamp": "2027-01-01T18:07:49Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -3421,8 +3425,8 @@
       "code": "PHX",
       "espnId": "21",
       "name": "Phoenix Suns",
-      "retrievedAt": "2027-01-01T09:39:46.915Z",
-      "providerTimestamp": "2027-01-01T09:39:43Z",
+      "retrievedAt": "2027-01-01T18:07:50.835Z",
+      "providerTimestamp": "2027-01-01T18:07:46Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -3566,8 +3570,8 @@
       "code": "POR",
       "espnId": "22",
       "name": "Portland Trail Blazers",
-      "retrievedAt": "2027-01-01T09:39:47.159Z",
-      "providerTimestamp": "2027-01-01T09:39:44Z",
+      "retrievedAt": "2027-01-01T18:07:50.932Z",
+      "providerTimestamp": "2027-01-01T18:07:25Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -3714,8 +3718,8 @@
       "code": "SAC",
       "espnId": "23",
       "name": "Sacramento Kings",
-      "retrievedAt": "2027-01-01T09:39:47.160Z",
-      "providerTimestamp": "2027-01-01T09:39:44Z",
+      "retrievedAt": "2027-01-01T18:07:50.967Z",
+      "providerTimestamp": "2027-01-01T18:07:39Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -3859,8 +3863,8 @@
       "code": "SAS",
       "espnId": "24",
       "name": "San Antonio Spurs",
-      "retrievedAt": "2027-01-01T09:39:47.183Z",
-      "providerTimestamp": "2027-01-01T09:39:40Z",
+      "retrievedAt": "2027-01-01T18:07:51.014Z",
+      "providerTimestamp": "2027-01-01T18:07:43Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -3939,7 +3943,11 @@
           "name": "Julian Champagnie",
           "position": "F",
           "jersey": "30",
-          "report": null
+          "report": {
+            "status": "Out",
+            "date": "2027-01-01T17:32Z",
+            "comment": "Champagnie is out for Friday's game against the Wizards due to rest."
+          }
         },
         {
           "id": "4395723",
@@ -3948,8 +3956,8 @@
           "jersey": "3",
           "report": {
             "status": "Out",
-            "date": "2026-12-30T23:23Z",
-            "comment": "Johnson (hamstring) won't play Thursday against the Hornets."
+            "date": "2027-01-01T17:25Z",
+            "comment": "Johnson (hamstring) is out for Friday's game against the Wizards."
           }
         },
         {
@@ -3975,7 +3983,11 @@
           "name": "Stephon Castle",
           "position": "G",
           "jersey": "5",
-          "report": null
+          "report": {
+            "status": "Out",
+            "date": "2027-01-01T17:23Z",
+            "comment": "Castle is out for Friday's game against the Wizards due to rest."
+          }
         },
         {
           "id": "5105809",
@@ -4004,8 +4016,8 @@
       "code": "TOR",
       "espnId": "28",
       "name": "Toronto Raptors",
-      "retrievedAt": "2027-01-01T09:39:47.177Z",
-      "providerTimestamp": "2027-01-01T09:39:32Z",
+      "retrievedAt": "2027-01-01T18:07:50.998Z",
+      "providerTimestamp": "2027-01-01T18:07:48Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -4160,8 +4172,8 @@
       "code": "UTA",
       "espnId": "26",
       "name": "Utah Jazz",
-      "retrievedAt": "2027-01-01T09:39:47.152Z",
-      "providerTimestamp": "2027-01-01T09:39:42Z",
+      "retrievedAt": "2027-01-01T18:07:50.934Z",
+      "providerTimestamp": "2027-01-01T18:07:49Z",
       "injuryFeedAvailable": true,
       "players": [
         {
@@ -4324,8 +4336,8 @@
       "code": "WAS",
       "espnId": "27",
       "name": "Washington Wizards",
-      "retrievedAt": "2027-01-01T09:39:47.164Z",
-      "providerTimestamp": "2027-01-01T09:39:42Z",
+      "retrievedAt": "2027-01-01T18:07:50.947Z",
+      "providerTimestamp": "2027-01-01T18:07:45Z",
       "injuryFeedAvailable": true,
       "players": [
         {
