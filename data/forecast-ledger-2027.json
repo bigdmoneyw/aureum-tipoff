@@ -7966,7 +7966,13 @@
       "modelArchiveAt": "2026-12-30T23:40:34.436Z",
       "modelStateThrough": "2026-12-29",
       "modelInputSha256": "e111489999ce0ba4a3b3acff6092c18cb47a5fcf2aa730dc70740ed386c3a84e",
-      "modelTrainingThrough": "2026-04-12"
+      "modelTrainingThrough": "2026-04-12",
+      "result": {
+        "homeWon": false,
+        "homeScore": 105,
+        "awayScore": 129,
+        "recordedAt": "2027-01-01T16:54:12.580Z"
+      }
     },
     {
       "id": "401910232",
@@ -8000,7 +8006,13 @@
       "modelArchiveAt": "2026-12-30T23:40:34.436Z",
       "modelStateThrough": "2026-12-29",
       "modelInputSha256": "e111489999ce0ba4a3b3acff6092c18cb47a5fcf2aa730dc70740ed386c3a84e",
-      "modelTrainingThrough": "2026-04-12"
+      "modelTrainingThrough": "2026-04-12",
+      "result": {
+        "homeWon": false,
+        "homeScore": 111,
+        "awayScore": 116,
+        "recordedAt": "2027-01-01T16:54:12.580Z"
+      }
     },
     {
       "id": "401910233",
@@ -8034,15 +8046,21 @@
       "modelArchiveAt": "2026-12-30T23:40:34.436Z",
       "modelStateThrough": "2026-12-29",
       "modelInputSha256": "e111489999ce0ba4a3b3acff6092c18cb47a5fcf2aa730dc70740ed386c3a84e",
-      "modelTrainingThrough": "2026-04-12"
+      "modelTrainingThrough": "2026-04-12",
+      "result": {
+        "homeWon": true,
+        "homeScore": 114,
+        "awayScore": 109,
+        "recordedAt": "2027-01-01T16:54:12.580Z"
+      }
     }
   ],
   "evaluation": {
-    "settled": 202,
+    "settled": 205,
     "recorded": 205,
-    "brier": 0.2202888543292713,
-    "logLoss": 0.629740383117409,
-    "accuracy": 0.6633663366336634,
+    "brier": 0.218349029545443,
+    "logLoss": 0.6255388406376735,
+    "accuracy": 0.6682926829268293,
     "baselineBrier": 0.25,
     "sampleStatus": "ongoing-prospective-monitoring",
     "timingWarnings": 0,
