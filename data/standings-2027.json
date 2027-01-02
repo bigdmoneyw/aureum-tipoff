@@ -3,7 +3,7 @@
   "source": "ESPN NBA scoreboard and standings (third-party; not NBA official)",
   "season": 2027,
   "sourceUrl": "https://www.espn.com/nba/standings",
-  "retrievedAt": "2027-01-01T23:29:47.325Z",
+  "retrievedAt": "2027-01-02T05:56:10.766Z",
   "records": [
     {
       "code": "ATL",
@@ -19,7 +19,7 @@
     },
     {
       "code": "BOS",
-      "wins": 25,
+      "wins": 26,
       "losses": 8,
       "espnId": "2"
     },
@@ -43,7 +43,7 @@
     },
     {
       "code": "DAL",
-      "wins": 20,
+      "wins": 21,
       "losses": 11,
       "espnId": "6"
     },
@@ -55,7 +55,7 @@
     },
     {
       "code": "DET",
-      "wins": 20,
+      "wins": 21,
       "losses": 13,
       "espnId": "8"
     },
@@ -68,7 +68,7 @@
     {
       "code": "HOU",
       "wins": 22,
-      "losses": 11,
+      "losses": 12,
       "espnId": "10"
     },
     {
@@ -80,7 +80,7 @@
     {
       "code": "LAC",
       "wins": 6,
-      "losses": 27,
+      "losses": 28,
       "espnId": "12"
     },
     {
@@ -104,7 +104,7 @@
     {
       "code": "MIL",
       "wins": 5,
-      "losses": 30,
+      "losses": 31,
       "espnId": "15"
     },
     {
@@ -134,12 +134,12 @@
     {
       "code": "ORL",
       "wins": 18,
-      "losses": 15,
+      "losses": 16,
       "espnId": "19"
     },
     {
       "code": "PHI",
-      "wins": 22,
+      "wins": 23,
       "losses": 12,
       "espnId": "20"
     },
@@ -163,26 +163,26 @@
     },
     {
       "code": "SAS",
-      "wins": 30,
+      "wins": 31,
       "losses": 6,
       "espnId": "24"
     },
     {
       "code": "TOR",
-      "wins": 14,
+      "wins": 15,
       "losses": 19,
       "espnId": "28"
     },
     {
       "code": "UTA",
       "wins": 9,
-      "losses": 25,
+      "losses": 26,
       "espnId": "26"
     },
     {
       "code": "WAS",
       "wins": 12,
-      "losses": 22,
+      "losses": 23,
       "espnId": "27"
     }
   ]
